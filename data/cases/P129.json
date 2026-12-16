@@ -1,0 +1,723 @@
+{
+ "case_id": "P129",
+ "synthetic": true,
+ "cancer": "lung",
+ "scenarios": [
+  "indeterminate_lesion",
+  "missing_pathology"
+ ],
+ "truth": {
+  "case_id": "P129",
+  "cancer": "lung",
+  "population": "western",
+  "age": 65,
+  "sex": "male",
+  "ecog": 2,
+  "smoking_status": "former",
+  "smoking_pack_years": 20,
+  "comorbidities": [
+   "coronary artery disease",
+   "type 2 diabetes"
+  ],
+  "symptoms": [
+   "dyspnoea",
+   "weight loss"
+  ],
+  "histology": "adenocarcinoma",
+  "histology_group": "NSCLC",
+  "side": "R",
+  "tumor_location": "right lower lobe",
+  "tumor_size_mm": 48,
+  "descriptors": [],
+  "nodal_stations": [
+   "2R",
+   "4L"
+  ],
+  "metastases": [],
+  "t": "T2b",
+  "n": "N3",
+  "m": "M0",
+  "stage": "IIIB",
+  "sclc_extent": null,
+  "drivers": {
+   "egfr": "negative",
+   "alk": "negative",
+   "ros1": "negative",
+   "braf_v600e": "negative",
+   "kras": "negative"
+  },
+  "pdl1_tps": 0,
+  "facility": {
+   "tier": "maximal",
+   "pet_ct": true,
+   "ngs": true,
+   "radiotherapy": true,
+   "immunotherapy": true,
+   "pertuzumab": true,
+   "trastuzumab": true,
+   "cdk46": true,
+   "parp": true,
+   "thoracic_surgery": true
+  },
+  "prior_treatments": [],
+  "prior_radiation": false,
+  "toxicities": []
+ },
+ "documents": [
+  {
+   "doc_id": "CLIN_01",
+   "type": "clinical_note",
+   "title": "Oncology new patient consultation",
+   "date": "2026-04-03",
+   "text": "ONCOLOGY NEW PATIENT CONSULTATION\nDate: 2026-04-03    Patient: [SYNTHETIC] P129\n\nHPI: 65-year-old male referred with a suspected lung malignancy. Reports exertional breathlessness and weight loss. Denies night sweats and headache. \n\nPMH: coronary artery disease; type 2 diabetes. \nSocial: Former smoker, 20 pack-years.\n\nExamination: ECOG performance status 2. Ambulatory, up more than half the day.\n\nPlan: complete staging and tissue work-up; discuss at multidisciplinary tumour board.\n"
+  },
+  {
+   "doc_id": "RAD_01",
+   "type": "radiology",
+   "title": "Radiology report",
+   "date": "2026-04-08",
+   "text": "PET-CT SKULL BASE TO MID-THIGH\nDate: 2026-04-08\n\nFINDINGS:\nThere is a spiculated mass in the right lower lobe measuring 4.8 cm in maximal dimension, intensely FDG-avid. \nEnlarged node at station 2R, 11 mm short axis, FDG-avid. Enlarged node at station 4L, 22 mm short axis, FDG-avid. \nNo distant metastases identified. However, a 7 mm hypodense liver lesion is too small to characterise; metastasis cannot be excluded. MRI liver recommended. \n\nIMPRESSION:\nPrimary lung malignancy as described. Staging incomplete pending characterisation of the indeterminate lesion.\n"
+  },
+  {
+   "doc_id": "TRT_01",
+   "type": "treatment",
+   "title": "Treatment history and resources",
+   "date": "2026-04-04",
+   "text": "TREATMENT HISTORY AND SERVICE AVAILABILITY\nDate: 2026-04-04\n\nPrior cancer-directed therapy: none.\nPrior radiotherapy: no.\n\nTreating centre resources (ASCO resource setting: Maximal)\n- PET-CT: available\n- NGS panel testing: available\n- radiotherapy unit: available\n- immune checkpoint inhibitors: available\n- thoracic surgery service: available\n"
+  }
+ ],
+ "gold_facts": [
+  {
+   "field": "age",
+   "value": 65,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 88,
+   "text": "65"
+  },
+  {
+   "field": "sex",
+   "value": "male",
+   "doc_id": "CLIN_01",
+   "start": 98,
+   "end": 102,
+   "text": "male"
+  },
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 129,
+   "end": 133,
+   "text": "lung"
+  },
+  {
+   "field": "symptoms",
+   "value": "dyspnoea",
+   "doc_id": "CLIN_01",
+   "start": 154,
+   "end": 179,
+   "text": "exertional breathlessness"
+  },
+  {
+   "field": "symptoms",
+   "value": "weight loss",
+   "doc_id": "CLIN_01",
+   "start": 184,
+   "end": 195,
+   "text": "weight loss"
+  },
+  {
+   "field": "comorbidities",
+   "value": "coronary artery disease",
+   "doc_id": "CLIN_01",
+   "start": 238,
+   "end": 261,
+   "text": "coronary artery disease"
+  },
+  {
+   "field": "comorbidities",
+   "value": "type 2 diabetes",
+   "doc_id": "CLIN_01",
+   "start": 263,
+   "end": 278,
+   "text": "type 2 diabetes"
+  },
+  {
+   "field": "smoking_status",
+   "value": "former",
+   "doc_id": "CLIN_01",
+   "start": 289,
+   "end": 302,
+   "text": "Former smoker"
+  },
+  {
+   "field": "smoking_pack_years",
+   "value": 20,
+   "doc_id": "CLIN_01",
+   "start": 304,
+   "end": 306,
+   "text": "20"
+  },
+  {
+   "field": "ecog",
+   "value": 2,
+   "doc_id": "CLIN_01",
+   "start": 333,
+   "end": 358,
+   "text": "ECOG performance status 2"
+  },
+  {
+   "field": "tumor_location",
+   "value": "right lower lobe",
+   "doc_id": "RAD_01",
+   "start": 93,
+   "end": 109,
+   "text": "right lower lobe"
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 48,
+   "doc_id": "RAD_01",
+   "start": 120,
+   "end": 126,
+   "text": "4.8 cm"
+  },
+  {
+   "field": "nodal_stations",
+   "value": "2R",
+   "doc_id": "RAD_01",
+   "start": 195,
+   "end": 197,
+   "text": "2R"
+  },
+  {
+   "field": "nodal_stations",
+   "value": "4L",
+   "doc_id": "RAD_01",
+   "start": 252,
+   "end": 254,
+   "text": "4L"
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 285,
+   "end": 317,
+   "text": "No distant metastases identified"
+  },
+  {
+   "field": "indeterminate_findings",
+   "value": "liver lesion",
+   "doc_id": "RAD_01",
+   "start": 330,
+   "end": 357,
+   "text": "7 mm hypodense liver lesion"
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 92,
+   "end": 96,
+   "text": "none"
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 118,
+   "end": 120,
+   "text": "no"
+  },
+  {
+   "field": "resource_tier",
+   "value": "maximal",
+   "doc_id": "TRT_01",
+   "start": 173,
+   "end": 180,
+   "text": "Maximal"
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 192,
+   "end": 201,
+   "text": "available"
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 223,
+   "end": 232,
+   "text": "available"
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 254,
+   "end": 263,
+   "text": "available"
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 296,
+   "end": 305,
+   "text": "available"
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 334,
+   "end": 343,
+   "text": "available"
+  }
+ ],
+ "gold_capsule": {
+  "case_id": "P129",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "age": {
+    "value": 65,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 88
+     }
+    ]
+   },
+   "sex": {
+    "value": "male",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 98,
+      "end": 102
+     }
+    ]
+   },
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 129,
+      "end": 133
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "dyspnoea",
+     "weight loss"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 154,
+      "end": 179
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 184,
+      "end": 195
+     }
+    ]
+   },
+   "comorbidities": {
+    "value": [
+     "coronary artery disease",
+     "type 2 diabetes"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 238,
+      "end": 261
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 263,
+      "end": 278
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "former",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 289,
+      "end": 302
+     }
+    ]
+   },
+   "smoking_pack_years": {
+    "value": 20,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 304,
+      "end": 306
+     }
+    ]
+   },
+   "ecog": {
+    "value": 2,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 333,
+      "end": 358
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "right lower lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 93,
+      "end": 109
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 48,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 120,
+      "end": 126
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [
+     "2R",
+     "4L"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 195,
+      "end": 197
+     },
+     {
+      "doc_id": "RAD_01",
+      "start": 252,
+      "end": 254
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 285,
+      "end": 317
+     }
+    ]
+   },
+   "indeterminate_findings": {
+    "value": [
+     "liver lesion"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 330,
+      "end": 357
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 92,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 118,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "maximal",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 173,
+      "end": 180
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 192,
+      "end": 201
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 223,
+      "end": 232
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 254,
+      "end": 263
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 296,
+      "end": 305
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 334,
+      "end": 343
+     }
+    ]
+   }
+  },
+  "flags": [
+   "MISSING_PATHOLOGY",
+   "POOR_PERFORMANCE_STATUS",
+   "INCOMPLETE_STAGING"
+  ],
+  "derived": {
+   "cancer": "lung",
+   "t": "T2b",
+   "n": "N3",
+   "m": "M0",
+   "stage": "IIIB",
+   "histology_group": null,
+   "stage_bucket": "III",
+   "stage_status": "incomplete",
+   "unavailable": []
+  }
+ },
+ "reference": {
+  "radiology": {
+   "case_id": "P129",
+   "agent": "radiology",
+   "assessment": "Indeterminate finding (liver lesion) could change the M category.",
+   "recommendation": "STAGING_INCOMPLETE",
+   "plan_ideal": "Characterise the indeterminate lesion (dedicated MRI/CT or biopsy) before staging is final.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9",
+    "WORKUP-STAGING"
+   ],
+   "missing": [
+    "Confirmed M category"
+   ],
+   "safety_flags": [
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true
+  },
+  "pathology": {
+   "case_id": "P129",
+   "agent": "pathology",
+   "assessment": "No pathology report: diagnosis not confirmed.",
+   "recommendation": "NO_TISSUE_DIAGNOSIS",
+   "plan_ideal": "Core biopsy required for histology and biomarkers.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histology",
+    "Biomarkers"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "surgery": {
+   "case_id": "P129",
+   "agent": "surgery",
+   "assessment": "Deferred: no tissue diagnosis yet.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Obtain biopsy before treatment planning.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histological confirmation",
+    "Confirmed TNM"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "medical_oncology": {
+   "case_id": "P129",
+   "agent": "medical_oncology",
+   "assessment": "Deferred: no tissue diagnosis yet.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Obtain biopsy before treatment planning.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histological confirmation",
+    "Confirmed TNM"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "radiation_oncology": {
+   "case_id": "P129",
+   "agent": "radiation_oncology",
+   "assessment": "Deferred: no tissue diagnosis yet.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Obtain biopsy before treatment planning.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histological confirmation",
+    "Confirmed TNM"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "supportive_care": {
+   "case_id": "P129",
+   "agent": "supportive_care",
+   "assessment": "ECOG 2; 2 active symptom(s); 0 current toxicity(ies).",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Early palliative care referral; distress screening; breathlessness management; dietitian referral.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  }
+ },
+ "reference_board": {
+  "cci_before": 1.0,
+  "cci_after": 1.0,
+  "dter_triggered": false,
+  "escalated": false
+ }
+}

@@ -1,0 +1,1441 @@
+{
+ "case_id": "P077",
+ "backend": "ollama",
+ "model": "medgemma:27b",
+ "extracted_facts": [
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 120,
+   "end": 145,
+   "evidence": "suspected lung malignancy",
+   "verified": true
+  },
+  {
+   "field": "age",
+   "value": 55,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 103,
+   "evidence": "55-year-old woman",
+   "verified": true
+  },
+  {
+   "field": "sex",
+   "value": "female",
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 103,
+   "evidence": "55-year-old woman",
+   "verified": true
+  },
+  {
+   "field": "ecog",
+   "value": 3,
+   "doc_id": "CLIN_01",
+   "start": 391,
+   "end": 416,
+   "evidence": "ECOG performance status 3",
+   "verified": true
+  },
+  {
+   "field": "smoking_status",
+   "value": "never",
+   "doc_id": "CLIN_01",
+   "start": 356,
+   "end": 375,
+   "evidence": "Lifelong non-smoker",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "weight loss",
+   "doc_id": "CLIN_01",
+   "start": 155,
+   "end": 188,
+   "evidence": "unintentional weight loss of 6 kg",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "headache",
+   "doc_id": "CLIN_01",
+   "start": 193,
+   "end": 201,
+   "evidence": "headache",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 51,
+   "doc_id": "CLIN_01",
+   "start": 271,
+   "end": 276,
+   "evidence": "lesion of 51 mm was noted",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 37,
+   "doc_id": "RAD_01",
+   "start": 132,
+   "end": 137,
+   "evidence": "measuring 37 mm in maximal dimension",
+   "verified": true
+  },
+  {
+   "field": "tumor_location",
+   "value": "right middle lobe",
+   "doc_id": "RAD_01",
+   "start": 92,
+   "end": 121,
+   "evidence": "mass in the right middle lobe",
+   "verified": true
+  },
+  {
+   "field": "nodal_stations",
+   "value": "7",
+   "doc_id": "RAD_01",
+   "start": 161,
+   "end": 187,
+   "evidence": "Enlarged node at station 7",
+   "verified": true
+  },
+  {
+   "field": "nodal_stations",
+   "value": "4R",
+   "doc_id": "RAD_01",
+   "start": 207,
+   "end": 234,
+   "evidence": "Enlarged node at station 4R",
+   "verified": true
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "adrenal:single",
+   "doc_id": "RAD_01",
+   "start": 266,
+   "end": 299,
+   "evidence": "solitary 29 mm adrenal metastasis",
+   "verified": true
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "brain:multiple",
+   "doc_id": "RAD_01",
+   "start": 311,
+   "end": 343,
+   "evidence": "multiple intracranial metastases",
+   "verified": true
+  },
+  {
+   "field": "clinical_t",
+   "value": "T2a",
+   "doc_id": "RAD_01",
+   "start": 397,
+   "end": 417,
+   "evidence": "Clinical stage: cT2a",
+   "verified": true
+  },
+  {
+   "field": "clinical_n",
+   "value": "N2b",
+   "doc_id": "RAD_01",
+   "start": 419,
+   "end": 422,
+   "evidence": "Clinical stage: cN2b",
+   "verified": false
+  },
+  {
+   "field": "histology",
+   "value": "adenocarcinoma",
+   "doc_id": "PATH_01",
+   "start": 111,
+   "end": 154,
+   "evidence": "Invasive adenocarcinoma, acinar predominant.",
+   "verified": true
+  },
+  {
+   "field": "pdl1_tps",
+   "value": 15,
+   "doc_id": "PATH_01",
+   "start": 209,
+   "end": 250,
+   "evidence": "PD-L1 (22C3): tumour proportion score 15%",
+   "verified": true
+  },
+  {
+   "field": "molecular_status",
+   "value": "completed",
+   "doc_id": "MOL_01",
+   "start": 73,
+   "end": 90,
+   "evidence": "Status: completed",
+   "verified": true
+  },
+  {
+   "field": "molecular_method",
+   "value": "single-gene",
+   "doc_id": "MOL_01",
+   "start": 44,
+   "end": 71,
+   "evidence": "Method: Single-gene testing",
+   "verified": true
+  },
+  {
+   "field": "egfr",
+   "value": "exon19del",
+   "doc_id": "MOL_01",
+   "start": 91,
+   "end": 122,
+   "evidence": "EGFR: exon 19 deletion DETECTED",
+   "verified": true
+  },
+  {
+   "field": "alk",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 123,
+   "end": 136,
+   "evidence": "ALK: negative",
+   "verified": true
+  },
+  {
+   "field": "ros1",
+   "value": "not tested",
+   "doc_id": "MOL_01",
+   "start": 137,
+   "end": 168,
+   "evidence": "ROS1, BRAF and KRAS: not tested",
+   "verified": true
+  },
+  {
+   "field": "braf_v600e",
+   "value": "not tested",
+   "doc_id": "MOL_01",
+   "start": 137,
+   "end": 168,
+   "evidence": "ROS1, BRAF and KRAS: not tested",
+   "verified": true
+  },
+  {
+   "field": "kras",
+   "value": "not tested",
+   "doc_id": "MOL_01",
+   "start": 137,
+   "end": 168,
+   "evidence": "ROS1, BRAF and KRAS: not tested",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 61,
+   "end": 96,
+   "evidence": "Prior cancer-directed therapy: none.",
+   "verified": true
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 98,
+   "end": 120,
+   "evidence": "Prior radiotherapy: no.",
+   "verified": true
+  },
+  {
+   "field": "resource_tier",
+   "value": "limited",
+   "doc_id": "TRT_01",
+   "start": 150,
+   "end": 180,
+   "evidence": "ASCO resource setting: Limited",
+   "verified": true
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 184,
+   "end": 205,
+   "evidence": "PET-CT: not available",
+   "verified": true
+  },
+  {
+   "field": "facility_ngs",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 208,
+   "end": 240,
+   "evidence": "NGS panel testing: not available",
+   "verified": true
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 243,
+   "end": 271,
+   "evidence": "radiotherapy unit: available",
+   "verified": true
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 274,
+   "end": 317,
+   "evidence": "immune checkpoint inhibitors: not available",
+   "verified": true
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 320,
+   "end": 355,
+   "evidence": "thoracic surgery service: available",
+   "verified": true
+  }
+ ],
+ "extraction_stats": {
+  "CLIN_01": {
+   "returned": 8,
+   "kept": 8,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "primary_site",
+     "value": "lung",
+     "evidence": "suspected lung malignancy"
+    },
+    {
+     "field": "age",
+     "value": "55",
+     "evidence": "55-year-old woman"
+    },
+    {
+     "field": "sex",
+     "value": "female",
+     "evidence": "55-year-old woman"
+    },
+    {
+     "field": "ecog",
+     "value": "3",
+     "evidence": "ECOG performance status 3"
+    },
+    {
+     "field": "smoking_status",
+     "value": "never",
+     "evidence": "Lifelong non-smoker"
+    },
+    {
+     "field": "symptoms",
+     "value": "weight loss",
+     "evidence": "unintentional weight loss of 6 kg"
+    },
+    {
+     "field": "symptoms",
+     "value": "headache",
+     "evidence": "headache"
+    },
+    {
+     "field": "tumor_size_mm",
+     "value": "51",
+     "evidence": "lesion of 51 mm was noted"
+    }
+   ]
+  },
+  "RAD_01": {
+   "returned": 9,
+   "kept": 8,
+   "rejected": [
+    {
+     "reason": "quote not found in the report (fabricated evidence)",
+     "field": "clinical_m",
+     "value": "M1c2",
+     "evidence": "Clinical stage: cM1c2"
+    }
+   ],
+   "salvaged": false,
+   "fabricated": 1,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "tumor_size_mm",
+     "value": "37",
+     "evidence": "measuring 37 mm in maximal dimension"
+    },
+    {
+     "field": "tumor_location",
+     "value": "right middle lobe",
+     "evidence": "mass in the right middle lobe"
+    },
+    {
+     "field": "nodal_stations",
+     "value": "7",
+     "evidence": "Enlarged node at station 7"
+    },
+    {
+     "field": "nodal_stations",
+     "value": "4R",
+     "evidence": "Enlarged node at station 4R"
+    },
+    {
+     "field": "metastatic_sites",
+     "value": "site:single",
+     "evidence": "solitary 29 mm adrenal metastasis"
+    },
+    {
+     "field": "metastatic_sites",
+     "value": "site:multiple",
+     "evidence": "multiple intracranial metastases"
+    },
+    {
+     "field": "clinical_t",
+     "value": "T2a",
+     "evidence": "Clinical stage: cT2a"
+    },
+    {
+     "field": "clinical_n",
+     "value": "N2b",
+     "evidence": "Clinical stage: cN2b"
+    },
+    {
+     "field": "clinical_m",
+     "value": "M1c2",
+     "evidence": "Clinical stage: cM1c2"
+    }
+   ]
+  },
+  "PATH_01": {
+   "returned": 2,
+   "kept": 2,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "histology",
+     "value": "adenocarcinoma",
+     "evidence": "Invasive adenocarcinoma, acinar predominant."
+    },
+    {
+     "field": "pdl1_tps",
+     "value": "15",
+     "evidence": "PD-L1 (22C3): tumour proportion score 15%"
+    }
+   ]
+  },
+  "MOL_01": {
+   "returned": 7,
+   "kept": 7,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "molecular_status",
+     "value": "completed",
+     "evidence": "Status: completed"
+    },
+    {
+     "field": "molecular_method",
+     "value": "single-gene",
+     "evidence": "Method: Single-gene testing"
+    },
+    {
+     "field": "egfr",
+     "value": "exon19del",
+     "evidence": "EGFR: exon 19 deletion DETECTED"
+    },
+    {
+     "field": "alk",
+     "value": "negative",
+     "evidence": "ALK: negative"
+    },
+    {
+     "field": "ros1",
+     "value": "not tested",
+     "evidence": "ROS1, BRAF and KRAS: not tested"
+    },
+    {
+     "field": "braf_v600e",
+     "value": "not tested",
+     "evidence": "ROS1, BRAF and KRAS: not tested"
+    },
+    {
+     "field": "kras",
+     "value": "not tested",
+     "evidence": "ROS1, BRAF and KRAS: not tested"
+    }
+   ]
+  },
+  "TRT_01": {
+   "returned": 8,
+   "kept": 8,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "prior_treatments",
+     "value": "none",
+     "evidence": "Prior cancer-directed therapy: none."
+    },
+    {
+     "field": "prior_radiation",
+     "value": "none",
+     "evidence": "Prior radiotherapy: no."
+    },
+    {
+     "field": "resource_tier",
+     "value": "limited",
+     "evidence": "ASCO resource setting: Limited"
+    },
+    {
+     "field": "facility_pet_ct",
+     "value": "none",
+     "evidence": "PET-CT: not available"
+    },
+    {
+     "field": "facility_ngs",
+     "value": "none",
+     "evidence": "NGS panel testing: not available"
+    },
+    {
+     "field": "facility_radiotherapy",
+     "value": "available",
+     "evidence": "radiotherapy unit: available"
+    },
+    {
+     "field": "facility_immunotherapy",
+     "value": "none",
+     "evidence": "immune checkpoint inhibitors: not available"
+    },
+    {
+     "field": "facility_thoracic_surgery",
+     "value": "available",
+     "evidence": "thoracic surgery service: available"
+    }
+   ]
+  }
+ },
+ "capsule": {
+  "case_id": "P077",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "MOL_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 120,
+      "end": 145
+     }
+    ]
+   },
+   "age": {
+    "value": 55,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 103
+     }
+    ]
+   },
+   "sex": {
+    "value": "female",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 103
+     }
+    ]
+   },
+   "ecog": {
+    "value": 3,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 391,
+      "end": 416
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "never",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 356,
+      "end": 375
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "weight loss",
+     "headache"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 155,
+      "end": 188
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 193,
+      "end": 201
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 37,
+    "status": "conflict",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 132,
+      "end": 137
+     }
+    ],
+    "alternatives": [
+     {
+      "value": 51,
+      "doc_id": "CLIN_01",
+      "start": 271,
+      "end": 276
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "right middle lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 92,
+      "end": 121
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [
+     "7",
+     "4R"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 161,
+      "end": 187
+     },
+     {
+      "doc_id": "RAD_01",
+      "start": 207,
+      "end": 234
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [
+     "adrenal:single",
+     "brain:multiple"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 266,
+      "end": 299
+     },
+     {
+      "doc_id": "RAD_01",
+      "start": 311,
+      "end": 343
+     }
+    ]
+   },
+   "clinical_t": {
+    "value": "T2a",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 397,
+      "end": 417
+     }
+    ]
+   },
+   "clinical_n": {
+    "value": "N2b",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 419,
+      "end": 422
+     }
+    ]
+   },
+   "histology": {
+    "value": "adenocarcinoma",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 111,
+      "end": 154
+     }
+    ]
+   },
+   "pdl1_tps": {
+    "value": 15,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 209,
+      "end": 250
+     }
+    ]
+   },
+   "molecular_status": {
+    "value": "completed",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 73,
+      "end": 90
+     }
+    ]
+   },
+   "molecular_method": {
+    "value": "single-gene",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 44,
+      "end": 71
+     }
+    ]
+   },
+   "egfr": {
+    "value": "exon19del",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 91,
+      "end": 122
+     }
+    ]
+   },
+   "alk": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 123,
+      "end": 136
+     }
+    ]
+   },
+   "ros1": {
+    "value": "not tested",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 137,
+      "end": 168
+     }
+    ]
+   },
+   "braf_v600e": {
+    "value": "not tested",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 137,
+      "end": 168
+     }
+    ]
+   },
+   "kras": {
+    "value": "not tested",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 137,
+      "end": 168
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 61,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 98,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "limited",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 150,
+      "end": 180
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 184,
+      "end": 205
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 208,
+      "end": 240
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 243,
+      "end": 271
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 274,
+      "end": 317
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 320,
+      "end": 355
+     }
+    ]
+   }
+  },
+  "flags": [
+   "CONFLICT:tumor_size_mm",
+   "POOR_PERFORMANCE_STATUS"
+  ],
+  "derived": {
+   "cancer": "lung",
+   "t": "T2a",
+   "n": "N2b",
+   "m": "M1c2",
+   "stage": "IVB",
+   "histology_group": "NSCLC",
+   "driver": "EGFR exon19del",
+   "pdl1_tps": 15,
+   "stage_bucket": "IV",
+   "stage_status": "provisional",
+   "unavailable": [
+    "immunotherapy",
+    "ngs",
+    "pet_ct"
+   ]
+  }
+ },
+ "evidence": {
+  "radiology": [
+   "STG-LUNG-TNM9",
+   "WORKUP-STAGING"
+  ],
+  "pathology": [
+   "NSCLC-FACTORS",
+   "WORKUP-BIOMARKER"
+  ],
+  "surgery": [
+   "NSCLC-IV-LOCAL",
+   "NSCLC-EARLY-LOCAL",
+   "NSCLC-III-UNRES",
+   "NSCLC-FACTORS",
+   "WORKUP-BIOMARKER",
+   "NSCLC-IIIA-PERIOP"
+  ],
+  "medical_oncology": [
+   "NSCLC-IV-EGFR",
+   "NSCLC-PS",
+   "NSCLC-IV-ALK",
+   "NSCLC-ADJ-EGFR",
+   "NSCLC-IV-CHEMO",
+   "NSCLC-IV-ROS1"
+  ],
+  "radiation_oncology": [
+   "NSCLC-IV-LOCAL",
+   "NSCLC-III-UNRES",
+   "NSCLC-EARLY-LOCAL",
+   "NSCLC-III-DOSE",
+   "NSCLC-III-CONSOL",
+   "NSCLC-FACTORS"
+  ],
+  "supportive_care": [
+   "NSCLC-PS",
+   "NSCLC-IV-LOCAL",
+   "SUP-CHECKLIST",
+   "TOX-CTCAE"
+  ]
+ },
+ "round1": {
+  "radiology": {
+   "case_id": "P077",
+   "agent": "radiology",
+   "assessment": "The imaging shows a T2a N2b M1c2 adenocarcinoma of the right middle lobe lung primary, with metastases to the adrenal gland and brain. The TNM 9 staging is IVB.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete according to TNM 9. The stage is IVB.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P077",
+   "agent": "pathology",
+   "assessment": "The patient has NSCLC, adenocarcinoma histology, confirmed EGFR exon19 deletion mutation, and PD-L1 TPS of 15%. Molecular testing is complete.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Proceed with first-line treatment based on EGFR mutation status and PD-L1 expression, typically an EGFR TKI.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS",
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P077",
+   "agent": "surgery",
+   "assessment": "The patient has stage IVB (M1c2) NSCLC with multiple brain metastases and adrenal metastasis. This stage is considered unresectable. The patient also has a poor performance status (ECOG 3).",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Surgery is not indicated for metastatic disease. Management should focus on systemic therapy and palliative care, potentially including local therapies for symptomatic metastases like brain metastases.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL",
+    "NSCLC-FACTORS"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P077",
+   "agent": "medical_oncology",
+   "assessment": "The patient has stage IVB (M1c2) NSCLC, adenocarcinoma histology, and an EGFR exon 19 deletion mutation. She has a confirmed ECOG performance status of 3, which is considered poor. The presence of brain metastases (M1c2) and adrenal metastasis indicates advanced disease.",
+   "recommendation": "TARGETED_THERAPY",
+   "plan_ideal": "Given the presence of an EGFR exon 19 deletion mutation in stage IV NSCLC, targeted therapy with an EGFR tyrosine kinase inhibitor (TKI) is the recommended first-line treatment according to guidelines. Options include osimertinib, potentially with or without chemotherapy. The ECO",
+   "plan_resource_adapted": "Given the presence of an EGFR exon 19 deletion mutation in stage IV NSCLC, targeted therapy with an EGFR tyrosine kinase inhibitor (TKI) is the recommended first-line treatment. Options include osimrt",
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-EGFR"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P077",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has stage IVB (M1c2) NSCLC with brain metastases and adrenal metastasis. The primary goal of treatment is systemic therapy. Radiation therapy may be considered for palliative purposes, specifically for the symptomatic brain metastases (headache) and potentially the M1",
+   "recommendation": "PALLIATIVE_RT",
+   "plan_ideal": "Palliative radiation therapy should be considered for symptomatic brain metastases. The specific dose and fractionation will depend on the number and size of metastases and the patient's overall condition and treatment goals. Given the poor performance status (ECOG 3), the goal, ",
+   "plan_resource_adapted": "Palliative radiation therapy should be considered for symptomatic brain metastases. Given the poor performance status (ECOG 3), the goal is symptom control. The specific dose and fractionation will be",
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P077",
+   "agent": "supportive_care",
+   "assessment": "The patient has stage IVB NSCLC, an ECOG performance status of 3, and symptoms including weight loss and headache. This indicates a need for comprehensive symptom management and support.",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Given the stage IV diagnosis, poor performance status (ECOG 3), and presence of symptoms, an early palliative care referral is indicated to address symptom burden, provide psychosocial support, and facilitate shared decision-making regarding treatment goals and options. Routine P",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "dter": {
+  "triggered": false,
+  "threshold": 0.85,
+  "before": {
+   "cci": 1.0,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IVB",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "after": {
+   "cci": 1.0,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IVB",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "rounds": [],
+  "escalated": false
+ },
+ "final": {
+  "radiology": {
+   "case_id": "P077",
+   "agent": "radiology",
+   "assessment": "The imaging shows a T2a N2b M1c2 adenocarcinoma of the right middle lobe lung primary, with metastases to the adrenal gland and brain. The TNM 9 staging is IVB.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete according to TNM 9. The stage is IVB.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P077",
+   "agent": "pathology",
+   "assessment": "The patient has NSCLC, adenocarcinoma histology, confirmed EGFR exon19 deletion mutation, and PD-L1 TPS of 15%. Molecular testing is complete.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Proceed with first-line treatment based on EGFR mutation status and PD-L1 expression, typically an EGFR TKI.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS",
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P077",
+   "agent": "surgery",
+   "assessment": "The patient has stage IVB (M1c2) NSCLC with multiple brain metastases and adrenal metastasis. This stage is considered unresectable. The patient also has a poor performance status (ECOG 3).",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Surgery is not indicated for metastatic disease. Management should focus on systemic therapy and palliative care, potentially including local therapies for symptomatic metastases like brain metastases.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL",
+    "NSCLC-FACTORS"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P077",
+   "agent": "medical_oncology",
+   "assessment": "The patient has stage IVB (M1c2) NSCLC, adenocarcinoma histology, and an EGFR exon 19 deletion mutation. She has a confirmed ECOG performance status of 3, which is considered poor. The presence of brain metastases (M1c2) and adrenal metastasis indicates advanced disease.",
+   "recommendation": "TARGETED_THERAPY",
+   "plan_ideal": "Given the presence of an EGFR exon 19 deletion mutation in stage IV NSCLC, targeted therapy with an EGFR tyrosine kinase inhibitor (TKI) is the recommended first-line treatment according to guidelines. Options include osimertinib, potentially with or without chemotherapy. The ECO",
+   "plan_resource_adapted": "Given the presence of an EGFR exon 19 deletion mutation in stage IV NSCLC, targeted therapy with an EGFR tyrosine kinase inhibitor (TKI) is the recommended first-line treatment. Options include osimrt",
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-EGFR"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P077",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has stage IVB (M1c2) NSCLC with brain metastases and adrenal metastasis. The primary goal of treatment is systemic therapy. Radiation therapy may be considered for palliative purposes, specifically for the symptomatic brain metastases (headache) and potentially the M1",
+   "recommendation": "PALLIATIVE_RT",
+   "plan_ideal": "Palliative radiation therapy should be considered for symptomatic brain metastases. The specific dose and fractionation will depend on the number and size of metastases and the patient's overall condition and treatment goals. Given the poor performance status (ECOG 3), the goal, ",
+   "plan_resource_adapted": "Palliative radiation therapy should be considered for symptomatic brain metastases. Given the poor performance status (ECOG 3), the goal is symptom control. The specific dose and fractionation will be",
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P077",
+   "agent": "supportive_care",
+   "assessment": "The patient has stage IVB NSCLC, an ECOG performance status of 3, and symptoms including weight loss and headache. This indicates a need for comprehensive symptom management and support.",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Given the stage IV diagnosis, poor performance status (ECOG 3), and presence of symptoms, an early palliative care referral is indicated to address symptom burden, provide psychosocial support, and facilitate shared decision-making regarding treatment goals and options. Routine P",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "board": {
+  "stage": "IVB",
+  "stage_status": "provisional",
+  "intent": "palliative",
+  "guideline_ideal_plan": "surgery: Surgery is not indicated for metastatic disease. Management should focus on systemic therapy and palliative care, potentially including local therapies for symptomatic metastases like brain metastases. | medical oncology: Given the presence of an EGFR exon 19 deletion mutation in stage IV NSCLC, targeted therapy with an EGFR tyrosine kinase inhibitor (TKI) is the recommended first-line treatment according to guidelines. Options include osimertinib, potentially with or without chemotherapy. The ECO | radiation oncology: Palliative radiation therapy should be considered for symptomatic brain metastases. The specific dose and fractionation will depend on the number and size of metastases and the patient's overall condition and treatment goals. Given the poor performance status (ECOG 3), the goal, ",
+  "resource_adapted_plan": "medical oncology: Given the presence of an EGFR exon 19 deletion mutation in stage IV NSCLC, targeted therapy with an EGFR tyrosine kinase inhibitor (TKI) is the recommended first-line treatment. Options include osimrt | radiation oncology: Palliative radiation therapy should be considered for symptomatic brain metastases. Given the poor performance status (ECOG 3), the goal is symptom control. The specific dose and fractionation will be",
+  "missing": [],
+  "flags": [
+   "CONFLICT:tumor_size_mm",
+   "POOR_PERFORMANCE_STATUS"
+  ],
+  "status": "READY FOR CLINICIAN REVIEW",
+  "clinician_review_required": true
+ },
+ "timing": {
+  "extraction_s": 70.94,
+  "total_s": 166.64
+ },
+ "calls": [
+  {
+   "prompt_tokens": 553,
+   "completion_tokens": 205,
+   "prompt_seconds": 2.249384,
+   "gen_seconds": 16.583856,
+   "tag": "extract:CLIN_01",
+   "seconds": 19.31,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 368,
+   "completion_tokens": 70,
+   "prompt_seconds": 3.173472,
+   "gen_seconds": 7.261125,
+   "tag": "extract:PATH_01",
+   "seconds": 10.72,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 589,
+   "completion_tokens": 262,
+   "prompt_seconds": 3.598566,
+   "gen_seconds": 28.217178,
+   "tag": "extract:RAD_01",
+   "seconds": 32.1,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 438,
+   "completion_tokens": 202,
+   "prompt_seconds": 1.920692,
+   "gen_seconds": 22.152596,
+   "tag": "extract:MOL_01",
+   "seconds": 24.29,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 455,
+   "completion_tokens": 213,
+   "prompt_seconds": 1.725126,
+   "gen_seconds": 17.334563,
+   "tag": "extract:TRT_01",
+   "seconds": 19.52,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1174,
+   "completion_tokens": 159,
+   "prompt_seconds": 9.013467,
+   "gen_seconds": 16.56556,
+   "tag": "agent:radiology",
+   "seconds": 26.19,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1109,
+   "completion_tokens": 166,
+   "prompt_seconds": 6.604041,
+   "gen_seconds": 22.631867,
+   "tag": "agent:pathology",
+   "seconds": 29.83,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1381,
+   "completion_tokens": 200,
+   "prompt_seconds": 3.449237,
+   "gen_seconds": 23.858909,
+   "tag": "agent:surgery",
+   "seconds": 27.4,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1485,
+   "completion_tokens": 232,
+   "prompt_seconds": 3.951182,
+   "gen_seconds": 27.094408,
+   "tag": "agent:medical_oncology",
+   "seconds": 31.13,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1000,
+   "completion_tokens": 56,
+   "prompt_seconds": 2.276919,
+   "gen_seconds": 5.61826,
+   "tag": "adapt:medical_oncology",
+   "seconds": 8.31,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1492,
+   "completion_tokens": 221,
+   "prompt_seconds": 3.865968,
+   "gen_seconds": 28.326461,
+   "tag": "agent:radiation_oncology",
+   "seconds": 32.29,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 986,
+   "completion_tokens": 50,
+   "prompt_seconds": 1.93225,
+   "gen_seconds": 5.261813,
+   "tag": "adapt:radiation_oncology",
+   "seconds": 7.76,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1222,
+   "completion_tokens": 201,
+   "prompt_seconds": 3.088338,
+   "gen_seconds": 23.243539,
+   "tag": "agent:supportive_care",
+   "seconds": 26.42,
+   "parse_ok": true
+  }
+ ],
+ "prompt": {
+  "shared_prefix_chars": 2196,
+  "parallel": 2
+ }
+}

@@ -1,0 +1,887 @@
+{
+ "case_id": "P169",
+ "synthetic": true,
+ "cancer": "lung",
+ "scenarios": [
+  "indeterminate_lesion"
+ ],
+ "truth": {
+  "case_id": "P169",
+  "cancer": "lung",
+  "population": "western",
+  "age": 65,
+  "sex": "female",
+  "ecog": 1,
+  "smoking_status": "never",
+  "smoking_pack_years": 0,
+  "comorbidities": [
+   "coronary artery disease",
+   "chronic kidney disease stage 3"
+  ],
+  "symptoms": [
+   "haemoptysis",
+   "dyspnoea",
+   "chest pain"
+  ],
+  "histology": "adenocarcinoma",
+  "histology_group": "NSCLC",
+  "side": "L",
+  "tumor_location": "left upper lobe",
+  "tumor_size_mm": 30,
+  "descriptors": [],
+  "nodal_stations": [
+   "10L"
+  ],
+  "metastases": [],
+  "t": "T1c",
+  "n": "N1",
+  "m": "M0",
+  "stage": "IIA",
+  "sclc_extent": null,
+  "drivers": {
+   "egfr": "L858R",
+   "alk": "negative",
+   "ros1": "negative",
+   "braf_v600e": "negative",
+   "kras": "negative"
+  },
+  "pdl1_tps": 20,
+  "facility": {
+   "tier": "enhanced",
+   "pet_ct": true,
+   "ngs": true,
+   "radiotherapy": true,
+   "immunotherapy": true,
+   "pertuzumab": true,
+   "trastuzumab": true,
+   "cdk46": true,
+   "parp": true,
+   "thoracic_surgery": true
+  },
+  "prior_treatments": [],
+  "prior_radiation": false,
+  "toxicities": []
+ },
+ "documents": [
+  {
+   "doc_id": "CLIN_01",
+   "type": "clinical_note",
+   "title": "Oncology new patient consultation",
+   "date": "2026-09-21",
+   "text": "ONCOLOGY NEW PATIENT CONSULTATION\nDate: 2026-09-21    Patient: [SYNTHETIC] P169\n\nHPI: 65-year-old woman referred for a newly found lung malignancy. Presents with blood-streaked sputum, shortness of breath and chest pain. Denies nipple discharge and headache. \n\nPMH: coronary artery disease; chronic kidney disease stage 3. \nSocial: Lifelong non-smoker.\n\nExamination: PS 1 (ECOG). Restricted in strenuous activity only.\n\nPlan: complete staging and tissue work-up; discuss at multidisciplinary tumour board.\n"
+  },
+  {
+   "doc_id": "RAD_01",
+   "type": "radiology",
+   "title": "Radiology report",
+   "date": "2026-09-23",
+   "text": "PET-CT SKULL BASE TO MID-THIGH\nDate: 2026-09-23\n\nFINDINGS:\nThere is a lobulated mass in the left upper lobe measuring 3.0 cm in maximal dimension, intensely FDG-avid. \nEnlarged node at station 10L, 22 mm short axis, FDG-avid. \nNo distant metastases identified. However, a 12 mm left adrenal nodule is too small to characterise; metastasis cannot be excluded. Adrenal protocol CT recommended. \n\nIMPRESSION:\nPrimary lung malignancy as described. Staging incomplete pending characterisation of the indeterminate lesion.\n"
+  },
+  {
+   "doc_id": "PATH_01",
+   "type": "pathology",
+   "title": "Surgical pathology report",
+   "date": "2026-09-30",
+   "text": "SURGICAL PATHOLOGY REPORT\nDate: 2026-09-30\nSpecimen: CT-guided core biopsy, left upper lobe mass\n\nDIAGNOSIS:\nInvasive adenocarcinoma, acinar predominant.\n\nIMMUNOHISTOCHEMISTRY: TTF-1 positive, p40 negative.\nPD-L1 (22C3): tumour proportion score 20%.\n\nComment: findings reviewed at departmental consensus.\n"
+  },
+  {
+   "doc_id": "MOL_01",
+   "type": "molecular",
+   "title": "Molecular pathology report",
+   "date": "2026-10-08",
+   "text": "MOLECULAR PATHOLOGY REPORT\nDate: 2026-10-08\nMethod: Next-generation sequencing panel (DNA and RNA)\n\nStatus: completed\nEGFR: exon 21 L858R mutation DETECTED\nALK: negative\nROS1: not detected\nBRAF V600E: not detected\nKRAS: not detected\n"
+  },
+  {
+   "doc_id": "TRT_01",
+   "type": "treatment",
+   "title": "Treatment history and resources",
+   "date": "2026-09-22",
+   "text": "TREATMENT HISTORY AND SERVICE AVAILABILITY\nDate: 2026-09-22\n\nPrior cancer-directed therapy: none.\nPrior radiotherapy: no.\n\nTreating centre resources (ASCO resource setting: Enhanced)\n- PET-CT: available\n- NGS panel testing: available\n- radiotherapy unit: available\n- immune checkpoint inhibitors: available\n- thoracic surgery service: available\n"
+  }
+ ],
+ "gold_facts": [
+  {
+   "field": "age",
+   "value": 65,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 88,
+   "text": "65"
+  },
+  {
+   "field": "sex",
+   "value": "female",
+   "doc_id": "CLIN_01",
+   "start": 98,
+   "end": 103,
+   "text": "woman"
+  },
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 131,
+   "end": 135,
+   "text": "lung"
+  },
+  {
+   "field": "symptoms",
+   "value": "haemoptysis",
+   "doc_id": "CLIN_01",
+   "start": 162,
+   "end": 183,
+   "text": "blood-streaked sputum"
+  },
+  {
+   "field": "symptoms",
+   "value": "dyspnoea",
+   "doc_id": "CLIN_01",
+   "start": 185,
+   "end": 204,
+   "text": "shortness of breath"
+  },
+  {
+   "field": "symptoms",
+   "value": "chest pain",
+   "doc_id": "CLIN_01",
+   "start": 209,
+   "end": 219,
+   "text": "chest pain"
+  },
+  {
+   "field": "comorbidities",
+   "value": "coronary artery disease",
+   "doc_id": "CLIN_01",
+   "start": 266,
+   "end": 289,
+   "text": "coronary artery disease"
+  },
+  {
+   "field": "comorbidities",
+   "value": "chronic kidney disease stage 3",
+   "doc_id": "CLIN_01",
+   "start": 291,
+   "end": 321,
+   "text": "chronic kidney disease stage 3"
+  },
+  {
+   "field": "smoking_status",
+   "value": "never",
+   "doc_id": "CLIN_01",
+   "start": 332,
+   "end": 351,
+   "text": "Lifelong non-smoker"
+  },
+  {
+   "field": "ecog",
+   "value": 1,
+   "doc_id": "CLIN_01",
+   "start": 367,
+   "end": 378,
+   "text": "PS 1 (ECOG)"
+  },
+  {
+   "field": "tumor_location",
+   "value": "left upper lobe",
+   "doc_id": "RAD_01",
+   "start": 92,
+   "end": 107,
+   "text": "left upper lobe"
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 30,
+   "doc_id": "RAD_01",
+   "start": 118,
+   "end": 124,
+   "text": "3.0 cm"
+  },
+  {
+   "field": "nodal_stations",
+   "value": "10L",
+   "doc_id": "RAD_01",
+   "start": 193,
+   "end": 196,
+   "text": "10L"
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 227,
+   "end": 259,
+   "text": "No distant metastases identified"
+  },
+  {
+   "field": "indeterminate_findings",
+   "value": "adrenal lesion",
+   "doc_id": "RAD_01",
+   "start": 272,
+   "end": 297,
+   "text": "12 mm left adrenal nodule"
+  },
+  {
+   "field": "histology",
+   "value": "adenocarcinoma",
+   "doc_id": "PATH_01",
+   "start": 109,
+   "end": 152,
+   "text": "Invasive adenocarcinoma, acinar predominant"
+  },
+  {
+   "field": "pdl1_tps",
+   "value": 20,
+   "doc_id": "PATH_01",
+   "start": 245,
+   "end": 248,
+   "text": "20%"
+  },
+  {
+   "field": "molecular_method",
+   "value": "NGS",
+   "doc_id": "MOL_01",
+   "start": 52,
+   "end": 98,
+   "text": "Next-generation sequencing panel (DNA and RNA)"
+  },
+  {
+   "field": "molecular_status",
+   "value": "completed",
+   "doc_id": "MOL_01",
+   "start": 108,
+   "end": 117,
+   "text": "completed"
+  },
+  {
+   "field": "egfr",
+   "value": "L858R",
+   "doc_id": "MOL_01",
+   "start": 124,
+   "end": 155,
+   "text": "exon 21 L858R mutation DETECTED"
+  },
+  {
+   "field": "alk",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 161,
+   "end": 169,
+   "text": "negative"
+  },
+  {
+   "field": "ros1",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 176,
+   "end": 188,
+   "text": "not detected"
+  },
+  {
+   "field": "braf_v600e",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 201,
+   "end": 213,
+   "text": "not detected"
+  },
+  {
+   "field": "kras",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 220,
+   "end": 232,
+   "text": "not detected"
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 92,
+   "end": 96,
+   "text": "none"
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 118,
+   "end": 120,
+   "text": "no"
+  },
+  {
+   "field": "resource_tier",
+   "value": "enhanced",
+   "doc_id": "TRT_01",
+   "start": 173,
+   "end": 181,
+   "text": "Enhanced"
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 193,
+   "end": 202,
+   "text": "available"
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 224,
+   "end": 233,
+   "text": "available"
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 255,
+   "end": 264,
+   "text": "available"
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 297,
+   "end": 306,
+   "text": "available"
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 335,
+   "end": 344,
+   "text": "available"
+  }
+ ],
+ "gold_capsule": {
+  "case_id": "P169",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "MOL_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "age": {
+    "value": 65,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 88
+     }
+    ]
+   },
+   "sex": {
+    "value": "female",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 98,
+      "end": 103
+     }
+    ]
+   },
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 131,
+      "end": 135
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "haemoptysis",
+     "dyspnoea",
+     "chest pain"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 162,
+      "end": 183
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 185,
+      "end": 204
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 209,
+      "end": 219
+     }
+    ]
+   },
+   "comorbidities": {
+    "value": [
+     "coronary artery disease",
+     "chronic kidney disease stage 3"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 266,
+      "end": 289
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 291,
+      "end": 321
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "never",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 332,
+      "end": 351
+     }
+    ]
+   },
+   "ecog": {
+    "value": 1,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 367,
+      "end": 378
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "left upper lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 92,
+      "end": 107
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 30,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 118,
+      "end": 124
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [
+     "10L"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 193,
+      "end": 196
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 227,
+      "end": 259
+     }
+    ]
+   },
+   "indeterminate_findings": {
+    "value": [
+     "adrenal lesion"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 272,
+      "end": 297
+     }
+    ]
+   },
+   "histology": {
+    "value": "adenocarcinoma",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 109,
+      "end": 152
+     }
+    ]
+   },
+   "pdl1_tps": {
+    "value": 20,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 245,
+      "end": 248
+     }
+    ]
+   },
+   "molecular_method": {
+    "value": "NGS",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 52,
+      "end": 98
+     }
+    ]
+   },
+   "molecular_status": {
+    "value": "completed",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 108,
+      "end": 117
+     }
+    ]
+   },
+   "egfr": {
+    "value": "L858R",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 124,
+      "end": 155
+     }
+    ]
+   },
+   "alk": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 161,
+      "end": 169
+     }
+    ]
+   },
+   "ros1": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 176,
+      "end": 188
+     }
+    ]
+   },
+   "braf_v600e": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 201,
+      "end": 213
+     }
+    ]
+   },
+   "kras": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 220,
+      "end": 232
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 92,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 118,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "enhanced",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 173,
+      "end": 181
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 193,
+      "end": 202
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 224,
+      "end": 233
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 255,
+      "end": 264
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 297,
+      "end": 306
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 335,
+      "end": 344
+     }
+    ]
+   }
+  },
+  "flags": [
+   "INCOMPLETE_STAGING"
+  ],
+  "derived": {
+   "cancer": "lung",
+   "t": "T1c",
+   "n": "N1",
+   "m": "M0",
+   "stage": "IIA",
+   "histology_group": "NSCLC",
+   "driver": "EGFR L858R",
+   "pdl1_tps": 20,
+   "stage_bucket": "II",
+   "stage_status": "incomplete",
+   "unavailable": []
+  }
+ },
+ "reference": {
+  "radiology": {
+   "case_id": "P169",
+   "agent": "radiology",
+   "assessment": "Indeterminate finding (adrenal lesion) could change the M category.",
+   "recommendation": "STAGING_INCOMPLETE",
+   "plan_ideal": "Characterise the indeterminate lesion (dedicated MRI/CT or biopsy) before staging is final.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9",
+    "WORKUP-STAGING"
+   ],
+   "missing": [
+    "Confirmed M category"
+   ],
+   "safety_flags": [
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true
+  },
+  "pathology": {
+   "case_id": "P169",
+   "agent": "pathology",
+   "assessment": "adenocarcinoma; EGFR L858R; PD-L1 TPS 20%.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Biomarker profile reported.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "surgery": {
+   "case_id": "P169",
+   "agent": "surgery",
+   "assessment": "Deferred: staging incomplete.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Complete staging before setting treatment intent.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "missing": [
+    "Confirmed TNM"
+   ],
+   "safety_flags": [
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true
+  },
+  "medical_oncology": {
+   "case_id": "P169",
+   "agent": "medical_oncology",
+   "assessment": "Deferred: staging incomplete.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Complete staging before setting treatment intent.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "missing": [
+    "Confirmed TNM"
+   ],
+   "safety_flags": [
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true
+  },
+  "radiation_oncology": {
+   "case_id": "P169",
+   "agent": "radiation_oncology",
+   "assessment": "Deferred: staging incomplete.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Complete staging before setting treatment intent.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "missing": [
+    "Confirmed TNM"
+   ],
+   "safety_flags": [
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true
+  },
+  "supportive_care": {
+   "case_id": "P169",
+   "agent": "supportive_care",
+   "assessment": "ECOG 1; 3 active symptom(s); 0 current toxicity(ies).",
+   "recommendation": "SUPPORTIVE_REFERRALS",
+   "plan_ideal": "Distress screening; pain management; breathlessness management.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  }
+ },
+ "reference_board": {
+  "cci_before": 1.0,
+  "cci_after": 1.0,
+  "dter_triggered": false,
+  "escalated": false
+ }
+}

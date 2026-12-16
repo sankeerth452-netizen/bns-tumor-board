@@ -1,0 +1,1388 @@
+{
+ "case_id": "P475",
+ "backend": "ollama",
+ "model": "medgemma:27b",
+ "extracted_facts": [
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 112,
+   "end": 139,
+   "evidence": "newly found lung malignancy",
+   "verified": true
+  },
+  {
+   "field": "age",
+   "value": 68,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 96,
+   "evidence": "68 yo male",
+   "verified": true
+  },
+  {
+   "field": "sex",
+   "value": "male",
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 96,
+   "evidence": "68 yo male",
+   "verified": true
+  },
+  {
+   "field": "ecog",
+   "value": 2,
+   "doc_id": "CLIN_01",
+   "start": 314,
+   "end": 320,
+   "evidence": "ECOG 2",
+   "verified": true
+  },
+  {
+   "field": "comorbidities",
+   "value": "copd",
+   "doc_id": "CLIN_01",
+   "start": 222,
+   "end": 231,
+   "evidence": "PMH: COPD",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "cough",
+   "doc_id": "CLIN_01",
+   "start": 141,
+   "end": 164,
+   "evidence": "Presents with dry cough",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "chest pain",
+   "doc_id": "CLIN_01",
+   "start": 141,
+   "end": 179,
+   "evidence": "Presents with dry cough and chest pain",
+   "verified": true
+  },
+  {
+   "field": "smoking_status",
+   "value": "current",
+   "doc_id": "CLIN_01",
+   "start": 277,
+   "end": 298,
+   "evidence": "Smokes, 15 pack-years",
+   "verified": true
+  },
+  {
+   "field": "smoking_pack_years",
+   "value": 15,
+   "doc_id": "CLIN_01",
+   "start": 277,
+   "end": 298,
+   "evidence": "Smokes, 15 pack-years",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 56,
+   "doc_id": "RAD_01",
+   "start": 119,
+   "end": 124,
+   "evidence": "measuring 56 mm in maximal dimension",
+   "verified": true
+  },
+  {
+   "field": "tumor_location",
+   "value": "left lower lobe",
+   "doc_id": "RAD_01",
+   "start": 81,
+   "end": 108,
+   "evidence": "mass in the left lower lobe",
+   "verified": true
+  },
+  {
+   "field": "nodal_stations",
+   "value": "7",
+   "doc_id": "RAD_01",
+   "start": 168,
+   "end": 194,
+   "evidence": "Enlarged node at station 7",
+   "verified": true
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 225,
+   "end": 257,
+   "evidence": "No distant metastases identified",
+   "verified": true
+  },
+  {
+   "field": "histology",
+   "value": "squamous cell carcinoma",
+   "doc_id": "PATH_01",
+   "start": 109,
+   "end": 146,
+   "evidence": "Squamous cell carcinoma, keratinising.",
+   "verified": true
+  },
+  {
+   "field": "pdl1_tps",
+   "value": 15,
+   "doc_id": "PATH_01",
+   "start": 215,
+   "end": 242,
+   "evidence": "tumour proportion score 15%",
+   "verified": true
+  },
+  {
+   "field": "molecular_status",
+   "value": "completed",
+   "doc_id": "MOL_01",
+   "start": 100,
+   "end": 117,
+   "evidence": "Status: completed",
+   "verified": true
+  },
+  {
+   "field": "molecular_method",
+   "value": "NGS",
+   "doc_id": "MOL_01",
+   "start": 44,
+   "end": 98,
+   "evidence": "Method: Next-generation sequencing panel (DNA and RNA)",
+   "verified": true
+  },
+  {
+   "field": "egfr",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 118,
+   "end": 144,
+   "evidence": "EGFR: no mutation detected",
+   "verified": true
+  },
+  {
+   "field": "alk",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 145,
+   "end": 158,
+   "evidence": "ALK: negative",
+   "verified": true
+  },
+  {
+   "field": "ros1",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 159,
+   "end": 177,
+   "evidence": "ROS1: not detected",
+   "verified": true
+  },
+  {
+   "field": "braf_v600e",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 178,
+   "end": 202,
+   "evidence": "BRAF V600E: not detected",
+   "verified": true
+  },
+  {
+   "field": "kras",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 203,
+   "end": 221,
+   "evidence": "KRAS: not detected",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 61,
+   "end": 96,
+   "evidence": "Prior cancer-directed therapy: none.",
+   "verified": true
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 98,
+   "end": 120,
+   "evidence": "Prior radiotherapy: no.",
+   "verified": true
+  },
+  {
+   "field": "resource_tier",
+   "value": "enhanced",
+   "doc_id": "TRT_01",
+   "start": 150,
+   "end": 181,
+   "evidence": "ASCO resource setting: Enhanced",
+   "verified": true
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 185,
+   "end": 202,
+   "evidence": "PET-CT: available",
+   "verified": true
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 205,
+   "end": 233,
+   "evidence": "NGS panel testing: available",
+   "verified": true
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 236,
+   "end": 264,
+   "evidence": "radiotherapy unit: available",
+   "verified": true
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 267,
+   "end": 306,
+   "evidence": "immune checkpoint inhibitors: available",
+   "verified": true
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 309,
+   "end": 344,
+   "evidence": "thoracic surgery service: available",
+   "verified": true
+  }
+ ],
+ "extraction_stats": {
+  "CLIN_01": {
+   "returned": 9,
+   "kept": 9,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "primary_site",
+     "value": "lung",
+     "evidence": "newly found lung malignancy"
+    },
+    {
+     "field": "age",
+     "value": "68",
+     "evidence": "68 yo male"
+    },
+    {
+     "field": "sex",
+     "value": "male",
+     "evidence": "68 yo male"
+    },
+    {
+     "field": "ecog",
+     "value": "2",
+     "evidence": "ECOG 2"
+    },
+    {
+     "field": "comorbidities",
+     "value": "COPD",
+     "evidence": "PMH: COPD"
+    },
+    {
+     "field": "symptoms",
+     "value": "dry cough",
+     "evidence": "Presents with dry cough"
+    },
+    {
+     "field": "symptoms",
+     "value": "chest pain",
+     "evidence": "Presents with dry cough and chest pain"
+    },
+    {
+     "field": "smoking_status",
+     "value": "current",
+     "evidence": "Smokes, 15 pack-years"
+    },
+    {
+     "field": "smoking_pack_years",
+     "value": "15",
+     "evidence": "Smokes, 15 pack-years"
+    }
+   ]
+  },
+  "RAD_01": {
+   "returned": 4,
+   "kept": 4,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "tumor_size_mm",
+     "value": "56",
+     "evidence": "measuring 56 mm in maximal dimension"
+    },
+    {
+     "field": "tumor_location",
+     "value": "left lower lobe",
+     "evidence": "mass in the left lower lobe"
+    },
+    {
+     "field": "nodal_stations",
+     "value": "7",
+     "evidence": "Enlarged node at station 7"
+    },
+    {
+     "field": "metastatic_sites",
+     "value": "none",
+     "evidence": "No distant metastases identified"
+    }
+   ]
+  },
+  "PATH_01": {
+   "returned": 2,
+   "kept": 2,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "histology",
+     "value": "squamous cell carcinoma",
+     "evidence": "Squamous cell carcinoma, keratinising."
+    },
+    {
+     "field": "pdl1_tps",
+     "value": "15",
+     "evidence": "tumour proportion score 15%"
+    }
+   ]
+  },
+  "MOL_01": {
+   "returned": 7,
+   "kept": 7,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "molecular_status",
+     "value": "completed",
+     "evidence": "Status: completed"
+    },
+    {
+     "field": "molecular_method",
+     "value": "NGS",
+     "evidence": "Method: Next-generation sequencing panel (DNA and RNA)"
+    },
+    {
+     "field": "egfr",
+     "value": "negative",
+     "evidence": "EGFR: no mutation detected"
+    },
+    {
+     "field": "alk",
+     "value": "negative",
+     "evidence": "ALK: negative"
+    },
+    {
+     "field": "ros1",
+     "value": "negative",
+     "evidence": "ROS1: not detected"
+    },
+    {
+     "field": "braf_v600e",
+     "value": "negative",
+     "evidence": "BRAF V600E: not detected"
+    },
+    {
+     "field": "kras",
+     "value": "negative",
+     "evidence": "KRAS: not detected"
+    }
+   ]
+  },
+  "TRT_01": {
+   "returned": 8,
+   "kept": 8,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "prior_treatments",
+     "value": "none",
+     "evidence": "Prior cancer-directed therapy: none."
+    },
+    {
+     "field": "prior_radiation",
+     "value": "none",
+     "evidence": "Prior radiotherapy: no."
+    },
+    {
+     "field": "resource_tier",
+     "value": "enhanced",
+     "evidence": "ASCO resource setting: Enhanced"
+    },
+    {
+     "field": "facility_pet_ct",
+     "value": "available",
+     "evidence": "PET-CT: available"
+    },
+    {
+     "field": "facility_ngs",
+     "value": "available",
+     "evidence": "NGS panel testing: available"
+    },
+    {
+     "field": "facility_radiotherapy",
+     "value": "available",
+     "evidence": "radiotherapy unit: available"
+    },
+    {
+     "field": "facility_immunotherapy",
+     "value": "available",
+     "evidence": "immune checkpoint inhibitors: available"
+    },
+    {
+     "field": "facility_thoracic_surgery",
+     "value": "available",
+     "evidence": "thoracic surgery service: available"
+    }
+   ]
+  }
+ },
+ "capsule": {
+  "case_id": "P475",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "MOL_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 112,
+      "end": 139
+     }
+    ]
+   },
+   "age": {
+    "value": 68,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 96
+     }
+    ]
+   },
+   "sex": {
+    "value": "male",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 96
+     }
+    ]
+   },
+   "ecog": {
+    "value": 2,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 314,
+      "end": 320
+     }
+    ]
+   },
+   "comorbidities": {
+    "value": [
+     "copd"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 222,
+      "end": 231
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "cough",
+     "chest pain"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 141,
+      "end": 164
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 141,
+      "end": 179
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "current",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 277,
+      "end": 298
+     }
+    ]
+   },
+   "smoking_pack_years": {
+    "value": 15,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 277,
+      "end": 298
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 56,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 119,
+      "end": 124
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "left lower lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 81,
+      "end": 108
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [
+     "7"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 168,
+      "end": 194
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 225,
+      "end": 257
+     }
+    ]
+   },
+   "histology": {
+    "value": "squamous cell carcinoma",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 109,
+      "end": 146
+     }
+    ]
+   },
+   "pdl1_tps": {
+    "value": 15,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 215,
+      "end": 242
+     }
+    ]
+   },
+   "molecular_status": {
+    "value": "completed",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 100,
+      "end": 117
+     }
+    ]
+   },
+   "molecular_method": {
+    "value": "NGS",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 44,
+      "end": 98
+     }
+    ]
+   },
+   "egfr": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 118,
+      "end": 144
+     }
+    ]
+   },
+   "alk": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 145,
+      "end": 158
+     }
+    ]
+   },
+   "ros1": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 159,
+      "end": 177
+     }
+    ]
+   },
+   "braf_v600e": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 178,
+      "end": 202
+     }
+    ]
+   },
+   "kras": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 203,
+      "end": 221
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 61,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 98,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "enhanced",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 150,
+      "end": 181
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 185,
+      "end": 202
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 205,
+      "end": 233
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 236,
+      "end": 264
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 267,
+      "end": 306
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 309,
+      "end": 344
+     }
+    ]
+   }
+  },
+  "flags": [
+   "POOR_PERFORMANCE_STATUS"
+  ],
+  "derived": {
+   "cancer": "lung",
+   "t": "T3",
+   "n": "N2a",
+   "m": "M0",
+   "stage": "IIIA",
+   "histology_group": "NSCLC",
+   "driver": null,
+   "pdl1_tps": 15,
+   "stage_bucket": "III",
+   "stage_status": "complete",
+   "unavailable": []
+  }
+ },
+ "evidence": {
+  "radiology": [
+   "STG-LUNG-TNM9",
+   "WORKUP-STAGING"
+  ],
+  "pathology": [
+   "NSCLC-FACTORS",
+   "WORKUP-BIOMARKER"
+  ],
+  "surgery": [
+   "NSCLC-III-UNRES",
+   "NSCLC-IIIA-PERIOP",
+   "NSCLC-EARLY-LOCAL",
+   "NSCLC-IV-LOCAL",
+   "NSCLC-FACTORS",
+   "WORKUP-BIOMARKER"
+  ],
+  "medical_oncology": [
+   "NSCLC-PS",
+   "NSCLC-III-UNRES",
+   "NSCLC-IIIA-PERIOP",
+   "NSCLC-III-CONSOL",
+   "NSCLC-II-ADJCHEMO",
+   "NSCLC-FACTORS"
+  ],
+  "radiation_oncology": [
+   "NSCLC-III-UNRES",
+   "NSCLC-III-DOSE",
+   "NSCLC-III-CONSOL",
+   "NSCLC-IV-LOCAL",
+   "NSCLC-PORT",
+   "NSCLC-FACTORS"
+  ],
+  "supportive_care": [
+   "NSCLC-PS",
+   "SUP-CHECKLIST",
+   "NSCLC-IV-LOCAL",
+   "TOX-CTCAE"
+  ]
+ },
+ "round1": {
+  "radiology": {
+   "case_id": "P475",
+   "agent": "radiology",
+   "assessment": "The imaging findings (RAD_01) confirm a T3N2aM0 (Stage IIIA) NSCLC in the left lower lobe, with involvement of nodal station 7. There are no signs of distant metastasis.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete according to TNM 9 criteria. The stage is IIIA.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIIA",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P475",
+   "agent": "pathology",
+   "assessment": "The patient has NSCLC, histology is squamous cell carcinoma. Molecular testing (NGS) is complete and negative for EGFR, KRAS, ALK, ROS1, BRAF V600E. PD-L1 TPS is 15%.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Histology and required biomarkers are available.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS",
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P475",
+   "agent": "surgery",
+   "assessment": "The patient has stage IIIA (T3N2aM0) NSCLC. While surgery is potentially curative, the stage IIIA classification often involves extensive nodal disease (N2) which may make complete resection challenging or associated with higher recurrence risk. Neoadjuvant therapy is often used.",
+   "recommendation": "SURGERY_AFTER_NEOADJUVANT",
+   "plan_ideal": "Given the stage IIIA disease and potentially resectable status (T3N2a), the ideal plan involves neoadjuvant systemic therapy (chemotherapy +/- immunotherapy) followed by surgical resection if the patient responds and remains a candidate. This approach aims to downstage the tumor,",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIIA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IIIA-PERIOP"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P475",
+   "agent": "medical_oncology",
+   "assessment": "The patient has resectable stage IIIA (T3N2aM0) squamous cell carcinoma NSCLC. He is male, 68 years old, current smoker (15 pack-years), with COPD and ECOG PS 2. Molecular testing is negative for EGFR, ALK, ROS1, BRAF. PD-L1 is 15%. Given the stage IIIA disease, neoadjuvant or ne",
+   "recommendation": "NEOADJUVANT_SYSTEMIC",
+   "plan_ideal": "Given the stage IIIA disease, neoadjuvant systemic therapy followed by surgery and potentially adjuvant therapy is an option. Based on KEYNOTE-671, AEGEAN, and CheckMate 77T, neoadjuvant chemotherapy plus immunotherapy (e.g., pembrolizumab, durvalumab, or nivolumab) is a standard",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIIA",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IIIA-PERIOP"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P475",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has unresectable stage IIIA (T3N2aM0) NSCLC, squamous histology, with COPD and ECOG PS 2. This stage is typically managed with definitive chemoradiation as a curative intent treatment, especially given the unresectable nature implied by the stage and the presence of N",
+   "recommendation": "DEFINITIVE_CHEMORT",
+   "plan_ideal": "Definitive chemoradiation is indicated for unresectable stage IIIA NSCLC. The patient's ECOG PS 2 is acceptable for this approach. Concurrent chemoradiation is preferred over sequential. Consolidation immunotherapy (durvalumab) post-chemoradiation should be considered, assuming a",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIIA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-III-UNRES"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P475",
+   "agent": "supportive_care",
+   "assessment": "The patient is a 68-year-old male with stage IIIA NSCLC (T3N2aM0, squamous cell carcinoma), ECOG 2, COPD, and current smoker status. He has symptoms of cough and chest pain. His ECOG performance status is 2, which meets criteria for early palliative care referral.",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Refer the patient for early palliative care consultation due to his ECOG performance status of 2 and symptoms. Offer smoking cessation support. Screen for pain, distress, nutrition, and functional decline [SUP-CHECKLIST].",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "dter": {
+  "triggered": true,
+  "threshold": 0.85,
+  "before": {
+   "cci": 0.833,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 0.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IIIA",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "after": {
+   "cci": 0.833,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 0.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IIIA",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "rounds": [
+   {
+    "agents": [
+     "surgery",
+     "radiation_oncology"
+    ],
+    "disputes": {
+     "surgery": {
+      "issue": "surgery and radiation disagree: you chose SURGERY_AFTER_NEOADJUVANT (surgery after systemic therapy) but radiation oncology chose DEFINITIVE_CHEMORT (curative chemoradiation instead of surgery). Radiation after surgery needs a planned operation; curative radiation is given instead of one. Decide whether the guideline recommends an operation for this patient.",
+      "reference": "radiation oncology: DEFINITIVE_CHEMORT",
+      "evidence_ids": [
+       "NSCLC-IIIA-PERIOP",
+       "NSCLC-III-UNRES",
+       "NSCLC-PORT"
+      ],
+      "resolved_size": false
+     },
+     "radiation_oncology": {
+      "issue": "surgery and radiation disagree: you chose DEFINITIVE_CHEMORT (curative chemoradiation instead of surgery) but surgery chose SURGERY_AFTER_NEOADJUVANT (surgery after systemic therapy). Radiation after surgery needs a planned operation; curative radiation is given instead of one. Decide whether the guideline recommends an operation for this patient.",
+      "reference": "surgery: SURGERY_AFTER_NEOADJUVANT",
+      "evidence_ids": [
+       "NSCLC-IIIA-PERIOP",
+       "NSCLC-III-UNRES",
+       "NSCLC-PORT"
+      ],
+      "resolved_size": false
+     }
+    },
+    "cci_after": 0.833
+   }
+  ],
+  "escalated": true
+ },
+ "final": {
+  "radiology": {
+   "case_id": "P475",
+   "agent": "radiology",
+   "assessment": "The imaging findings (RAD_01) confirm a T3N2aM0 (Stage IIIA) NSCLC in the left lower lobe, with involvement of nodal station 7. There are no signs of distant metastasis.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete according to TNM 9 criteria. The stage is IIIA.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIIA",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P475",
+   "agent": "pathology",
+   "assessment": "The patient has NSCLC, histology is squamous cell carcinoma. Molecular testing (NGS) is complete and negative for EGFR, KRAS, ALK, ROS1, BRAF V600E. PD-L1 TPS is 15%.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Histology and required biomarkers are available.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS",
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P475",
+   "agent": "surgery",
+   "assessment": "The patient has stage IIIA (T3N2aM0) NSCLC, squamous cell carcinoma histology, ECOG 2, and comorbidities (COPD). He is a current smoker with a 15 pack-year history. Given the stage IIIA disease, surgery is potentially curative but often requires neoadjuvant therapy. The patient's",
+   "recommendation": "SURGERY_AFTER_NEOADJUVANT",
+   "plan_ideal": "Neoadjuvant systemic therapy (chemotherapy +/- immunotherapy) followed by surgical resection is a standard approach for resectable stage IIIA NSCLC, aiming for cure. The patient's comorbidities and performance status (ECOG 2) need careful consideration for tolerating neoadjuvant/",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIIA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IIIA-PERIOP"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P475",
+   "agent": "medical_oncology",
+   "assessment": "The patient has resectable stage IIIA (T3N2aM0) squamous cell carcinoma NSCLC. He is male, 68 years old, current smoker (15 pack-years), with COPD and ECOG PS 2. Molecular testing is negative for EGFR, ALK, ROS1, BRAF. PD-L1 is 15%. Given the stage IIIA disease, neoadjuvant or ne",
+   "recommendation": "NEOADJUVANT_SYSTEMIC",
+   "plan_ideal": "Given the stage IIIA disease, neoadjuvant systemic therapy followed by surgery and potentially adjuvant therapy is an option. Based on KEYNOTE-671, AEGEAN, and CheckMate 77T, neoadjuvant chemotherapy plus immunotherapy (e.g., pembrolizumab, durvalumab, or nivolumab) is a standard",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIIA",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IIIA-PERIOP"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P475",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has unresectable stage IIIA (T3N2aM0) squamous cell carcinoma NSCLC. Given the stage and performance status (ECOG 2), definitive chemoradiation is a standard curative option, especially considering the patient's comorbidities (COPD) and smoking history which might put",
+   "recommendation": "DEFINITIVE_CHEMORT",
+   "plan_ideal": "Definitive chemoradiation is indicated for unresectable stage IIIA NSCLC. The patient's comorbidities and performance status are compatible with this approach. The specific chemotherapy regimen and radiation dose/fractionation would be determined based on institutional protocols,",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIIA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-III-UNRES"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P475",
+   "agent": "supportive_care",
+   "assessment": "The patient is a 68-year-old male with stage IIIA NSCLC (T3N2aM0, squamous cell carcinoma), ECOG 2, COPD, and current smoker status. He has symptoms of cough and chest pain. His ECOG performance status is 2, which meets criteria for early palliative care referral.",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Refer the patient for early palliative care consultation due to his ECOG performance status of 2 and symptoms. Offer smoking cessation support. Screen for pain, distress, nutrition, and functional decline [SUP-CHECKLIST].",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "board": {
+  "stage": "IIIA",
+  "stage_status": "complete",
+  "intent": "curative",
+  "guideline_ideal_plan": "surgery: Neoadjuvant systemic therapy (chemotherapy +/- immunotherapy) followed by surgical resection is a standard approach for resectable stage IIIA NSCLC, aiming for cure. The patient's comorbidities and performance status (ECOG 2) need careful consideration for tolerating neoadjuvant/ | medical oncology: Given the stage IIIA disease, neoadjuvant systemic therapy followed by surgery and potentially adjuvant therapy is an option. Based on KEYNOTE-671, AEGEAN, and CheckMate 77T, neoadjuvant chemotherapy plus immunotherapy (e.g., pembrolizumab, durvalumab, or nivolumab) is a standard | radiation oncology: Definitive chemoradiation is indicated for unresectable stage IIIA NSCLC. The patient's comorbidities and performance status are compatible with this approach. The specific chemotherapy regimen and radiation dose/fractionation would be determined based on institutional protocols,",
+  "resource_adapted_plan": null,
+  "missing": [],
+  "flags": [
+   "POOR_PERFORMANCE_STATUS"
+  ],
+  "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+  "clinician_review_required": true
+ },
+ "timing": {
+  "extraction_s": 62.12,
+  "total_s": 207.03
+ },
+ "calls": [
+  {
+   "prompt_tokens": 528,
+   "completion_tokens": 228,
+   "prompt_seconds": 2.169257,
+   "gen_seconds": 19.039791,
+   "tag": "extract:CLIN_01",
+   "seconds": 21.61,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 368,
+   "completion_tokens": 63,
+   "prompt_seconds": 3.419652,
+   "gen_seconds": 6.750974,
+   "tag": "extract:PATH_01",
+   "seconds": 10.55,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 553,
+   "completion_tokens": 115,
+   "prompt_seconds": 3.806945,
+   "gen_seconds": 13.817986,
+   "tag": "extract:RAD_01",
+   "seconds": 18.01,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 442,
+   "completion_tokens": 183,
+   "prompt_seconds": 1.961576,
+   "gen_seconds": 20.861427,
+   "tag": "extract:MOL_01",
+   "seconds": 23.1,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 452,
+   "completion_tokens": 210,
+   "prompt_seconds": 1.958291,
+   "gen_seconds": 20.111718,
+   "tag": "extract:TRT_01",
+   "seconds": 22.5,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1122,
+   "completion_tokens": 165,
+   "prompt_seconds": 8.780744,
+   "gen_seconds": 17.745417,
+   "tag": "agent:radiology",
+   "seconds": 27.01,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1057,
+   "completion_tokens": 170,
+   "prompt_seconds": 6.329503,
+   "gen_seconds": 23.251461,
+   "tag": "agent:pathology",
+   "seconds": 30.05,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1329,
+   "completion_tokens": 239,
+   "prompt_seconds": 3.377008,
+   "gen_seconds": 30.129284,
+   "tag": "agent:surgery",
+   "seconds": 33.6,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1508,
+   "completion_tokens": 282,
+   "prompt_seconds": 4.371183,
+   "gen_seconds": 34.930326,
+   "tag": "agent:medical_oncology",
+   "seconds": 39.74,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1443,
+   "completion_tokens": 239,
+   "prompt_seconds": 3.87734,
+   "gen_seconds": 29.771016,
+   "tag": "agent:radiation_oncology",
+   "seconds": 34.27,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1170,
+   "completion_tokens": 227,
+   "prompt_seconds": 3.050448,
+   "gen_seconds": 24.428589,
+   "tag": "agent:supportive_care",
+   "seconds": 28.07,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1501,
+   "completion_tokens": 240,
+   "prompt_seconds": 3.270542,
+   "gen_seconds": 20.816292,
+   "tag": "agent:surgery:dter",
+   "seconds": 25.23,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1652,
+   "completion_tokens": 224,
+   "prompt_seconds": 1.754869,
+   "gen_seconds": 19.578572,
+   "tag": "agent:radiation_oncology:dter",
+   "seconds": 21.82,
+   "parse_ok": true
+  }
+ ],
+ "prompt": {
+  "shared_prefix_chars": 2064,
+  "parallel": 2
+ }
+}

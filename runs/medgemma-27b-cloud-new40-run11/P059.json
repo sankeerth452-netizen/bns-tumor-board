@@ -1,0 +1,1134 @@
+{
+ "case_id": "P059",
+ "backend": "ollama",
+ "model": "medgemma:27b",
+ "extracted_facts": [
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 118,
+   "end": 143,
+   "evidence": "suspected lung malignancy",
+   "verified": true
+  },
+  {
+   "field": "age",
+   "value": 64,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 101,
+   "evidence": "64-year-old man",
+   "verified": true
+  },
+  {
+   "field": "sex",
+   "value": "male",
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 101,
+   "evidence": "64-year-old man",
+   "verified": true
+  },
+  {
+   "field": "ecog",
+   "value": 2,
+   "doc_id": "CLIN_01",
+   "start": 300,
+   "end": 311,
+   "evidence": "PS 2 (ECOG)",
+   "verified": true
+  },
+  {
+   "field": "comorbidities",
+   "value": "copd",
+   "doc_id": "CLIN_01",
+   "start": 233,
+   "end": 242,
+   "evidence": "PMH: COPD",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "chest pain",
+   "doc_id": "CLIN_01",
+   "start": 159,
+   "end": 179,
+   "evidence": "pleuritic chest pain",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "cough",
+   "doc_id": "CLIN_01",
+   "start": 184,
+   "end": 193,
+   "evidence": "dry cough",
+   "verified": true
+  },
+  {
+   "field": "smoking_status",
+   "value": "former",
+   "doc_id": "CLIN_01",
+   "start": 253,
+   "end": 262,
+   "evidence": "Ex-smoker",
+   "verified": true
+  },
+  {
+   "field": "smoking_pack_years",
+   "value": 25,
+   "doc_id": "CLIN_01",
+   "start": 264,
+   "end": 284,
+   "evidence": "25 pack-year history",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 85,
+   "doc_id": "RAD_01",
+   "start": 108,
+   "end": 145,
+   "evidence": "measuring 8.5 cm in maximal dimension",
+   "verified": true
+  },
+  {
+   "field": "tumor_location",
+   "value": "left lower lobe",
+   "doc_id": "RAD_01",
+   "start": 70,
+   "end": 107,
+   "evidence": "irregular mass in the left lower lobe",
+   "verified": true
+  },
+  {
+   "field": "nodal_stations",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 168,
+   "end": 207,
+   "evidence": "No hilar or mediastinal lymphadenopathy",
+   "verified": true
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "adrenal:multiple",
+   "doc_id": "RAD_01",
+   "start": 210,
+   "end": 247,
+   "evidence": "There are multiple adrenal metastases",
+   "verified": true
+  },
+  {
+   "field": "histology",
+   "value": "small cell carcinoma",
+   "doc_id": "PATH_01",
+   "start": 109,
+   "end": 129,
+   "evidence": "Small cell carcinoma.",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 61,
+   "end": 96,
+   "evidence": "Prior cancer-directed therapy: none.",
+   "verified": true
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 98,
+   "end": 120,
+   "evidence": "Prior radiotherapy: no.",
+   "verified": true
+  },
+  {
+   "field": "resource_tier",
+   "value": "maximal",
+   "doc_id": "TRT_01",
+   "start": 150,
+   "end": 180,
+   "evidence": "ASCO resource setting: Maximal",
+   "verified": true
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 184,
+   "end": 201,
+   "evidence": "PET-CT: available",
+   "verified": true
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 204,
+   "end": 232,
+   "evidence": "NGS panel testing: available",
+   "verified": true
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 235,
+   "end": 263,
+   "evidence": "radiotherapy unit: available",
+   "verified": true
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 266,
+   "end": 305,
+   "evidence": "immune checkpoint inhibitors: available",
+   "verified": true
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 308,
+   "end": 343,
+   "evidence": "thoracic surgery service: available",
+   "verified": true
+  }
+ ],
+ "extraction_stats": {
+  "CLIN_01": {
+   "returned": 9,
+   "kept": 9,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "primary_site",
+     "value": "lung",
+     "evidence": "suspected lung malignancy"
+    },
+    {
+     "field": "age",
+     "value": "64",
+     "evidence": "64-year-old man"
+    },
+    {
+     "field": "sex",
+     "value": "male",
+     "evidence": "64-year-old man"
+    },
+    {
+     "field": "ecog",
+     "value": "2",
+     "evidence": "PS 2 (ECOG)"
+    },
+    {
+     "field": "comorbidities",
+     "value": "COPD",
+     "evidence": "PMH: COPD"
+    },
+    {
+     "field": "symptoms",
+     "value": "pleuritic chest pain",
+     "evidence": "pleuritic chest pain"
+    },
+    {
+     "field": "symptoms",
+     "value": "dry cough",
+     "evidence": "dry cough"
+    },
+    {
+     "field": "smoking_status",
+     "value": "former",
+     "evidence": "Ex-smoker"
+    },
+    {
+     "field": "smoking_pack_years",
+     "value": "25",
+     "evidence": "25 pack-year history"
+    }
+   ]
+  },
+  "RAD_01": {
+   "returned": 4,
+   "kept": 4,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "tumor_size_mm",
+     "value": "85",
+     "evidence": "measuring 8.5 cm in maximal dimension"
+    },
+    {
+     "field": "tumor_location",
+     "value": "left lower lobe",
+     "evidence": "irregular mass in the left lower lobe"
+    },
+    {
+     "field": "nodal_stations",
+     "value": "none",
+     "evidence": "No hilar or mediastinal lymphadenopathy"
+    },
+    {
+     "field": "metastatic_sites",
+     "value": "site:multiple",
+     "evidence": "There are multiple adrenal metastases"
+    }
+   ]
+  },
+  "PATH_01": {
+   "returned": 2,
+   "kept": 1,
+   "rejected": [
+    {
+     "reason": "placeholder value with no supporting quote (invented)",
+     "field": "pdl1_tps",
+     "value": "none",
+     "evidence": "PD-L1 testing was not performed."
+    }
+   ],
+   "salvaged": false,
+   "fabricated": 1,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "histology",
+     "value": "small cell carcinoma",
+     "evidence": "Small cell carcinoma."
+    },
+    {
+     "field": "pdl1_tps",
+     "value": "none",
+     "evidence": "PD-L1 testing was not performed."
+    }
+   ]
+  },
+  "TRT_01": {
+   "returned": 8,
+   "kept": 8,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "prior_treatments",
+     "value": "none",
+     "evidence": "Prior cancer-directed therapy: none."
+    },
+    {
+     "field": "prior_radiation",
+     "value": "none",
+     "evidence": "Prior radiotherapy: no."
+    },
+    {
+     "field": "resource_tier",
+     "value": "maximal",
+     "evidence": "ASCO resource setting: Maximal"
+    },
+    {
+     "field": "facility_pet_ct",
+     "value": "available",
+     "evidence": "PET-CT: available"
+    },
+    {
+     "field": "facility_ngs",
+     "value": "available",
+     "evidence": "NGS panel testing: available"
+    },
+    {
+     "field": "facility_radiotherapy",
+     "value": "available",
+     "evidence": "radiotherapy unit: available"
+    },
+    {
+     "field": "facility_immunotherapy",
+     "value": "available",
+     "evidence": "immune checkpoint inhibitors: available"
+    },
+    {
+     "field": "facility_thoracic_surgery",
+     "value": "available",
+     "evidence": "thoracic surgery service: available"
+    }
+   ]
+  }
+ },
+ "capsule": {
+  "case_id": "P059",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 118,
+      "end": 143
+     }
+    ]
+   },
+   "age": {
+    "value": 64,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 101
+     }
+    ]
+   },
+   "sex": {
+    "value": "male",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 101
+     }
+    ]
+   },
+   "ecog": {
+    "value": 2,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 300,
+      "end": 311
+     }
+    ]
+   },
+   "comorbidities": {
+    "value": [
+     "copd"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 233,
+      "end": 242
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "chest pain",
+     "cough"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 159,
+      "end": 179
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 184,
+      "end": 193
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "former",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 253,
+      "end": 262
+     }
+    ]
+   },
+   "smoking_pack_years": {
+    "value": 25,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 264,
+      "end": 284
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 85,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 108,
+      "end": 145
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "left lower lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 70,
+      "end": 107
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 168,
+      "end": 207
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [
+     "adrenal:multiple"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 210,
+      "end": 247
+     }
+    ]
+   },
+   "histology": {
+    "value": "small cell carcinoma",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 109,
+      "end": 129
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 61,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 98,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "maximal",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 150,
+      "end": 180
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 184,
+      "end": 201
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 204,
+      "end": 232
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 235,
+      "end": 263
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 266,
+      "end": 305
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 308,
+      "end": 343
+     }
+    ]
+   }
+  },
+  "flags": [
+   "POOR_PERFORMANCE_STATUS"
+  ],
+  "derived": {
+   "cancer": "lung",
+   "t": "T4",
+   "n": "N0",
+   "m": "M1c1",
+   "stage": "IVB",
+   "histology_group": "SCLC",
+   "sclc_extent": "extensive",
+   "stage_bucket": "IV",
+   "stage_status": "complete",
+   "unavailable": []
+  }
+ },
+ "evidence": {
+  "radiology": [
+   "SCLC-STAGE",
+   "STG-LUNG-TNM9",
+   "WORKUP-STAGING"
+  ],
+  "pathology": [
+   "SCLC-STAGE",
+   "WORKUP-BIOMARKER"
+  ],
+  "surgery": [
+   "SCLC-LD",
+   "WORKUP-BIOMARKER",
+   "STG-LUNG-TNM9",
+   "WORKUP-STAGING"
+  ],
+  "medical_oncology": [
+   "SCLC-ED",
+   "SCLC-STAGE",
+   "SCLC-LD",
+   "WORKUP-BIOMARKER",
+   "TOX-CTCAE",
+   "WORKUP-STAGING"
+  ],
+  "radiation_oncology": [
+   "SCLC-ED",
+   "SCLC-STAGE",
+   "SCLC-LD",
+   "WORKUP-BIOMARKER",
+   "STG-LUNG-TNM9",
+   "WORKUP-STAGING"
+  ],
+  "supportive_care": [
+   "SUP-CHECKLIST",
+   "TOX-CTCAE"
+  ]
+ },
+ "round1": {
+  "radiology": {
+   "case_id": "P059",
+   "agent": "radiology",
+   "assessment": "The imaging shows a T4 primary tumor in the left lower lobe with multiple adrenal metastases (M1c1). There is no evidence of nodal involvement (N0). This corresponds to Stage IVB extensive-stage SCLC according to TNM 9 and AJCC 8.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete. The patient has extensive-stage SCLC (IVB).",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9",
+    "SCLC-STAGE"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P059",
+   "agent": "pathology",
+   "assessment": "The pathology confirms extensive-stage small cell lung carcinoma (SCLC). The histology is small cell carcinoma.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Biomarker testing is complete. The stage is IVB extensive SCLC. Treatment recommendations are based on this information.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P059",
+   "agent": "surgery",
+   "assessment": "The patient has extensive-stage small cell lung cancer (SCLC) with metastasis to the adrenal glands (M1c1, Stage IVB). Surgical resection is not a curative option for extensive-stage SCLC.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Systemic therapy (chemotherapy +/- immunotherapy) is the standard of care for extensive-stage SCLC. Given the patient's age, comorbidities (COPD), and ECOG performance status (2), systemic therapy is indicated. Surgery is not considered for extensive stage disease.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P059",
+   "agent": "medical_oncology",
+   "assessment": "The patient has extensive-stage small cell lung cancer (SCLC) M1c1 (adrenal metastases), confirmed by pathology and imaging. He is a former smoker with a significant smoking history (25 pack-years), is 64 years old, has COPD, and an ECOG performance status of 2. Given the stage (",
+   "recommendation": "CHEMOTHERAPY",
+   "plan_ideal": "The guideline recommends platinum plus etoposide with an immune checkpoint inhibitor (atezolizumab or durvalumab) for extensive-stage SCLC. Thoracic radiation therapy is considered for responders. Surgery is not indicated. Given the patient's ECOG PS of 2 and extensive stage, the",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-ED"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P059",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has extensive-stage small cell lung cancer (SCLC) M1c1 (IVB stage). Systemic therapy is the primary treatment modality for extensive-stage SCLC. Radiation therapy is typically reserved for patients who respond to systemic therapy, often for palliative purposes or in a",
+   "recommendation": "NO_RADIATION_IN_PLAN",
+   "plan_ideal": "Systemic therapy (platinum plus etoposide plus atezolizumab or durvalumab) is the standard of care for extensive-stage SCLC. Thoracic radiation may be considered for responders, but it is not part of the initial plan.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-ED"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P059",
+   "agent": "supportive_care",
+   "assessment": "The patient is 64 years old, has extensive stage IVB (M1c1) small cell lung cancer, an ECOG performance status of 2, and comorbidities including COPD. He presents with symptoms of chest pain and cough. Given the extensive stage disease and ECOG PS of 2, he meets criteria for an P",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Refer the patient for early palliative care consultation due to extensive stage cancer and ECOG performance status of 2. Address symptoms like chest pain and cough. Screen for pain, distress, nutrition, and functional decline [SUP-CHECKLIST].",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "dter": {
+  "triggered": true,
+  "threshold": 0.85,
+  "before": {
+   "cci": 0.917,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 0.5,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IVB",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "after": {
+   "cci": 0.917,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 0.5,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IVB",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "rounds": [
+   {
+    "agents": [
+     "medical_oncology"
+    ],
+    "disputes": {
+     "medical_oncology": {
+      "issue": "your intent 'palliative' conflicts with the board majority 'curative'.",
+      "reference": "metastatic=True",
+      "evidence_ids": [],
+      "resolved_size": false
+     }
+    },
+    "cci_after": 0.917
+   }
+  ],
+  "escalated": false
+ },
+ "final": {
+  "radiology": {
+   "case_id": "P059",
+   "agent": "radiology",
+   "assessment": "The imaging shows a T4 primary tumor in the left lower lobe with multiple adrenal metastases (M1c1). There is no evidence of nodal involvement (N0). This corresponds to Stage IVB extensive-stage SCLC according to TNM 9 and AJCC 8.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete. The patient has extensive-stage SCLC (IVB).",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9",
+    "SCLC-STAGE"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P059",
+   "agent": "pathology",
+   "assessment": "The pathology confirms extensive-stage small cell lung carcinoma (SCLC). The histology is small cell carcinoma.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Biomarker testing is complete. The stage is IVB extensive SCLC. Treatment recommendations are based on this information.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P059",
+   "agent": "surgery",
+   "assessment": "The patient has extensive-stage small cell lung cancer (SCLC) with metastasis to the adrenal glands (M1c1, Stage IVB). Surgical resection is not a curative option for extensive-stage SCLC.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Systemic therapy (chemotherapy +/- immunotherapy) is the standard of care for extensive-stage SCLC. Given the patient's age, comorbidities (COPD), and ECOG performance status (2), systemic therapy is indicated. Surgery is not considered for extensive stage disease.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P059",
+   "agent": "medical_oncology",
+   "assessment": "The patient has extensive-stage small cell lung cancer (SCLC) M1c1 (metastasis to adrenal glands), confirmed by pathology and radiology. The patient is a former smoker with a significant smoking history (25 pack-years), is 64 years old, has COPD, and an ECOG performance status of",
+   "recommendation": "CHEMOTHERAPY",
+   "plan_ideal": "Given the extensive stage (IVB) SCLC, the standard of care is systemic therapy. The guideline recommends platinum plus etoposide with an immune checkpoint inhibitor (atezolizumab or durvalumab) for extensive-stage SCLC. Thoracic radiation therapy is considered for responders. The",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-ED"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P059",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has extensive-stage small cell lung cancer (SCLC) M1c1 (IVB stage). Systemic therapy is the primary treatment modality for extensive-stage SCLC. Radiation therapy is typically reserved for patients who respond to systemic therapy, often for palliative purposes or in a",
+   "recommendation": "NO_RADIATION_IN_PLAN",
+   "plan_ideal": "Systemic therapy (platinum plus etoposide plus atezolizumab or durvalumab) is the standard of care for extensive-stage SCLC. Thoracic radiation may be considered for responders, but it is not part of the initial plan.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-ED"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P059",
+   "agent": "supportive_care",
+   "assessment": "The patient is 64 years old, has extensive stage IVB (M1c1) small cell lung cancer, an ECOG performance status of 2, and comorbidities including COPD. He presents with symptoms of chest pain and cough. Given the extensive stage disease and ECOG PS of 2, he meets criteria for an P",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Refer the patient for early palliative care consultation due to extensive stage cancer and ECOG performance status of 2. Address symptoms like chest pain and cough. Screen for pain, distress, nutrition, and functional decline [SUP-CHECKLIST].",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "board": {
+  "stage": "IVB",
+  "stage_status": "complete",
+  "intent": "curative",
+  "guideline_ideal_plan": "surgery: Systemic therapy (chemotherapy +/- immunotherapy) is the standard of care for extensive-stage SCLC. Given the patient's age, comorbidities (COPD), and ECOG performance status (2), systemic therapy is indicated. Surgery is not considered for extensive stage disease. | medical oncology: Given the extensive stage (IVB) SCLC, the standard of care is systemic therapy. The guideline recommends platinum plus etoposide with an immune checkpoint inhibitor (atezolizumab or durvalumab) for extensive-stage SCLC. Thoracic radiation therapy is considered for responders. The | radiation oncology: Systemic therapy (platinum plus etoposide plus atezolizumab or durvalumab) is the standard of care for extensive-stage SCLC. Thoracic radiation may be considered for responders, but it is not part of the initial plan.",
+  "resource_adapted_plan": null,
+  "missing": [],
+  "flags": [
+   "POOR_PERFORMANCE_STATUS"
+  ],
+  "status": "READY FOR CLINICIAN REVIEW",
+  "clinician_review_required": true
+ },
+ "timing": {
+  "extraction_s": 47.75,
+  "total_s": 147.91
+ },
+ "calls": [
+  {
+   "prompt_tokens": 498,
+   "completion_tokens": 225,
+   "prompt_seconds": 1.891116,
+   "gen_seconds": 17.618367,
+   "tag": "extract:CLIN_01",
+   "seconds": 20.03,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 354,
+   "completion_tokens": 58,
+   "prompt_seconds": 3.12473,
+   "gen_seconds": 5.238987,
+   "tag": "extract:PATH_01",
+   "seconds": 8.81,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 542,
+   "completion_tokens": 120,
+   "prompt_seconds": 3.516812,
+   "gen_seconds": 12.039837,
+   "tag": "extract:RAD_01",
+   "seconds": 15.99,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 452,
+   "completion_tokens": 210,
+   "prompt_seconds": 1.652954,
+   "gen_seconds": 16.931774,
+   "tag": "extract:TRT_01",
+   "seconds": 18.91,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 898,
+   "completion_tokens": 131,
+   "prompt_seconds": 4.856524,
+   "gen_seconds": 13.737119,
+   "tag": "agent:pathology",
+   "seconds": 19.16,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1003,
+   "completion_tokens": 182,
+   "prompt_seconds": 7.128238,
+   "gen_seconds": 19.052626,
+   "tag": "agent:radiology",
+   "seconds": 26.75,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1094,
+   "completion_tokens": 206,
+   "prompt_seconds": 3.172771,
+   "gen_seconds": 22.097799,
+   "tag": "agent:surgery",
+   "seconds": 25.36,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1265,
+   "completion_tokens": 225,
+   "prompt_seconds": 3.417122,
+   "gen_seconds": 25.098795,
+   "tag": "agent:medical_oncology",
+   "seconds": 28.91,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1306,
+   "completion_tokens": 205,
+   "prompt_seconds": 4.004981,
+   "gen_seconds": 21.674728,
+   "tag": "agent:radiation_oncology",
+   "seconds": 26.16,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 889,
+   "completion_tokens": 229,
+   "prompt_seconds": 2.11601,
+   "gen_seconds": 20.283554,
+   "tag": "agent:supportive_care",
+   "seconds": 22.94,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1330,
+   "completion_tokens": 220,
+   "prompt_seconds": 2.67013,
+   "gen_seconds": 17.847167,
+   "tag": "agent:medical_oncology:dter",
+   "seconds": 21.56,
+   "parse_ok": true
+  }
+ ],
+ "prompt": {
+  "shared_prefix_chars": 1480,
+  "parallel": 2
+ }
+}

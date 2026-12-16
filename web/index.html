@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BNS Tumour Board · Idea 1 · Shared MedGemma</title>
+  <meta name="description" content="Research prototype: a text-only virtual tumour board for lung and breast cancer on one shared MedGemma model, tested on guideline-grounded synthetic patients.">
+  <meta name="theme-color" content="#14304A">
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="rail">
+      <a class="brand" href="#/">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><g fill="currentColor"><circle cx="16" cy="6.5" r="2.4"/><circle cx="24.2" cy="11.2" r="2.4"/><circle cx="24.2" cy="20.8" r="2.4"/><circle cx="16" cy="25.5" r="2.4"/><circle cx="7.8" cy="20.8" r="2.4"/><circle cx="7.8" cy="11.2" r="2.4"/></g><circle cx="16" cy="16" r="3.6" fill="currentColor" opacity=".35"/></svg>
+        </span>
+        <span>
+          <span class="brand__name">BNS Tumour Board</span>
+          <span class="brand__sub">Idea 1 · shared MedGemma</span>
+        </span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#/" data-route="overview">Overview</a>
+        <a href="#/cases" data-route="cases">Cases</a>
+        <a href="#/evaluation" data-route="evaluation">Evaluation</a>
+        <a href="#/data" data-route="data">Synthetic data</a>
+        <a href="#/guidelines" data-route="guidelines">Guidelines &amp; sources</a>
+        <a href="#/method" data-route="method">How Idea 1 works</a>
+      </nav>
+      <div class="rail__foot">
+        <div class="synthetic-badge">Synthetic patients only</div>
+        <p>Research prototype. Not for clinical use. Every output needs clinician review.</p>
+        <div id="modelStatus" class="model-status">Checking model…</div>
+      </div>
+    </aside>
+    <main class="main" id="view" tabindex="-1">
+      <div class="loading">Loading…</div>
+    </main>
+  </div>
+  <div id="pop" class="pop" hidden></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

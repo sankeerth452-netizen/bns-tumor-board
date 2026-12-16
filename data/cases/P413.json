@@ -1,0 +1,911 @@
+{
+ "case_id": "P413",
+ "synthetic": true,
+ "cancer": "lung",
+ "scenarios": [],
+ "truth": {
+  "case_id": "P413",
+  "cancer": "lung",
+  "population": "western",
+  "age": 67,
+  "sex": "male",
+  "ecog": 2,
+  "smoking_status": "current",
+  "smoking_pack_years": 15,
+  "comorbidities": [
+   "type 2 diabetes"
+  ],
+  "symptoms": [
+   "dyspnoea",
+   "weight loss",
+   "chest pain"
+  ],
+  "histology": "non-small cell carcinoma NOS",
+  "histology_group": "NSCLC",
+  "side": "R",
+  "tumor_location": "right lower lobe",
+  "tumor_size_mm": 38,
+  "descriptors": [],
+  "nodal_stations": [
+   "2R"
+  ],
+  "metastases": [],
+  "t": "T2a",
+  "n": "N2a",
+  "m": "M0",
+  "stage": "IIIA",
+  "sclc_extent": null,
+  "drivers": {
+   "egfr": "negative",
+   "alk": "negative",
+   "ros1": "negative",
+   "braf_v600e": "negative",
+   "kras": "negative"
+  },
+  "pdl1_tps": 45,
+  "facility": {
+   "tier": "enhanced",
+   "pet_ct": true,
+   "ngs": true,
+   "radiotherapy": true,
+   "immunotherapy": true,
+   "pertuzumab": true,
+   "trastuzumab": true,
+   "cdk46": true,
+   "parp": true,
+   "thoracic_surgery": true
+  },
+  "prior_treatments": [],
+  "prior_radiation": false,
+  "toxicities": []
+ },
+ "documents": [
+  {
+   "doc_id": "CLIN_01",
+   "type": "clinical_note",
+   "title": "Oncology new patient consultation",
+   "date": "2026-02-14",
+   "text": "ONCOLOGY NEW PATIENT CONSULTATION\nDate: 2026-02-14    Patient: [SYNTHETIC] P413\n\nHPI: 67-year-old male referred for a newly found lung malignancy. Presents with exertional breathlessness, weight loss and chest pain. Denies haemoptysis and headache. \n\nPMH: type 2 diabetes. ?history of TIA - records awaited. \nSocial: Current smoker, 15 pack-year history.\n\nExamination: ECOG 2. Ambulatory, up more than half the day.\n\nPlan: complete staging and tissue work-up; discuss at multidisciplinary tumour board.\n"
+  },
+  {
+   "doc_id": "RAD_01",
+   "type": "radiology",
+   "title": "Radiology report",
+   "date": "2026-02-19",
+   "text": "PET-CT SKULL BASE TO MID-THIGH\nDate: 2026-02-19\n\nFINDINGS:\nThere is a spiculated mass in the right lower lobe measuring 3.8 cm in maximal dimension, intensely FDG-avid. \nEnlarged node at station 2R, 19 mm short axis, FDG-avid. \nNo evidence of distant metastatic disease. \n\nIMPRESSION:\nPrimary lung malignancy as described. Clinical stage: cT2a cN2a cM0.\n"
+  },
+  {
+   "doc_id": "PATH_01",
+   "type": "pathology",
+   "title": "Surgical pathology report",
+   "date": "2026-02-22",
+   "text": "SURGICAL PATHOLOGY REPORT\nDate: 2026-02-22\nSpecimen: CT-guided core biopsy, right lower lobe mass\n\nDIAGNOSIS:\nNon-small cell carcinoma, not otherwise specified.\n\nIMMUNOHISTOCHEMISTRY: TTF-1 and p40 equivocal; limited material.\nPD-L1 (22C3): tumour proportion score 45%.\n\nComment: findings reviewed at departmental consensus.\n"
+  },
+  {
+   "doc_id": "MOL_01",
+   "type": "molecular",
+   "title": "Molecular pathology report",
+   "date": "2026-03-02",
+   "text": "MOLECULAR PATHOLOGY REPORT\nDate: 2026-03-02\nMethod: Next-generation sequencing panel (DNA and RNA)\n\nStatus: completed\nEGFR: no mutation detected\nALK: negative\nROS1: not detected\nBRAF V600E: not detected\nKRAS: not detected\n"
+  },
+  {
+   "doc_id": "TRT_01",
+   "type": "treatment",
+   "title": "Treatment history and resources",
+   "date": "2026-02-15",
+   "text": "TREATMENT HISTORY AND SERVICE AVAILABILITY\nDate: 2026-02-15\n\nPrior cancer-directed therapy: none.\nPrior radiotherapy: no.\n\nTreating centre resources (ASCO resource setting: Enhanced)\n- PET-CT: available\n- NGS panel testing: available\n- radiotherapy unit: available\n- immune checkpoint inhibitors: available\n- thoracic surgery service: available\n"
+  }
+ ],
+ "gold_facts": [
+  {
+   "field": "age",
+   "value": 67,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 88,
+   "text": "67"
+  },
+  {
+   "field": "sex",
+   "value": "male",
+   "doc_id": "CLIN_01",
+   "start": 98,
+   "end": 102,
+   "text": "male"
+  },
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 130,
+   "end": 134,
+   "text": "lung"
+  },
+  {
+   "field": "symptoms",
+   "value": "dyspnoea",
+   "doc_id": "CLIN_01",
+   "start": 161,
+   "end": 186,
+   "text": "exertional breathlessness"
+  },
+  {
+   "field": "symptoms",
+   "value": "weight loss",
+   "doc_id": "CLIN_01",
+   "start": 188,
+   "end": 199,
+   "text": "weight loss"
+  },
+  {
+   "field": "symptoms",
+   "value": "chest pain",
+   "doc_id": "CLIN_01",
+   "start": 204,
+   "end": 214,
+   "text": "chest pain"
+  },
+  {
+   "field": "comorbidities",
+   "value": "type 2 diabetes",
+   "doc_id": "CLIN_01",
+   "start": 256,
+   "end": 271,
+   "text": "type 2 diabetes"
+  },
+  {
+   "field": "smoking_status",
+   "value": "current",
+   "doc_id": "CLIN_01",
+   "start": 317,
+   "end": 331,
+   "text": "Current smoker"
+  },
+  {
+   "field": "smoking_pack_years",
+   "value": 15,
+   "doc_id": "CLIN_01",
+   "start": 333,
+   "end": 335,
+   "text": "15"
+  },
+  {
+   "field": "ecog",
+   "value": 2,
+   "doc_id": "CLIN_01",
+   "start": 369,
+   "end": 375,
+   "text": "ECOG 2"
+  },
+  {
+   "field": "tumor_location",
+   "value": "right lower lobe",
+   "doc_id": "RAD_01",
+   "start": 93,
+   "end": 109,
+   "text": "right lower lobe"
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 38,
+   "doc_id": "RAD_01",
+   "start": 120,
+   "end": 126,
+   "text": "3.8 cm"
+  },
+  {
+   "field": "nodal_stations",
+   "value": "2R",
+   "doc_id": "RAD_01",
+   "start": 195,
+   "end": 197,
+   "text": "2R"
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 228,
+   "end": 269,
+   "text": "No evidence of distant metastatic disease"
+  },
+  {
+   "field": "clinical_t",
+   "value": "T2a",
+   "doc_id": "RAD_01",
+   "start": 340,
+   "end": 343,
+   "text": "T2a"
+  },
+  {
+   "field": "clinical_n",
+   "value": "N2a",
+   "doc_id": "RAD_01",
+   "start": 345,
+   "end": 348,
+   "text": "N2a"
+  },
+  {
+   "field": "clinical_m",
+   "value": "M0",
+   "doc_id": "RAD_01",
+   "start": 350,
+   "end": 352,
+   "text": "M0"
+  },
+  {
+   "field": "histology",
+   "value": "non-small cell carcinoma NOS",
+   "doc_id": "PATH_01",
+   "start": 110,
+   "end": 159,
+   "text": "Non-small cell carcinoma, not otherwise specified"
+  },
+  {
+   "field": "pdl1_tps",
+   "value": 45,
+   "doc_id": "PATH_01",
+   "start": 265,
+   "end": 268,
+   "text": "45%"
+  },
+  {
+   "field": "molecular_method",
+   "value": "NGS",
+   "doc_id": "MOL_01",
+   "start": 52,
+   "end": 98,
+   "text": "Next-generation sequencing panel (DNA and RNA)"
+  },
+  {
+   "field": "molecular_status",
+   "value": "completed",
+   "doc_id": "MOL_01",
+   "start": 108,
+   "end": 117,
+   "text": "completed"
+  },
+  {
+   "field": "egfr",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 124,
+   "end": 144,
+   "text": "no mutation detected"
+  },
+  {
+   "field": "alk",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 150,
+   "end": 158,
+   "text": "negative"
+  },
+  {
+   "field": "ros1",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 165,
+   "end": 177,
+   "text": "not detected"
+  },
+  {
+   "field": "braf_v600e",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 190,
+   "end": 202,
+   "text": "not detected"
+  },
+  {
+   "field": "kras",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 209,
+   "end": 221,
+   "text": "not detected"
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 92,
+   "end": 96,
+   "text": "none"
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 118,
+   "end": 120,
+   "text": "no"
+  },
+  {
+   "field": "resource_tier",
+   "value": "enhanced",
+   "doc_id": "TRT_01",
+   "start": 173,
+   "end": 181,
+   "text": "Enhanced"
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 193,
+   "end": 202,
+   "text": "available"
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 224,
+   "end": 233,
+   "text": "available"
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 255,
+   "end": 264,
+   "text": "available"
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 297,
+   "end": 306,
+   "text": "available"
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 335,
+   "end": 344,
+   "text": "available"
+  }
+ ],
+ "gold_capsule": {
+  "case_id": "P413",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "MOL_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "age": {
+    "value": 67,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 88
+     }
+    ]
+   },
+   "sex": {
+    "value": "male",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 98,
+      "end": 102
+     }
+    ]
+   },
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 130,
+      "end": 134
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "dyspnoea",
+     "weight loss",
+     "chest pain"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 161,
+      "end": 186
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 188,
+      "end": 199
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 204,
+      "end": 214
+     }
+    ]
+   },
+   "comorbidities": {
+    "value": [
+     "type 2 diabetes"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 256,
+      "end": 271
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "current",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 317,
+      "end": 331
+     }
+    ]
+   },
+   "smoking_pack_years": {
+    "value": 15,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 333,
+      "end": 335
+     }
+    ]
+   },
+   "ecog": {
+    "value": 2,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 369,
+      "end": 375
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "right lower lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 93,
+      "end": 109
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 38,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 120,
+      "end": 126
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [
+     "2R"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 195,
+      "end": 197
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 228,
+      "end": 269
+     }
+    ]
+   },
+   "clinical_t": {
+    "value": "T2a",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 340,
+      "end": 343
+     }
+    ]
+   },
+   "clinical_n": {
+    "value": "N2a",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 345,
+      "end": 348
+     }
+    ]
+   },
+   "clinical_m": {
+    "value": "M0",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 350,
+      "end": 352
+     }
+    ]
+   },
+   "histology": {
+    "value": "non-small cell carcinoma NOS",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 110,
+      "end": 159
+     }
+    ]
+   },
+   "pdl1_tps": {
+    "value": 45,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 265,
+      "end": 268
+     }
+    ]
+   },
+   "molecular_method": {
+    "value": "NGS",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 52,
+      "end": 98
+     }
+    ]
+   },
+   "molecular_status": {
+    "value": "completed",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 108,
+      "end": 117
+     }
+    ]
+   },
+   "egfr": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 124,
+      "end": 144
+     }
+    ]
+   },
+   "alk": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 150,
+      "end": 158
+     }
+    ]
+   },
+   "ros1": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 165,
+      "end": 177
+     }
+    ]
+   },
+   "braf_v600e": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 190,
+      "end": 202
+     }
+    ]
+   },
+   "kras": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 209,
+      "end": 221
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 92,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 118,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "enhanced",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 173,
+      "end": 181
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 193,
+      "end": 202
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 224,
+      "end": 233
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 255,
+      "end": 264
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 297,
+      "end": 306
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 335,
+      "end": 344
+     }
+    ]
+   }
+  },
+  "flags": [
+   "POOR_PERFORMANCE_STATUS"
+  ],
+  "derived": {
+   "cancer": "lung",
+   "t": "T2a",
+   "n": "N2a",
+   "m": "M0",
+   "stage": "IIIA",
+   "histology_group": "NSCLC",
+   "driver": null,
+   "pdl1_tps": 45,
+   "stage_bucket": "III",
+   "stage_status": "complete",
+   "unavailable": []
+  }
+ },
+ "reference": {
+  "radiology": {
+   "case_id": "P413",
+   "agent": "radiology",
+   "assessment": "Imaging supports cT2a cN2a cM0, stage IIIA (TNM 9th ed.).",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Staging evidence reported to the board.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "IIIA",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "pathology": {
+   "case_id": "P413",
+   "agent": "pathology",
+   "assessment": "non-small cell carcinoma NOS; no actionable driver; PD-L1 TPS 45%.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Biomarker profile reported.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "surgery": {
+   "case_id": "P413",
+   "agent": "surgery",
+   "assessment": "Stage IIIA but ECOG 2: high operative risk.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Not a surgical candidate; consider definitive radiotherapy.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "IIIA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-EARLY-LOCAL"
+   ],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true
+  },
+  "medical_oncology": {
+   "case_id": "P413",
+   "agent": "medical_oncology",
+   "assessment": "Unresectable stage IIIA NSCLC.",
+   "recommendation": "CHEMORADIATION_SYSTEMIC",
+   "plan_ideal": "Sequential chemoradiation or radiation alone, then durvalumab consolidation.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIIA",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-III-UNRES",
+    "NSCLC-III-CONSOL"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "radiation_oncology": {
+   "case_id": "P413",
+   "agent": "radiation_oncology",
+   "assessment": "Unresectable stage IIIA NSCLC.",
+   "recommendation": "DEFINITIVE_CHEMORT",
+   "plan_ideal": "Definitive chemoradiation at standard dose (no dose escalation to 74 Gy).",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIIA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-III-UNRES",
+    "NSCLC-III-DOSE"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "supportive_care": {
+   "case_id": "P413",
+   "agent": "supportive_care",
+   "assessment": "ECOG 2; 3 active symptom(s); 0 current toxicity(ies).",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Early palliative care referral; distress screening; pain management; breathlessness management; dietitian referral; smoking cessation.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  }
+ },
+ "reference_board": {
+  "cci_before": 1.0,
+  "cci_after": 1.0,
+  "dter_triggered": false,
+  "escalated": false
+ }
+}

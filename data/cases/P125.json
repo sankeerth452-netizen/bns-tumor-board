@@ -1,0 +1,708 @@
+{
+ "case_id": "P125",
+ "synthetic": true,
+ "cancer": "lung",
+ "scenarios": [],
+ "truth": {
+  "case_id": "P125",
+  "cancer": "lung",
+  "population": "western",
+  "age": 67,
+  "sex": "male",
+  "ecog": 2,
+  "smoking_status": "former",
+  "smoking_pack_years": 20,
+  "comorbidities": [
+   "COPD"
+  ],
+  "symptoms": [
+   "haemoptysis"
+  ],
+  "histology": "small cell carcinoma",
+  "histology_group": "SCLC",
+  "side": "R",
+  "tumor_location": "right middle lobe",
+  "tumor_size_mm": 42,
+  "descriptors": [],
+  "nodal_stations": [
+   "10R"
+  ],
+  "metastases": [],
+  "t": "T2b",
+  "n": "N1",
+  "m": "M0",
+  "stage": "IIB",
+  "sclc_extent": "limited",
+  "drivers": null,
+  "pdl1_tps": null,
+  "facility": {
+   "tier": "maximal",
+   "pet_ct": true,
+   "ngs": true,
+   "radiotherapy": true,
+   "immunotherapy": true,
+   "pertuzumab": true,
+   "trastuzumab": true,
+   "cdk46": true,
+   "parp": true,
+   "thoracic_surgery": true
+  },
+  "prior_treatments": [],
+  "prior_radiation": false,
+  "toxicities": []
+ },
+ "documents": [
+  {
+   "doc_id": "CLIN_01",
+   "type": "clinical_note",
+   "title": "Oncology new patient consultation",
+   "date": "2026-07-31",
+   "text": "ONCOLOGY NEW PATIENT CONSULTATION\nDate: 2026-07-31    Patient: [SYNTHETIC] P125\n\nHPI: 67-year-old male referred with a suspected lung malignancy. Reports blood-streaked sputum. Denies bone pain and fevers. \n\nPMH: COPD. \nSocial: Former smoker, 20 pack-years.\n\nExamination: ECOG 2. Ambulatory, up more than half the day.\n\nPlan: complete staging and tissue work-up; discuss at multidisciplinary tumour board.\n"
+  },
+  {
+   "doc_id": "RAD_01",
+   "type": "radiology",
+   "title": "Radiology report",
+   "date": "2026-08-05",
+   "text": "PET-CT SKULL BASE TO MID-THIGH\nDate: 2026-08-05\n\nFINDINGS:\nThere is a spiculated mass in the right middle lobe measuring 42 mm in maximal dimension, intensely FDG-avid. \nEnlarged node at station 10R, 15 mm short axis, FDG-avid. \nNo distant metastases identified. \n\nIMPRESSION:\nPrimary lung malignancy as described. Clinical stage: cT2b cN1 cM0.\n"
+  },
+  {
+   "doc_id": "PATH_01",
+   "type": "pathology",
+   "title": "Surgical pathology report",
+   "date": "2026-08-10",
+   "text": "SURGICAL PATHOLOGY REPORT\nDate: 2026-08-10\nSpecimen: CT-guided core biopsy, right middle lobe mass\n\nDIAGNOSIS:\nSmall cell carcinoma.\n\nIMMUNOHISTOCHEMISTRY: Synaptophysin and INSM1 positive; Ki-67 approximately 90%.\n\nComment: findings reviewed at departmental consensus.\n"
+  },
+  {
+   "doc_id": "TRT_01",
+   "type": "treatment",
+   "title": "Treatment history and resources",
+   "date": "2026-08-01",
+   "text": "TREATMENT HISTORY AND SERVICE AVAILABILITY\nDate: 2026-08-01\n\nPrior cancer-directed therapy: none.\nPrior radiotherapy: no.\n\nTreating centre resources (ASCO resource setting: Maximal)\n- PET-CT: available\n- NGS panel testing: available\n- radiotherapy unit: available\n- immune checkpoint inhibitors: available\n- thoracic surgery service: available\n"
+  }
+ ],
+ "gold_facts": [
+  {
+   "field": "age",
+   "value": 67,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 88,
+   "text": "67"
+  },
+  {
+   "field": "sex",
+   "value": "male",
+   "doc_id": "CLIN_01",
+   "start": 98,
+   "end": 102,
+   "text": "male"
+  },
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 129,
+   "end": 133,
+   "text": "lung"
+  },
+  {
+   "field": "symptoms",
+   "value": "haemoptysis",
+   "doc_id": "CLIN_01",
+   "start": 154,
+   "end": 175,
+   "text": "blood-streaked sputum"
+  },
+  {
+   "field": "comorbidities",
+   "value": "COPD",
+   "doc_id": "CLIN_01",
+   "start": 213,
+   "end": 217,
+   "text": "COPD"
+  },
+  {
+   "field": "smoking_status",
+   "value": "former",
+   "doc_id": "CLIN_01",
+   "start": 228,
+   "end": 241,
+   "text": "Former smoker"
+  },
+  {
+   "field": "smoking_pack_years",
+   "value": 20,
+   "doc_id": "CLIN_01",
+   "start": 243,
+   "end": 245,
+   "text": "20"
+  },
+  {
+   "field": "ecog",
+   "value": 2,
+   "doc_id": "CLIN_01",
+   "start": 272,
+   "end": 278,
+   "text": "ECOG 2"
+  },
+  {
+   "field": "tumor_location",
+   "value": "right middle lobe",
+   "doc_id": "RAD_01",
+   "start": 93,
+   "end": 110,
+   "text": "right middle lobe"
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 42,
+   "doc_id": "RAD_01",
+   "start": 121,
+   "end": 126,
+   "text": "42 mm"
+  },
+  {
+   "field": "nodal_stations",
+   "value": "10R",
+   "doc_id": "RAD_01",
+   "start": 195,
+   "end": 198,
+   "text": "10R"
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 229,
+   "end": 261,
+   "text": "No distant metastases identified"
+  },
+  {
+   "field": "clinical_t",
+   "value": "T2b",
+   "doc_id": "RAD_01",
+   "start": 332,
+   "end": 335,
+   "text": "T2b"
+  },
+  {
+   "field": "clinical_n",
+   "value": "N1",
+   "doc_id": "RAD_01",
+   "start": 337,
+   "end": 339,
+   "text": "N1"
+  },
+  {
+   "field": "clinical_m",
+   "value": "M0",
+   "doc_id": "RAD_01",
+   "start": 341,
+   "end": 343,
+   "text": "M0"
+  },
+  {
+   "field": "histology",
+   "value": "small cell carcinoma",
+   "doc_id": "PATH_01",
+   "start": 111,
+   "end": 131,
+   "text": "Small cell carcinoma"
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 92,
+   "end": 96,
+   "text": "none"
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 118,
+   "end": 120,
+   "text": "no"
+  },
+  {
+   "field": "resource_tier",
+   "value": "maximal",
+   "doc_id": "TRT_01",
+   "start": 173,
+   "end": 180,
+   "text": "Maximal"
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 192,
+   "end": 201,
+   "text": "available"
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 223,
+   "end": 232,
+   "text": "available"
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 254,
+   "end": 263,
+   "text": "available"
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 296,
+   "end": 305,
+   "text": "available"
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 334,
+   "end": 343,
+   "text": "available"
+  }
+ ],
+ "gold_capsule": {
+  "case_id": "P125",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "age": {
+    "value": 67,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 88
+     }
+    ]
+   },
+   "sex": {
+    "value": "male",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 98,
+      "end": 102
+     }
+    ]
+   },
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 129,
+      "end": 133
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "haemoptysis"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 154,
+      "end": 175
+     }
+    ]
+   },
+   "comorbidities": {
+    "value": [
+     "COPD"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 213,
+      "end": 217
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "former",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 228,
+      "end": 241
+     }
+    ]
+   },
+   "smoking_pack_years": {
+    "value": 20,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 243,
+      "end": 245
+     }
+    ]
+   },
+   "ecog": {
+    "value": 2,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 272,
+      "end": 278
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "right middle lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 93,
+      "end": 110
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 42,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 121,
+      "end": 126
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [
+     "10R"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 195,
+      "end": 198
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 229,
+      "end": 261
+     }
+    ]
+   },
+   "clinical_t": {
+    "value": "T2b",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 332,
+      "end": 335
+     }
+    ]
+   },
+   "clinical_n": {
+    "value": "N1",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 337,
+      "end": 339
+     }
+    ]
+   },
+   "clinical_m": {
+    "value": "M0",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 341,
+      "end": 343
+     }
+    ]
+   },
+   "histology": {
+    "value": "small cell carcinoma",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 111,
+      "end": 131
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 92,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 118,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "maximal",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 173,
+      "end": 180
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 192,
+      "end": 201
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 223,
+      "end": 232
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 254,
+      "end": 263
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 296,
+      "end": 305
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 334,
+      "end": 343
+     }
+    ]
+   }
+  },
+  "flags": [
+   "POOR_PERFORMANCE_STATUS"
+  ],
+  "derived": {
+   "cancer": "lung",
+   "t": "T2b",
+   "n": "N1",
+   "m": "M0",
+   "stage": "IIB",
+   "histology_group": "SCLC",
+   "sclc_extent": "limited",
+   "stage_bucket": "II",
+   "stage_status": "complete",
+   "unavailable": []
+  }
+ },
+ "reference": {
+  "radiology": {
+   "case_id": "P125",
+   "agent": "radiology",
+   "assessment": "Imaging supports cT2b cN1 cM0, stage IIB (TNM 9th ed.) (SCLC limited stage).",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Staging evidence reported to the board.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "IIB",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "pathology": {
+   "case_id": "P125",
+   "agent": "pathology",
+   "assessment": "Small cell carcinoma confirmed.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "No routine driver testing required for treatment selection.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-STAGE"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "surgery": {
+   "case_id": "P125",
+   "agent": "surgery",
+   "assessment": "SCLC stage IIB: not a surgical case.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Chemoradiation pathway.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "IIB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-LD"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "medical_oncology": {
+   "case_id": "P125",
+   "agent": "medical_oncology",
+   "assessment": "Limited-stage SCLC (IIB).",
+   "recommendation": "CHEMORADIATION_SYSTEMIC",
+   "plan_ideal": "Platinum-etoposide with concurrent thoracic radiation; durvalumab consolidation.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIB",
+   "source_ids": [
+    "CLIN_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-LD"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "radiation_oncology": {
+   "case_id": "P125",
+   "agent": "radiation_oncology",
+   "assessment": "Limited-stage SCLC (IIB).",
+   "recommendation": "DEFINITIVE_CHEMORT",
+   "plan_ideal": "Concurrent thoracic radiation with platinum-etoposide; PCI for responders with good PS.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-LD"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "supportive_care": {
+   "case_id": "P125",
+   "agent": "supportive_care",
+   "assessment": "ECOG 2; 1 active symptom(s); 0 current toxicity(ies).",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Early palliative care referral; distress screening.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  }
+ },
+ "reference_board": {
+  "cci_before": 1.0,
+  "cci_after": 1.0,
+  "dter_triggered": false,
+  "escalated": false
+ }
+}

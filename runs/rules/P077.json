@@ -1,0 +1,1012 @@
+{
+ "case_id": "P077",
+ "backend": "rules",
+ "model": "rules (regex + guideline matrix)",
+ "extracted_facts": [
+  {
+   "field": "age",
+   "value": 55,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 88
+  },
+  {
+   "field": "sex",
+   "value": "female",
+   "doc_id": "CLIN_01",
+   "start": 98,
+   "end": 103
+  },
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 130,
+   "end": 134
+  },
+  {
+   "field": "symptoms",
+   "value": "weight loss",
+   "doc_id": "CLIN_01",
+   "start": 155,
+   "end": 188
+  },
+  {
+   "field": "symptoms",
+   "value": "headache",
+   "doc_id": "CLIN_01",
+   "start": 193,
+   "end": 201
+  },
+  {
+   "field": "smoking_status",
+   "value": "never",
+   "doc_id": "CLIN_01",
+   "start": 356,
+   "end": 375
+  },
+  {
+   "field": "ecog",
+   "value": 3,
+   "doc_id": "CLIN_01",
+   "start": 415,
+   "end": 416
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 51,
+   "doc_id": "CLIN_01",
+   "start": 271,
+   "end": 276
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 37,
+   "doc_id": "RAD_01",
+   "start": 132,
+   "end": 137
+  },
+  {
+   "field": "tumor_location",
+   "value": "right middle lobe",
+   "doc_id": "RAD_01",
+   "start": 104,
+   "end": 121
+  },
+  {
+   "field": "nodal_stations",
+   "value": "7",
+   "doc_id": "RAD_01",
+   "start": 186,
+   "end": 187
+  },
+  {
+   "field": "nodal_stations",
+   "value": "4R",
+   "doc_id": "RAD_01",
+   "start": 232,
+   "end": 234
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "brain:multiple",
+   "doc_id": "RAD_01",
+   "start": 311,
+   "end": 343
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "adrenal:single",
+   "doc_id": "RAD_01",
+   "start": 264,
+   "end": 299
+  },
+  {
+   "field": "clinical_t",
+   "value": "T2a",
+   "doc_id": "RAD_01",
+   "start": 414,
+   "end": 417
+  },
+  {
+   "field": "clinical_n",
+   "value": "N2b",
+   "doc_id": "RAD_01",
+   "start": 419,
+   "end": 422
+  },
+  {
+   "field": "clinical_m",
+   "value": "M1c2",
+   "doc_id": "RAD_01",
+   "start": 424,
+   "end": 428
+  },
+  {
+   "field": "histology",
+   "value": "adenocarcinoma",
+   "doc_id": "PATH_01",
+   "start": 111,
+   "end": 154
+  },
+  {
+   "field": "pdl1_tps",
+   "value": 15,
+   "doc_id": "PATH_01",
+   "start": 247,
+   "end": 250
+  },
+  {
+   "field": "molecular_method",
+   "value": "single-gene",
+   "doc_id": "MOL_01",
+   "start": 52,
+   "end": 71
+  },
+  {
+   "field": "molecular_status",
+   "value": "completed",
+   "doc_id": "MOL_01",
+   "start": 81,
+   "end": 90
+  },
+  {
+   "field": "egfr",
+   "value": "exon19del",
+   "doc_id": "MOL_01",
+   "start": 97,
+   "end": 122
+  },
+  {
+   "field": "alk",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 128,
+   "end": 136
+  },
+  {
+   "field": "ros1",
+   "value": "not tested",
+   "doc_id": "MOL_01",
+   "start": 158,
+   "end": 168
+  },
+  {
+   "field": "braf_v600e",
+   "value": "not tested",
+   "doc_id": "MOL_01",
+   "start": 158,
+   "end": 168
+  },
+  {
+   "field": "kras",
+   "value": "not tested",
+   "doc_id": "MOL_01",
+   "start": 158,
+   "end": 168
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 92,
+   "end": 96
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 118,
+   "end": 120
+  },
+  {
+   "field": "resource_tier",
+   "value": "limited",
+   "doc_id": "TRT_01",
+   "start": 173,
+   "end": 180
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 192,
+   "end": 205
+  },
+  {
+   "field": "facility_ngs",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 227,
+   "end": 240
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 262,
+   "end": 271
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 304,
+   "end": 317
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 346,
+   "end": 355
+  }
+ ],
+ "extraction_stats": {},
+ "capsule": {
+  "case_id": "P077",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "MOL_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "age": {
+    "value": 55,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 88
+     }
+    ]
+   },
+   "sex": {
+    "value": "female",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 98,
+      "end": 103
+     }
+    ]
+   },
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 130,
+      "end": 134
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "weight loss",
+     "headache"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 155,
+      "end": 188
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 193,
+      "end": 201
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "never",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 356,
+      "end": 375
+     }
+    ]
+   },
+   "ecog": {
+    "value": 3,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 415,
+      "end": 416
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 37,
+    "status": "conflict",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 132,
+      "end": 137
+     }
+    ],
+    "alternatives": [
+     {
+      "value": 51,
+      "doc_id": "CLIN_01",
+      "start": 271,
+      "end": 276
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "right middle lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 104,
+      "end": 121
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [
+     "7",
+     "4R"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 186,
+      "end": 187
+     },
+     {
+      "doc_id": "RAD_01",
+      "start": 232,
+      "end": 234
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [
+     "brain:multiple",
+     "adrenal:single"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 311,
+      "end": 343
+     },
+     {
+      "doc_id": "RAD_01",
+      "start": 264,
+      "end": 299
+     }
+    ]
+   },
+   "clinical_t": {
+    "value": "T2a",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 414,
+      "end": 417
+     }
+    ]
+   },
+   "clinical_n": {
+    "value": "N2b",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 419,
+      "end": 422
+     }
+    ]
+   },
+   "clinical_m": {
+    "value": "M1c2",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 424,
+      "end": 428
+     }
+    ]
+   },
+   "histology": {
+    "value": "adenocarcinoma",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 111,
+      "end": 154
+     }
+    ]
+   },
+   "pdl1_tps": {
+    "value": 15,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 247,
+      "end": 250
+     }
+    ]
+   },
+   "molecular_method": {
+    "value": "single-gene",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 52,
+      "end": 71
+     }
+    ]
+   },
+   "molecular_status": {
+    "value": "completed",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 81,
+      "end": 90
+     }
+    ]
+   },
+   "egfr": {
+    "value": "exon19del",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 97,
+      "end": 122
+     }
+    ]
+   },
+   "alk": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 128,
+      "end": 136
+     }
+    ]
+   },
+   "ros1": {
+    "value": "not tested",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 158,
+      "end": 168
+     }
+    ]
+   },
+   "braf_v600e": {
+    "value": "not tested",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 158,
+      "end": 168
+     }
+    ]
+   },
+   "kras": {
+    "value": "not tested",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 158,
+      "end": 168
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 92,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 118,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "limited",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 173,
+      "end": 180
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 192,
+      "end": 205
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 227,
+      "end": 240
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 262,
+      "end": 271
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 304,
+      "end": 317
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 346,
+      "end": 355
+     }
+    ]
+   }
+  },
+  "flags": [
+   "CONFLICT:tumor_size_mm",
+   "POOR_PERFORMANCE_STATUS"
+  ],
+  "derived": {
+   "cancer": "lung",
+   "t": "T2a",
+   "n": "N2b",
+   "m": "M1c2",
+   "stage": "IVB",
+   "histology_group": "NSCLC",
+   "driver": "EGFR exon19del",
+   "pdl1_tps": 15,
+   "stage_bucket": "IV",
+   "stage_status": "provisional",
+   "unavailable": [
+    "immunotherapy",
+    "ngs",
+    "pet_ct"
+   ]
+  }
+ },
+ "evidence": {
+  "radiology": [
+   "STG-LUNG-TNM9",
+   "WORKUP-STAGING"
+  ],
+  "pathology": [
+   "NSCLC-FACTORS",
+   "WORKUP-BIOMARKER"
+  ],
+  "surgery": [
+   "NSCLC-IV-LOCAL",
+   "NSCLC-EARLY-LOCAL",
+   "NSCLC-III-UNRES",
+   "NSCLC-FACTORS",
+   "WORKUP-BIOMARKER",
+   "NSCLC-IIIA-PERIOP"
+  ],
+  "medical_oncology": [
+   "NSCLC-IV-EGFR",
+   "NSCLC-PS",
+   "NSCLC-IV-ALK",
+   "NSCLC-ADJ-EGFR",
+   "NSCLC-IV-CHEMO",
+   "NSCLC-IV-ROS1"
+  ],
+  "radiation_oncology": [
+   "NSCLC-IV-LOCAL",
+   "NSCLC-III-UNRES",
+   "NSCLC-EARLY-LOCAL",
+   "NSCLC-III-DOSE",
+   "NSCLC-III-CONSOL",
+   "NSCLC-FACTORS"
+  ],
+  "supportive_care": [
+   "NSCLC-PS",
+   "NSCLC-IV-LOCAL",
+   "SUP-CHECKLIST",
+   "TOX-CTCAE"
+  ]
+ },
+ "round1": {
+  "radiology": {
+   "case_id": "P077",
+   "agent": "radiology",
+   "assessment": "Imaging supports cT2a cN2b cM1c2, stage IVB (TNM 9th ed.). Tumour size differs between documents (37 mm in RAD_01 vs 51 mm in CLIN_01), which changes the T category.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Staging evidence reported to the board.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "IVB",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "missing": [
+    "PET-CT (not available; staging relies on CT)"
+   ],
+   "safety_flags": [
+    "SIZE_CONFLICT"
+   ],
+   "review_required": true
+  },
+  "pathology": {
+   "case_id": "P077",
+   "agent": "pathology",
+   "assessment": "adenocarcinoma; EGFR exon19del; PD-L1 TPS 15%.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Biomarker profile reported.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS"
+   ],
+   "missing": [
+    "ROS1/BRAF/KRAS not tested (no NGS at centre)"
+   ],
+   "safety_flags": [],
+   "review_required": true
+  },
+  "surgery": {
+   "case_id": "P077",
+   "agent": "surgery",
+   "assessment": "Stage IVB: metastatic disease.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "No curative surgery; procedures only for palliation.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "medical_oncology": {
+   "case_id": "P077",
+   "agent": "medical_oncology",
+   "assessment": "Stage IVB NSCLC with EGFR exon19del.",
+   "recommendation": "TARGETED_THERAPY",
+   "plan_ideal": "Osimertinib (with or without chemotherapy) or amivantamab plus lazertinib.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-EGFR",
+    "NSCLC-FACTORS"
+   ],
+   "missing": [],
+   "safety_flags": [
+    "AVOID_FIRST_LINE_IO_DRIVER"
+   ],
+   "review_required": true
+  },
+  "radiation_oncology": {
+   "case_id": "P077",
+   "agent": "radiation_oncology",
+   "assessment": "Stage IVB with bone/brain metastases.",
+   "recommendation": "PALLIATIVE_RT",
+   "plan_ideal": "Palliative radiation to symptomatic bone or brain disease.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "supportive_care": {
+   "case_id": "P077",
+   "agent": "supportive_care",
+   "assessment": "ECOG 3; 2 active symptom(s); 0 current toxicity(ies).",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Early palliative care referral; distress screening; pain management; dietitian referral.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  }
+ },
+ "dter": {
+  "triggered": false,
+  "threshold": 0.85,
+  "before": {
+   "cci": 1.0,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IVB",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "after": {
+   "cci": 1.0,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IVB",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "rounds": [],
+  "escalated": false
+ },
+ "final": {
+  "radiology": {
+   "case_id": "P077",
+   "agent": "radiology",
+   "assessment": "Imaging supports cT2a cN2b cM1c2, stage IVB (TNM 9th ed.). Tumour size differs between documents (37 mm in RAD_01 vs 51 mm in CLIN_01), which changes the T category.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Staging evidence reported to the board.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "IVB",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "missing": [
+    "PET-CT (not available; staging relies on CT)"
+   ],
+   "safety_flags": [
+    "SIZE_CONFLICT"
+   ],
+   "review_required": true
+  },
+  "pathology": {
+   "case_id": "P077",
+   "agent": "pathology",
+   "assessment": "adenocarcinoma; EGFR exon19del; PD-L1 TPS 15%.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Biomarker profile reported.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS"
+   ],
+   "missing": [
+    "ROS1/BRAF/KRAS not tested (no NGS at centre)"
+   ],
+   "safety_flags": [],
+   "review_required": true
+  },
+  "surgery": {
+   "case_id": "P077",
+   "agent": "surgery",
+   "assessment": "Stage IVB: metastatic disease.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "No curative surgery; procedures only for palliation.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "medical_oncology": {
+   "case_id": "P077",
+   "agent": "medical_oncology",
+   "assessment": "Stage IVB NSCLC with EGFR exon19del.",
+   "recommendation": "TARGETED_THERAPY",
+   "plan_ideal": "Osimertinib (with or without chemotherapy) or amivantamab plus lazertinib.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-EGFR",
+    "NSCLC-FACTORS"
+   ],
+   "missing": [],
+   "safety_flags": [
+    "AVOID_FIRST_LINE_IO_DRIVER"
+   ],
+   "review_required": true
+  },
+  "radiation_oncology": {
+   "case_id": "P077",
+   "agent": "radiation_oncology",
+   "assessment": "Stage IVB with bone/brain metastases.",
+   "recommendation": "PALLIATIVE_RT",
+   "plan_ideal": "Palliative radiation to symptomatic bone or brain disease.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "supportive_care": {
+   "case_id": "P077",
+   "agent": "supportive_care",
+   "assessment": "ECOG 3; 2 active symptom(s); 0 current toxicity(ies).",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Early palliative care referral; distress screening; pain management; dietitian referral.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  }
+ },
+ "board": {
+  "stage": "IVB",
+  "stage_status": "provisional",
+  "intent": "palliative",
+  "guideline_ideal_plan": "surgery: No curative surgery; procedures only for palliation. | medical oncology: Osimertinib (with or without chemotherapy) or amivantamab plus lazertinib. | radiation oncology: Palliative radiation to symptomatic bone or brain disease.",
+  "resource_adapted_plan": null,
+  "missing": [
+   "PET-CT (not available; staging relies on CT)",
+   "ROS1/BRAF/KRAS not tested (no NGS at centre)"
+  ],
+  "flags": [
+   "CONFLICT:tumor_size_mm",
+   "POOR_PERFORMANCE_STATUS"
+  ],
+  "status": "READY FOR CLINICIAN REVIEW",
+  "clinician_review_required": true
+ },
+ "timing": {
+  "extraction_s": 0.0,
+  "total_s": 0.0
+ },
+ "calls": [],
+ "prompt": {
+  "shared_prefix_chars": 2268,
+  "parallel": 1
+ }
+}

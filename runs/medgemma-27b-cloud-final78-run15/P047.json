@@ -1,0 +1,1148 @@
+{
+ "case_id": "P047",
+ "backend": "ollama",
+ "model": "medgemma:27b",
+ "extracted_facts": [
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 118,
+   "end": 143,
+   "evidence": "suspected lung malignancy",
+   "verified": true
+  },
+  {
+   "field": "age",
+   "value": 67,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 101,
+   "evidence": "67-year-old man",
+   "verified": true
+  },
+  {
+   "field": "sex",
+   "value": "male",
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 101,
+   "evidence": "67-year-old man",
+   "verified": true
+  },
+  {
+   "field": "ecog",
+   "value": 1,
+   "doc_id": "CLIN_01",
+   "start": 343,
+   "end": 354,
+   "evidence": "PS 1 (ECOG)",
+   "verified": true
+  },
+  {
+   "field": "comorbidities",
+   "value": "atrial fibrillation",
+   "doc_id": "CLIN_01",
+   "start": 241,
+   "end": 260,
+   "evidence": "atrial fibrillation",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "cough",
+   "doc_id": "CLIN_01",
+   "start": 153,
+   "end": 169,
+   "evidence": "persistent cough",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "haemoptysis",
+   "doc_id": "CLIN_01",
+   "start": 171,
+   "end": 182,
+   "evidence": "haemoptysis",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "weight loss",
+   "doc_id": "CLIN_01",
+   "start": 187,
+   "end": 198,
+   "evidence": "weight loss",
+   "verified": true
+  },
+  {
+   "field": "smoking_status",
+   "value": "current",
+   "doc_id": "CLIN_01",
+   "start": 306,
+   "end": 312,
+   "evidence": "Smokes",
+   "verified": true
+  },
+  {
+   "field": "smoking_pack_years",
+   "value": 35,
+   "doc_id": "CLIN_01",
+   "start": 314,
+   "end": 327,
+   "evidence": "35 pack-years",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 54,
+   "doc_id": "RAD_01",
+   "start": 110,
+   "end": 147,
+   "evidence": "measuring 5.4 cm in maximal dimension",
+   "verified": true
+  },
+  {
+   "field": "tumor_location",
+   "value": "right lower lobe",
+   "doc_id": "RAD_01",
+   "start": 81,
+   "end": 109,
+   "evidence": "mass in the right lower lobe",
+   "verified": true
+  },
+  {
+   "field": "nodal_stations",
+   "value": "11R",
+   "doc_id": "RAD_01",
+   "start": 170,
+   "end": 198,
+   "evidence": "Enlarged node at station 11R",
+   "verified": true
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "liver:multiple",
+   "doc_id": "RAD_01",
+   "start": 239,
+   "end": 266,
+   "evidence": "multiple hepatic metastases",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 61,
+   "end": 96,
+   "evidence": "Prior cancer-directed therapy: none.",
+   "verified": true
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 98,
+   "end": 120,
+   "evidence": "Prior radiotherapy: no.",
+   "verified": true
+  },
+  {
+   "field": "resource_tier",
+   "value": "enhanced",
+   "doc_id": "TRT_01",
+   "start": 150,
+   "end": 181,
+   "evidence": "ASCO resource setting: Enhanced",
+   "verified": true
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 185,
+   "end": 202,
+   "evidence": "PET-CT: available",
+   "verified": true
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 205,
+   "end": 233,
+   "evidence": "NGS panel testing: available",
+   "verified": true
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 236,
+   "end": 264,
+   "evidence": "radiotherapy unit: available",
+   "verified": true
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 267,
+   "end": 306,
+   "evidence": "immune checkpoint inhibitors: available",
+   "verified": true
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 309,
+   "end": 344,
+   "evidence": "thoracic surgery service: available",
+   "verified": true
+  }
+ ],
+ "extraction_stats": {
+  "CLIN_01": {
+   "returned": 10,
+   "kept": 10,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "primary_site",
+     "value": "lung",
+     "evidence": "suspected lung malignancy"
+    },
+    {
+     "field": "age",
+     "value": "67",
+     "evidence": "67-year-old man"
+    },
+    {
+     "field": "sex",
+     "value": "male",
+     "evidence": "67-year-old man"
+    },
+    {
+     "field": "ecog",
+     "value": "1",
+     "evidence": "PS 1 (ECOG)"
+    },
+    {
+     "field": "comorbidities",
+     "value": "atrial fibrillation",
+     "evidence": "atrial fibrillation"
+    },
+    {
+     "field": "symptoms",
+     "value": "cough",
+     "evidence": "persistent cough"
+    },
+    {
+     "field": "symptoms",
+     "value": "haemoptysis",
+     "evidence": "haemoptysis"
+    },
+    {
+     "field": "symptoms",
+     "value": "weight loss",
+     "evidence": "weight loss"
+    },
+    {
+     "field": "smoking_status",
+     "value": "current",
+     "evidence": "Smokes"
+    },
+    {
+     "field": "smoking_pack_years",
+     "value": "35",
+     "evidence": "35 pack-years"
+    }
+   ]
+  },
+  "RAD_01": {
+   "returned": 4,
+   "kept": 4,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "tumor_size_mm",
+     "value": "54",
+     "evidence": "measuring 5.4 cm in maximal dimension"
+    },
+    {
+     "field": "tumor_location",
+     "value": "right lower lobe",
+     "evidence": "mass in the right lower lobe"
+    },
+    {
+     "field": "nodal_stations",
+     "value": "11R",
+     "evidence": "Enlarged node at station 11R"
+    },
+    {
+     "field": "metastatic_sites",
+     "value": "site:multiple",
+     "evidence": "multiple hepatic metastases"
+    }
+   ]
+  },
+  "TRT_01": {
+   "returned": 8,
+   "kept": 8,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "prior_treatments",
+     "value": "none",
+     "evidence": "Prior cancer-directed therapy: none."
+    },
+    {
+     "field": "prior_radiation",
+     "value": "none",
+     "evidence": "Prior radiotherapy: no."
+    },
+    {
+     "field": "resource_tier",
+     "value": "enhanced",
+     "evidence": "ASCO resource setting: Enhanced"
+    },
+    {
+     "field": "facility_pet_ct",
+     "value": "available",
+     "evidence": "PET-CT: available"
+    },
+    {
+     "field": "facility_ngs",
+     "value": "available",
+     "evidence": "NGS panel testing: available"
+    },
+    {
+     "field": "facility_radiotherapy",
+     "value": "available",
+     "evidence": "radiotherapy unit: available"
+    },
+    {
+     "field": "facility_immunotherapy",
+     "value": "available",
+     "evidence": "immune checkpoint inhibitors: available"
+    },
+    {
+     "field": "facility_thoracic_surgery",
+     "value": "available",
+     "evidence": "thoracic surgery service: available"
+    }
+   ]
+  }
+ },
+ "capsule": {
+  "case_id": "P047",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 118,
+      "end": 143
+     }
+    ]
+   },
+   "age": {
+    "value": 67,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 101
+     }
+    ]
+   },
+   "sex": {
+    "value": "male",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 101
+     }
+    ]
+   },
+   "ecog": {
+    "value": 1,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 343,
+      "end": 354
+     }
+    ]
+   },
+   "comorbidities": {
+    "value": [
+     "atrial fibrillation"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 241,
+      "end": 260
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "cough",
+     "haemoptysis",
+     "weight loss"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 153,
+      "end": 169
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 171,
+      "end": 182
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 187,
+      "end": 198
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "current",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 306,
+      "end": 312
+     }
+    ]
+   },
+   "smoking_pack_years": {
+    "value": 35,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 314,
+      "end": 327
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 54,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 110,
+      "end": 147
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "right lower lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 81,
+      "end": 109
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [
+     "11R"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 170,
+      "end": 198
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [
+     "liver:multiple"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 239,
+      "end": 266
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 61,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 98,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "enhanced",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 150,
+      "end": 181
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 185,
+      "end": 202
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 205,
+      "end": 233
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 236,
+      "end": 264
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 267,
+      "end": 306
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 309,
+      "end": 344
+     }
+    ]
+   }
+  },
+  "flags": [
+   "MISSING_PATHOLOGY"
+  ],
+  "derived": {
+   "cancer": "lung",
+   "t": "T3",
+   "n": "N1",
+   "m": "M1c1",
+   "stage": "IVB",
+   "histology_group": null,
+   "stage_bucket": "IV",
+   "stage_status": "complete",
+   "unavailable": []
+  }
+ },
+ "evidence": {
+  "radiology": [
+   "WORKUP-STAGING",
+   "STG-LUNG-TNM9"
+  ],
+  "pathology": [
+   "WORKUP-BIOMARKER",
+   "NSCLC-FACTORS"
+  ],
+  "surgery": [
+   "WORKUP-BIOMARKER",
+   "NSCLC-IV-LOCAL",
+   "NSCLC-EARLY-LOCAL",
+   "WORKUP-STAGING",
+   "STG-LUNG-TNM9",
+   "NSCLC-IIIA-PERIOP"
+  ],
+  "medical_oncology": [
+   "WORKUP-BIOMARKER",
+   "NSCLC-IV-CHEMO-IO",
+   "NSCLC-IV-CHEMO",
+   "NSCLC-IV-ROS1",
+   "NSCLC-IV-BRAF",
+   "WORKUP-STAGING"
+  ],
+  "radiation_oncology": [
+   "WORKUP-BIOMARKER",
+   "NSCLC-IV-LOCAL",
+   "NSCLC-III-DOSE",
+   "NSCLC-EARLY-LOCAL",
+   "WORKUP-STAGING",
+   "NSCLC-III-UNRES"
+  ],
+  "supportive_care": [
+   "NSCLC-IV-LOCAL",
+   "SUP-CHECKLIST",
+   "NSCLC-PS",
+   "TOX-CTCAE"
+  ]
+ },
+ "round1": {
+  "radiology": {
+   "case_id": "P047",
+   "agent": "radiology",
+   "assessment": "The imaging shows a T3 primary tumor in the right lower lobe, N1 disease in station 11R, and M1c1 disease with multiple liver metastases. This corresponds to AJCC 9 TNM stage IVB.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete based on the provided information. The patient has metastatic disease (M1c1), indicating stage IVB lung cancer.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P047",
+   "agent": "pathology",
+   "assessment": "Pathology results, including histology, grade, PD-L1 expression, and molecular testing (EGFR, ALK, ROS1, BRAF, KRAS, MET, RET, NTRK, HER2), are missing. These are crucial for determining appropriate systemic therapy in Stage IVB lung cancer.",
+   "recommendation": "BIOMARKERS_PENDING",
+   "plan_ideal": "Defer systemic therapy selection until comprehensive pathology and biomarker results are available. Consider repeat biopsy or liquid biopsy if tissue is insufficient.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": null,
+   "source_ids": [],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER",
+    "NSCLC-FACTORS"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "histology",
+    "grade",
+    "IHC results (e.g., PD-L1)",
+    "molecular results (e.g., EGFR, ALK, ROS1, BRAF, KRAS, MET, RET, NTRK, HER2)"
+   ],
+   "safety_flags": [
+    "MISSING_PATHOLOGY"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P047",
+   "agent": "surgery",
+   "assessment": "The patient has stage IVB (M1c1) lung cancer based on the provided information (T3, N1, M1c1). This stage indicates metastatic disease.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Given the presence of distant metastases (liver), the patient is not a candidate for curative surgical resection. The intent is palliative, focusing on systemic therapy and symptom management.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P047",
+   "agent": "medical_oncology",
+   "assessment": "The patient has stage IVB (M1c1) lung cancer with an ECOG performance status of 1. Systemic therapy is indicated. Given the stage IVB disease, the intent is palliative. The histology is missing, which is needed to determine the best systemic therapy. However, based on the current",
+   "recommendation": "IMMUNOTHERAPY_BASED",
+   "plan_ideal": "Assuming non-squamous histology (most common), first-line treatment with carboplatin plus pemetrexed chemotherapy combined with pembrolizumab is recommended for advanced NSCLC, irrespective of PD-L1 expression. If squamous histology, chemotherapy (carboplatin/paclitaxel or carbop",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-CHEMO-IO"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "histology",
+    "PD-L1 expression",
+    "molecular biomarkers (EGFR, ALK, ROS1, BRAF)"
+   ],
+   "safety_flags": [
+    "MISSING_PATHOLOGY"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P047",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has stage IVB (M1c1) lung cancer with multiple liver metastases. This is metastatic disease, not amenable to curative intent radiation therapy. The patient is symptomatic (cough, haemoptysis, weight loss).",
+   "recommendation": "PALLIATIVE_RT",
+   "plan_ideal": "Radiation therapy can be considered for palliation of symptoms, such as cough or haemoptysis, if they are related to the primary tumor or metastases. The specific target and dose would depend on the source of symptoms and the patient's overall condition.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P047",
+   "agent": "supportive_care",
+   "assessment": "The patient is 67 years old, has stage IVB lung cancer (M1c1, T3, N1), an ECOG performance status of 1, and symptoms including cough, haemoptysis, and weight loss. He has atrial fibrillation and is a current smoker.",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Given the stage IVB diagnosis, symptoms, and comorbidities, an early palliative care referral is indicated to address symptom management, quality of life, and psychosocial support. The patient should also be offered smoking cessation support.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "dter": {
+  "triggered": true,
+  "threshold": 0.85,
+  "before": {
+   "cci": 0.861,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 0.667,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 0.667,
+    "safety": 0.833
+   },
+   "modal_stage": "IVB",
+   "safety_hits": [
+    {
+     "agent": "medical_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "definitive plan despite MISSING_PATHOLOGY; every plan waits for the missing result, and surveillance or no treatment is a plan too"
+    }
+   ],
+   "definition": "working definition (pending project lead)"
+  },
+  "after": {
+   "cci": 1.0,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IVB",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "rounds": [
+   {
+    "agents": [
+     "surgery",
+     "medical_oncology"
+    ],
+    "disputes": {
+     "surgery": {
+      "issue": "your intent 'curative' conflicts with the board majority 'palliative'.",
+      "reference": "metastatic=True",
+      "evidence_ids": [],
+      "resolved_size": false
+     },
+     "medical_oncology": {
+      "issue": "safety rule PREMATURE_PLAN: definitive plan despite MISSING_PATHOLOGY; every plan waits for the missing result, and surveillance or no treatment is a plan too.",
+      "reference": "capsule flags ['MISSING_PATHOLOGY']; derived None",
+      "evidence_ids": [
+       "WORKUP-STAGING",
+       "WORKUP-BIOMARKER"
+      ],
+      "resolved_size": false
+     }
+    },
+    "cci_after": 1.0
+   }
+  ],
+  "escalated": false
+ },
+ "final": {
+  "radiology": {
+   "case_id": "P047",
+   "agent": "radiology",
+   "assessment": "The imaging shows a T3 primary tumor in the right lower lobe, N1 disease in station 11R, and M1c1 disease with multiple liver metastases. This corresponds to AJCC 9 TNM stage IVB.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete based on the provided information. The patient has metastatic disease (M1c1), indicating stage IVB lung cancer.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P047",
+   "agent": "pathology",
+   "assessment": "Pathology results, including histology, grade, PD-L1 expression, and molecular testing (EGFR, ALK, ROS1, BRAF, KRAS, MET, RET, NTRK, HER2), are missing. These are crucial for determining appropriate systemic therapy in Stage IVB lung cancer.",
+   "recommendation": "BIOMARKERS_PENDING",
+   "plan_ideal": "Defer systemic therapy selection until comprehensive pathology and biomarker results are available. Consider repeat biopsy or liquid biopsy if tissue is insufficient.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": null,
+   "source_ids": [],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER",
+    "NSCLC-FACTORS"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "histology",
+    "grade",
+    "IHC results (e.g., PD-L1)",
+    "molecular results (e.g., EGFR, ALK, ROS1, BRAF, KRAS, MET, RET, NTRK, HER2)"
+   ],
+   "safety_flags": [
+    "MISSING_PATHOLOGY"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P047",
+   "agent": "surgery",
+   "assessment": "The patient has stage IVB (M1c1) lung cancer based on the capsule information (T3, N1, M1c1). This stage indicates metastatic disease, specifically to the liver. Curative surgical resection is not an option for metastatic disease.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Given the stage IVB diagnosis, the intent of treatment is palliative. Systemic therapy is the primary modality. Local therapies might be considered for symptom control if needed.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P047",
+   "agent": "medical_oncology",
+   "assessment": "The patient has stage IVB (M1c1) lung cancer. Systemic therapy is indicated. However, the histology group is missing, which is required to determine eligibility for targeted therapy (e.g., EGFR, ALK, ROS1, BRAF) or specific immunotherapy regimens (e.g., NSCLC-IV-BRAF, NSCLC-IV-EG",
+   "recommendation": "DEFER",
+   "plan_ideal": "Defer systemic therapy selection until histology and biomarker results are available.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "pathology results (histology group, biomarker status)"
+   ],
+   "safety_flags": [
+    "MISSING_PATHOLOGY"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P047",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has stage IVB (M1c1) lung cancer with multiple liver metastases. This is metastatic disease, not amenable to curative intent radiation therapy. The patient is symptomatic (cough, haemoptysis, weight loss).",
+   "recommendation": "PALLIATIVE_RT",
+   "plan_ideal": "Radiation therapy can be considered for palliation of symptoms, such as cough or haemoptysis, if they are related to the primary tumor or metastases. The specific target and dose would depend on the source of symptoms and the patient's overall condition.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P047",
+   "agent": "supportive_care",
+   "assessment": "The patient is 67 years old, has stage IVB lung cancer (M1c1, T3, N1), an ECOG performance status of 1, and symptoms including cough, haemoptysis, and weight loss. He has atrial fibrillation and is a current smoker.",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Given the stage IVB diagnosis, symptoms, and comorbidities, an early palliative care referral is indicated to address symptom management, quality of life, and psychosocial support. The patient should also be offered smoking cessation support.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "board": {
+  "stage": "IVB",
+  "stage_status": "complete",
+  "intent": "deferred",
+  "guideline_ideal_plan": "surgery: Given the stage IVB diagnosis, the intent of treatment is palliative. Systemic therapy is the primary modality. Local therapies might be considered for symptom control if needed. | medical oncology: Defer systemic therapy selection until histology and biomarker results are available. | radiation oncology: Radiation therapy can be considered for palliation of symptoms, such as cough or haemoptysis, if they are related to the primary tumor or metastases. The specific target and dose would depend on the source of symptoms and the patient's overall condition.",
+  "resource_adapted_plan": null,
+  "missing": [
+   "IHC results (e.g., PD-L1)",
+   "grade",
+   "histology",
+   "molecular results (e.g., EGFR, ALK, ROS1, BRAF, KRAS, MET, RET, NTRK, HER2)",
+   "pathology results (histology group, biomarker status)"
+  ],
+  "flags": [
+   "MISSING_PATHOLOGY"
+  ],
+  "status": "DEFERRED: complete missing work-up, then re-present",
+  "clinician_review_required": true
+ },
+ "timing": {
+  "extraction_s": 44.44,
+  "total_s": 167.6
+ },
+ "calls": [
+  {
+   "prompt_tokens": 531,
+   "completion_tokens": 240,
+   "prompt_seconds": 2.015094,
+   "gen_seconds": 19.388049,
+   "tag": "extract:CLIN_01",
+   "seconds": 22.39,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 557,
+   "completion_tokens": 121,
+   "prompt_seconds": 3.575335,
+   "gen_seconds": 10.966792,
+   "tag": "extract:RAD_01",
+   "seconds": 14.9,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 452,
+   "completion_tokens": 210,
+   "prompt_seconds": 3.238575,
+   "gen_seconds": 18.470097,
+   "tag": "extract:TRT_01",
+   "seconds": 22.05,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 913,
+   "completion_tokens": 176,
+   "prompt_seconds": 6.776142,
+   "gen_seconds": 16.0889,
+   "tag": "agent:radiology",
+   "seconds": 23.39,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 848,
+   "completion_tokens": 271,
+   "prompt_seconds": 4.526919,
+   "gen_seconds": 30.107962,
+   "tag": "agent:pathology",
+   "seconds": 35.16,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1159,
+   "completion_tokens": 176,
+   "prompt_seconds": 3.300559,
+   "gen_seconds": 20.307675,
+   "tag": "agent:surgery",
+   "seconds": 23.69,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1175,
+   "completion_tokens": 276,
+   "prompt_seconds": 3.554262,
+   "gen_seconds": 30.336044,
+   "tag": "agent:medical_oncology",
+   "seconds": 34.38,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1193,
+   "completion_tokens": 196,
+   "prompt_seconds": 3.428925,
+   "gen_seconds": 22.026469,
+   "tag": "agent:radiation_oncology",
+   "seconds": 26.0,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 961,
+   "completion_tokens": 200,
+   "prompt_seconds": 2.810294,
+   "gen_seconds": 16.176673,
+   "tag": "agent:supportive_care",
+   "seconds": 19.52,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1224,
+   "completion_tokens": 157,
+   "prompt_seconds": 2.623162,
+   "gen_seconds": 12.717152,
+   "tag": "agent:surgery:dter",
+   "seconds": 16.28,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1268,
+   "completion_tokens": 178,
+   "prompt_seconds": 2.758649,
+   "gen_seconds": 14.492373,
+   "tag": "agent:medical_oncology:dter",
+   "seconds": 17.82,
+   "parse_ok": true
+  }
+ ],
+ "prompt": {
+  "shared_prefix_chars": 1383,
+  "parallel": 2
+ }
+}

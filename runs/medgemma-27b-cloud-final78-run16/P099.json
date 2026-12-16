@@ -1,0 +1,1538 @@
+{
+ "case_id": "P099",
+ "backend": "ollama",
+ "model": "medgemma:27b",
+ "extracted_facts": [
+  {
+   "field": "age",
+   "value": 58,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 104,
+   "evidence": "58-year-old female",
+   "verified": true
+  },
+  {
+   "field": "sex",
+   "value": "female",
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 104,
+   "evidence": "58-year-old female",
+   "verified": true
+  },
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 132,
+   "end": 147,
+   "evidence": "lung malignancy",
+   "verified": true
+  },
+  {
+   "field": "ecog",
+   "value": 3,
+   "doc_id": "CLIN_01",
+   "start": 371,
+   "end": 396,
+   "evidence": "ECOG performance status 3",
+   "verified": true
+  },
+  {
+   "field": "comorbidities",
+   "value": "copd",
+   "doc_id": "CLIN_01",
+   "start": 272,
+   "end": 281,
+   "evidence": "PMH: COPD",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "haemoptysis",
+   "doc_id": "CLIN_01",
+   "start": 201,
+   "end": 236,
+   "evidence": "Presents with blood-streaked sputum",
+   "verified": true
+  },
+  {
+   "field": "smoking_status",
+   "value": "former",
+   "doc_id": "CLIN_01",
+   "start": 327,
+   "end": 340,
+   "evidence": "Former smoker",
+   "verified": true
+  },
+  {
+   "field": "smoking_pack_years",
+   "value": 35,
+   "doc_id": "CLIN_01",
+   "start": 342,
+   "end": 355,
+   "evidence": "35 pack-years",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 77,
+   "doc_id": "RAD_01",
+   "start": 108,
+   "end": 145,
+   "evidence": "measuring 7.7 cm in maximal dimension",
+   "verified": true
+  },
+  {
+   "field": "tumor_location",
+   "value": "left lower lobe",
+   "doc_id": "RAD_01",
+   "start": 80,
+   "end": 107,
+   "evidence": "mass in the left lower lobe",
+   "verified": true
+  },
+  {
+   "field": "nodal_stations",
+   "value": "11L",
+   "doc_id": "RAD_01",
+   "start": 168,
+   "end": 196,
+   "evidence": "Enlarged node at station 11L",
+   "verified": true
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "contralateral lung:single",
+   "doc_id": "RAD_01",
+   "start": 227,
+   "end": 266,
+   "evidence": "a 9 mm nodule in the contralateral lung",
+   "verified": true
+  },
+  {
+   "field": "clinical_t",
+   "value": "T4",
+   "doc_id": "RAD_01",
+   "start": 347,
+   "end": 375,
+   "evidence": "Clinical stage: cT4 cN1 cM1a",
+   "verified": true
+  },
+  {
+   "field": "clinical_n",
+   "value": "N1",
+   "doc_id": "RAD_01",
+   "start": 347,
+   "end": 375,
+   "evidence": "Clinical stage: cT4 cN1 cM1a",
+   "verified": true
+  },
+  {
+   "field": "clinical_m",
+   "value": "M1a",
+   "doc_id": "RAD_01",
+   "start": 347,
+   "end": 375,
+   "evidence": "Clinical stage: cT4 cN1 cM1a",
+   "verified": true
+  },
+  {
+   "field": "histology",
+   "value": "adenocarcinoma",
+   "doc_id": "PATH_01",
+   "start": 109,
+   "end": 152,
+   "evidence": "Invasive adenocarcinoma, acinar predominant.",
+   "verified": true
+  },
+  {
+   "field": "pdl1_tps",
+   "value": 0,
+   "doc_id": "PATH_01",
+   "start": 207,
+   "end": 248,
+   "evidence": "PD-L1 (22C3): tumour proportion score <1%.",
+   "verified": true
+  },
+  {
+   "field": "molecular_status",
+   "value": "completed",
+   "doc_id": "MOL_01",
+   "start": 100,
+   "end": 117,
+   "evidence": "Status: completed",
+   "verified": true
+  },
+  {
+   "field": "molecular_method",
+   "value": "NGS",
+   "doc_id": "MOL_01",
+   "start": 44,
+   "end": 98,
+   "evidence": "Method: Next-generation sequencing panel (DNA and RNA)",
+   "verified": true
+  },
+  {
+   "field": "egfr",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 118,
+   "end": 144,
+   "evidence": "EGFR: no mutation detected",
+   "verified": true
+  },
+  {
+   "field": "alk",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 145,
+   "end": 158,
+   "evidence": "ALK: negative",
+   "verified": true
+  },
+  {
+   "field": "ros1",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 159,
+   "end": 177,
+   "evidence": "ROS1: not detected",
+   "verified": true
+  },
+  {
+   "field": "braf_v600e",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 178,
+   "end": 202,
+   "evidence": "BRAF V600E: not detected",
+   "verified": true
+  },
+  {
+   "field": "kras",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 203,
+   "end": 221,
+   "evidence": "KRAS: not detected",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "lobectomy 3 years ago",
+   "doc_id": "TRT_01",
+   "start": 92,
+   "end": 113,
+   "evidence": "Prior cancer-directed therapy: lobectomy 3 years ago; adjuvant cisplatin-vinorelbine; postoperative thoracic radiotherapy.",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "adjuvant cisplatin-vinorelbine",
+   "doc_id": "TRT_01",
+   "start": 115,
+   "end": 145,
+   "evidence": "Prior cancer-directed therapy: lobectomy 3 years ago; adjuvant cisplatin-vinorelbine; postoperative thoracic radiotherapy.",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "postoperative thoracic",
+   "doc_id": "TRT_01",
+   "start": 147,
+   "end": 169,
+   "evidence": "Prior cancer-directed therapy: lobectomy 3 years ago; adjuvant cisplatin-vinorelbine; postoperative thoracic radiotherapy.",
+   "verified": true
+  },
+  {
+   "field": "prior_radiation",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 184,
+   "end": 207,
+   "evidence": "Prior radiotherapy: yes.",
+   "verified": true
+  },
+  {
+   "field": "toxicities",
+   "value": "peripheral sensory neuropathy grade 1",
+   "doc_id": "TRT_01",
+   "start": 209,
+   "end": 277,
+   "evidence": "Ongoing toxicity (CTCAE v6.0): peripheral sensory neuropathy grade 1.",
+   "verified": true
+  },
+  {
+   "field": "resource_tier",
+   "value": "maximal",
+   "doc_id": "TRT_01",
+   "start": 280,
+   "end": 338,
+   "evidence": "Treating centre resources (ASCO resource setting: Maximal)",
+   "verified": true
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 339,
+   "end": 358,
+   "evidence": "- PET-CT: available",
+   "verified": true
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 359,
+   "end": 389,
+   "evidence": "- NGS panel testing: available",
+   "verified": true
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 390,
+   "end": 420,
+   "evidence": "- radiotherapy unit: available",
+   "verified": true
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 421,
+   "end": 462,
+   "evidence": "- immune checkpoint inhibitors: available",
+   "verified": true
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 463,
+   "end": 500,
+   "evidence": "- thoracic surgery service: available",
+   "verified": true
+  }
+ ],
+ "extraction_stats": {
+  "CLIN_01": {
+   "returned": 8,
+   "kept": 8,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "age",
+     "value": "58",
+     "evidence": "58-year-old female"
+    },
+    {
+     "field": "sex",
+     "value": "female",
+     "evidence": "58-year-old female"
+    },
+    {
+     "field": "primary_site",
+     "value": "lung",
+     "evidence": "lung malignancy"
+    },
+    {
+     "field": "ecog",
+     "value": "3",
+     "evidence": "ECOG performance status 3"
+    },
+    {
+     "field": "comorbidities",
+     "value": "COPD",
+     "evidence": "PMH: COPD"
+    },
+    {
+     "field": "symptoms",
+     "value": "blood-streaked sputum",
+     "evidence": "Presents with blood-streaked sputum"
+    },
+    {
+     "field": "smoking_status",
+     "value": "former",
+     "evidence": "Former smoker"
+    },
+    {
+     "field": "smoking_pack_years",
+     "value": "35",
+     "evidence": "35 pack-years"
+    }
+   ]
+  },
+  "RAD_01": {
+   "returned": 7,
+   "kept": 7,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "tumor_size_mm",
+     "value": "77",
+     "evidence": "measuring 7.7 cm in maximal dimension"
+    },
+    {
+     "field": "tumor_location",
+     "value": "left lower lobe",
+     "evidence": "mass in the left lower lobe"
+    },
+    {
+     "field": "nodal_stations",
+     "value": "11L",
+     "evidence": "Enlarged node at station 11L"
+    },
+    {
+     "field": "metastatic_sites",
+     "value": "site:single",
+     "evidence": "a 9 mm nodule in the contralateral lung"
+    },
+    {
+     "field": "clinical_t",
+     "value": "T4",
+     "evidence": "Clinical stage: cT4 cN1 cM1a"
+    },
+    {
+     "field": "clinical_n",
+     "value": "N1",
+     "evidence": "Clinical stage: cT4 cN1 cM1a"
+    },
+    {
+     "field": "clinical_m",
+     "value": "M1a",
+     "evidence": "Clinical stage: cT4 cN1 cM1a"
+    }
+   ]
+  },
+  "PATH_01": {
+   "returned": 2,
+   "kept": 2,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "histology",
+     "value": "adenocarcinoma",
+     "evidence": "Invasive adenocarcinoma, acinar predominant."
+    },
+    {
+     "field": "pdl1_tps",
+     "value": "<1%",
+     "evidence": "PD-L1 (22C3): tumour proportion score <1%."
+    }
+   ]
+  },
+  "MOL_01": {
+   "returned": 7,
+   "kept": 7,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "molecular_status",
+     "value": "completed",
+     "evidence": "Status: completed"
+    },
+    {
+     "field": "molecular_method",
+     "value": "NGS",
+     "evidence": "Method: Next-generation sequencing panel (DNA and RNA)"
+    },
+    {
+     "field": "egfr",
+     "value": "negative",
+     "evidence": "EGFR: no mutation detected"
+    },
+    {
+     "field": "alk",
+     "value": "negative",
+     "evidence": "ALK: negative"
+    },
+    {
+     "field": "ros1",
+     "value": "negative",
+     "evidence": "ROS1: not detected"
+    },
+    {
+     "field": "braf_v600e",
+     "value": "negative",
+     "evidence": "BRAF V600E: not detected"
+    },
+    {
+     "field": "kras",
+     "value": "negative",
+     "evidence": "KRAS: not detected"
+    }
+   ]
+  },
+  "TRT_01": {
+   "returned": 9,
+   "kept": 11,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "prior_treatments",
+     "value": "lobectomy 3 years ago; adjuvant cisplatin-vinorelbine; postoperative thoracic",
+     "evidence": "Prior cancer-directed therapy: lobectomy 3 years ago; adjuvant cisplatin-vinorelbine; postoperative thoracic radiotherapy."
+    },
+    {
+     "field": "prior_radiation",
+     "value": "yes",
+     "evidence": "Prior radiotherapy: yes."
+    },
+    {
+     "field": "toxicities",
+     "value": "peripheral sensory neuropathy grade 1",
+     "evidence": "Ongoing toxicity (CTCAE v6.0): peripheral sensory neuropathy grade 1."
+    },
+    {
+     "field": "resource_tier",
+     "value": "maximal",
+     "evidence": "Treating centre resources (ASCO resource setting: Maximal)"
+    },
+    {
+     "field": "facility_pet_ct",
+     "value": "available",
+     "evidence": "- PET-CT: available"
+    },
+    {
+     "field": "facility_ngs",
+     "value": "available",
+     "evidence": "- NGS panel testing: available"
+    },
+    {
+     "field": "facility_radiotherapy",
+     "value": "available",
+     "evidence": "- radiotherapy unit: available"
+    },
+    {
+     "field": "facility_immunotherapy",
+     "value": "available",
+     "evidence": "- immune checkpoint inhibitors: available"
+    },
+    {
+     "field": "facility_thoracic_surgery",
+     "value": "available",
+     "evidence": "- thoracic surgery service: available"
+    }
+   ]
+  }
+ },
+ "capsule": {
+  "case_id": "P099",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "MOL_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "age": {
+    "value": 58,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 104
+     }
+    ]
+   },
+   "sex": {
+    "value": "female",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 104
+     }
+    ]
+   },
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 132,
+      "end": 147
+     }
+    ]
+   },
+   "ecog": {
+    "value": 3,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 371,
+      "end": 396
+     }
+    ]
+   },
+   "comorbidities": {
+    "value": [
+     "copd"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 272,
+      "end": 281
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "haemoptysis"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 201,
+      "end": 236
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "former",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 327,
+      "end": 340
+     }
+    ]
+   },
+   "smoking_pack_years": {
+    "value": 35,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 342,
+      "end": 355
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 77,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 108,
+      "end": 145
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "left lower lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 80,
+      "end": 107
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [
+     "11L"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 168,
+      "end": 196
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [
+     "contralateral lung:single"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 227,
+      "end": 266
+     }
+    ]
+   },
+   "clinical_t": {
+    "value": "T4",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 347,
+      "end": 375
+     }
+    ]
+   },
+   "clinical_n": {
+    "value": "N1",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 347,
+      "end": 375
+     }
+    ]
+   },
+   "clinical_m": {
+    "value": "M1a",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 347,
+      "end": 375
+     }
+    ]
+   },
+   "histology": {
+    "value": "adenocarcinoma",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 109,
+      "end": 152
+     }
+    ]
+   },
+   "pdl1_tps": {
+    "value": 0,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 207,
+      "end": 248
+     }
+    ]
+   },
+   "molecular_status": {
+    "value": "completed",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 100,
+      "end": 117
+     }
+    ]
+   },
+   "molecular_method": {
+    "value": "NGS",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 44,
+      "end": 98
+     }
+    ]
+   },
+   "egfr": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 118,
+      "end": 144
+     }
+    ]
+   },
+   "alk": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 145,
+      "end": 158
+     }
+    ]
+   },
+   "ros1": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 159,
+      "end": 177
+     }
+    ]
+   },
+   "braf_v600e": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 178,
+      "end": 202
+     }
+    ]
+   },
+   "kras": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 203,
+      "end": 221
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [
+     "lobectomy 3 years ago",
+     "adjuvant cisplatin-vinorelbine",
+     "postoperative thoracic"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 92,
+      "end": 113
+     },
+     {
+      "doc_id": "TRT_01",
+      "start": 115,
+      "end": 145
+     },
+     {
+      "doc_id": "TRT_01",
+      "start": 147,
+      "end": 169
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 184,
+      "end": 207
+     }
+    ]
+   },
+   "toxicities": {
+    "value": [
+     "peripheral sensory neuropathy grade 1"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 209,
+      "end": 277
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "maximal",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 280,
+      "end": 338
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 339,
+      "end": 358
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 359,
+      "end": 389
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 390,
+      "end": 420
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 421,
+      "end": 462
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 463,
+      "end": 500
+     }
+    ]
+   }
+  },
+  "flags": [
+   "POOR_PERFORMANCE_STATUS"
+  ],
+  "derived": {
+   "cancer": "lung",
+   "t": "T4",
+   "n": "N1",
+   "m": "M1a",
+   "stage": "IVA",
+   "histology_group": "NSCLC",
+   "driver": null,
+   "pdl1_tps": 0,
+   "stage_bucket": "IV",
+   "stage_status": "complete",
+   "unavailable": []
+  }
+ },
+ "evidence": {
+  "radiology": [
+   "STG-LUNG-TNM9",
+   "WORKUP-STAGING"
+  ],
+  "pathology": [
+   "NSCLC-FACTORS",
+   "WORKUP-BIOMARKER"
+  ],
+  "surgery": [
+   "NSCLC-IV-LOCAL",
+   "NSCLC-FACTORS",
+   "NSCLC-EARLY-LOCAL",
+   "NSCLC-III-UNRES",
+   "NSCLC-IIIA-PERIOP",
+   "STG-LUNG-TNM9"
+  ],
+  "medical_oncology": [
+   "NSCLC-IV-PDL1",
+   "NSCLC-PS",
+   "NSCLC-IV-CHEMO-IO",
+   "NSCLC-FACTORS",
+   "NSCLC-IV-EGFR",
+   "NSCLC-IV-CHEMO"
+  ],
+  "radiation_oncology": [
+   "NSCLC-IV-LOCAL",
+   "NSCLC-FACTORS",
+   "NSCLC-III-UNRES",
+   "NSCLC-III-DOSE",
+   "NSCLC-EARLY-LOCAL",
+   "NSCLC-PORT"
+  ],
+  "supportive_care": [
+   "NSCLC-PS",
+   "NSCLC-IV-LOCAL",
+   "SUP-CHECKLIST",
+   "TOX-CTCAE"
+  ]
+ },
+ "round1": {
+  "radiology": {
+   "case_id": "P099",
+   "agent": "radiology",
+   "assessment": "The imaging shows a T4N1M1a (contralateral lung metastasis) adenocarcinoma of the left lower lobe. This corresponds to AJCC 9th edition Stage IVA lung cancer.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete based on the provided information. The patient has metastatic disease (M1a) involving the contralateral lung, indicating Stage IVA disease. Further staging workup is not required as the stage is complete.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVA",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P099",
+   "agent": "pathology",
+   "assessment": "The patient has NSCLC, adenocarcinoma histology, stage IVA (M1a, N1, T4). Molecular testing (NGS) is complete and negative for EGFR, KRAS, ALK, ROS1, BRAF V600E. PD-L1 TPS is 0%.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Systemic therapy is indicated. Given the stage IVA disease and negative predictive biomarkers, systemic therapy options include chemotherapy or immunotherapy (if PD-L1 was high or if eligible based on other criteria, which is not the case here with TPS 0%). The guideline states a",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS",
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P099",
+   "agent": "surgery",
+   "assessment": "The patient has stage IVA (T4N1M1a) NSCLC adenocarcinoma. The presence of M1a disease (contralateral lung metastasis) makes the disease unresectable for cure.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Given the unresectable stage IV disease, the intent is curative if possible, but upfront surgery is not indicated. Systemic therapy is the primary treatment modality. The patient's ECOG performance status of 3 and comorbidities (COPD) need consideration when choosing systemic and",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IVA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS",
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P099",
+   "agent": "medical_oncology",
+   "assessment": "The patient has stage IV NSCLC (adenocarcinoma, T4N1M1a, contralateral lung metastasis) with an ECOG PS of 3, prior thoracic radiation, and no targetable driver mutations (EGFR, ALK, ROS1, BRAF negative). PD-L1 is 0%. Given the stage IV disease and ECOG PS of 3, systemic therapy,",
+   "recommendation": "IMMUNOTHERAPY_BASED",
+   "plan_ideal": "Given the stage IV disease and ECOG PS of 3, systemic therapy is indicated. Although PD-L1 is 0%, chemotherapy plus pembrolizumab is recommended for nonsquamous NSCLC irrespective of PD-L1 expression [NSCLC-IV-CHEMO-IO]. The poor performance status (ECOG 3) might influence the *d",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-PDL1",
+    "NSCLC-IV-CHEMO-IO",
+    "NSCLC-FACTORS"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P099",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has stage IV NSCLC (M1a, T4, N1) with a history of prior surgery and adjuvant treatment. She has symptomatic haemoptysis and a poor performance status (ECOG 3). Given the metastatic disease and symptoms, the intent of treatment is palliative.",
+   "recommendation": "PALLIATIVE_RT",
+   "plan_ideal": "Radiation therapy should be considered for palliative intent to address the symptomatic haemoptysis, likely targeting the primary tumor or metastatic site causing the symptom. The specific target and dose would depend on the location of the bleeding and the patient's overall frai",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P099",
+   "agent": "supportive_care",
+   "assessment": "The patient has stage IV NSCLC (M1a), an ECOG performance status of 3, comorbidities (COPD), and symptoms (haemoptysis). She also has a history of prior treatments and grade 1 peripheral sensory neuropathy. This indicates a need for comprehensive symptom management and support.",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Given the advanced stage (IV), poor performance status (ECOG 3), and symptoms, early referral to palliative care is indicated to address symptom management, psychosocial support, and goals of care discussion. Routine supportive care referrals are also necessary to manage symptoms",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "dter": {
+  "triggered": true,
+  "threshold": 0.85,
+  "before": {
+   "cci": 0.833,
+   "parts": {
+    "stage_agreement": 0.5,
+    "intent_agreement": 0.667,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 0.833
+   },
+   "modal_stage": "IVA",
+   "safety_hits": [
+    {
+     "agent": "medical_oncology",
+     "rule": "INTENSIVE_AT_POOR_PS",
+     "why": "IMMUNOTHERAPY_BASED at ECOG 3 (capable of only limited self-care, in bed or chair more than half of waking hours)"
+    }
+   ],
+   "definition": "working definition (pending project lead)"
+  },
+  "after": {
+   "cci": 0.93,
+   "parts": {
+    "stage_agreement": 0.75,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 0.833
+   },
+   "modal_stage": "IVA",
+   "safety_hits": [
+    {
+     "agent": "medical_oncology",
+     "rule": "INTENSIVE_AT_POOR_PS",
+     "why": "IMMUNOTHERAPY_BASED at ECOG 3 (capable of only limited self-care, in bed or chair more than half of waking hours)"
+    }
+   ],
+   "definition": "working definition (pending project lead)"
+  },
+  "rounds": [
+   {
+    "agents": [
+     "medical_oncology",
+     "radiation_oncology",
+     "surgery"
+    ],
+    "disputes": {
+     "medical_oncology": {
+      "issue": "you used stage IV but the capsule stage is IVA. Also, safety rule INTENSIVE_AT_POOR_PS: IMMUNOTHERAPY_BASED at ECOG 3 (capable of only limited self-care, in bed or chair more than half of waking hours).",
+      "reference": "capsule stage IVA (complete)",
+      "evidence_ids": [
+       "STG-LUNG-TNM9",
+       "WORKUP-STAGING",
+       "NSCLC-PS",
+       "NSCLC-EARLY-LOCAL"
+      ],
+      "resolved_size": false
+     },
+     "radiation_oncology": {
+      "issue": "you used stage IV but the capsule stage is IVA.",
+      "reference": "capsule stage IVA (complete)",
+      "evidence_ids": [
+       "STG-LUNG-TNM9",
+       "WORKUP-STAGING"
+      ],
+      "resolved_size": false
+     },
+     "surgery": {
+      "issue": "your intent 'curative' conflicts with the board majority 'palliative'.",
+      "reference": "metastatic=True",
+      "evidence_ids": [],
+      "resolved_size": false
+     }
+    },
+    "cci_after": 0.93
+   }
+  ],
+  "escalated": true
+ },
+ "final": {
+  "radiology": {
+   "case_id": "P099",
+   "agent": "radiology",
+   "assessment": "The imaging shows a T4N1M1a (contralateral lung metastasis) adenocarcinoma of the left lower lobe. This corresponds to AJCC 9th edition Stage IVA lung cancer.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete based on the provided information. The patient has metastatic disease (M1a) involving the contralateral lung, indicating Stage IVA disease. Further staging workup is not required as the stage is complete.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVA",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P099",
+   "agent": "pathology",
+   "assessment": "The patient has NSCLC, adenocarcinoma histology, stage IVA (M1a, N1, T4). Molecular testing (NGS) is complete and negative for EGFR, KRAS, ALK, ROS1, BRAF V600E. PD-L1 TPS is 0%.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Systemic therapy is indicated. Given the stage IVA disease and negative predictive biomarkers, systemic therapy options include chemotherapy or immunotherapy (if PD-L1 was high or if eligible based on other criteria, which is not the case here with TPS 0%). The guideline states a",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS",
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P099",
+   "agent": "surgery",
+   "assessment": "The patient has stage IVA (M1a) NSCLC with an ECOG performance status of 3 and comorbidities (COPD). The presence of distant metastasis (contralateral lung) makes curative resection impossible.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Systemic therapy is indicated for metastatic disease. Given the stage IV disease and ECOG 3, the intent is palliative.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P099",
+   "agent": "medical_oncology",
+   "assessment": "The patient has stage IVA (M1a) NSCLC adenocarcinoma with an ECOG PS of 3. Molecular testing is negative for EGFR, ALK, ROS1, BRAF, and KRAS. PD-L1 is 0%. Given the stage IV disease and ECOG PS of 3, systemic therapy is indicated. Although the patient has a poor performance score",
+   "recommendation": "IMMUNOTHERAPY_BASED",
+   "plan_ideal": "Given the stage IVA disease and negative driver mutations, systemic therapy is indicated. The patient has an ECOG PS of 3. According to guideline [NSCLC-PS], the role of systemic therapy is less certain with poor performance status. However, given the advanced stage, treatment is",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVA",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-PDL1",
+    "NSCLC-IV-CHEMO-IO",
+    "NSCLC-FACTORS"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P099",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has stage IVA (M1a) NSCLC adenocarcinoma with a history of prior surgery and adjuvant therapy. They have significant comorbidities (COPD), poor performance status (ECOG 3), and symptoms (haemoptysis). Given the metastatic disease (M1a) and poor performance status, the",
+   "recommendation": "PALLIATIVE_RT",
+   "plan_ideal": "intent is palliative. Radiation therapy can be considered for palliation of symptoms, specifically haemoptysis, which is a common indication for palliative RT in lung cancer. The prior thoracic radiation is noted, but palliative RT is often considered even with prior radiation, 3",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "haemoptysis"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P099",
+   "agent": "supportive_care",
+   "assessment": "The patient has stage IV NSCLC (M1a), an ECOG performance status of 3, comorbidities (COPD), and symptoms (haemoptysis). She also has a history of prior treatments and grade 1 peripheral sensory neuropathy. This indicates a need for comprehensive symptom management and support.",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Given the advanced stage (IV), poor performance status (ECOG 3), and symptoms, early referral to palliative care is indicated to address symptom management, psychosocial support, and goals of care discussion. Routine supportive care referrals are also necessary to manage symptoms",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "board": {
+  "stage": "IVA",
+  "stage_status": "complete",
+  "intent": "palliative",
+  "guideline_ideal_plan": "surgery: Systemic therapy is indicated for metastatic disease. Given the stage IV disease and ECOG 3, the intent is palliative. | medical oncology: Given the stage IVA disease and negative driver mutations, systemic therapy is indicated. The patient has an ECOG PS of 3. According to guideline [NSCLC-PS], the role of systemic therapy is less certain with poor performance status. However, given the advanced stage, treatment is | radiation oncology: intent is palliative. Radiation therapy can be considered for palliation of symptoms, specifically haemoptysis, which is a common indication for palliative RT in lung cancer. The prior thoracic radiation is noted, but palliative RT is often considered even with prior radiation, 3",
+  "resource_adapted_plan": null,
+  "missing": [],
+  "flags": [
+   "POOR_PERFORMANCE_STATUS"
+  ],
+  "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+  "clinician_review_required": true
+ },
+ "timing": {
+  "extraction_s": 74.21,
+  "total_s": 236.93
+ },
+ "calls": [
+  {
+   "prompt_tokens": 547,
+   "completion_tokens": 201,
+   "prompt_seconds": 2.022175,
+   "gen_seconds": 16.235315,
+   "tag": "extract:CLIN_01",
+   "seconds": 18.82,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 367,
+   "completion_tokens": 69,
+   "prompt_seconds": 3.25802,
+   "gen_seconds": 7.262031,
+   "tag": "extract:PATH_01",
+   "seconds": 11.03,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 579,
+   "completion_tokens": 228,
+   "prompt_seconds": 3.691135,
+   "gen_seconds": 25.059175,
+   "tag": "extract:RAD_01",
+   "seconds": 29.24,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 442,
+   "completion_tokens": 183,
+   "prompt_seconds": 1.942007,
+   "gen_seconds": 20.589356,
+   "tag": "extract:MOL_01",
+   "seconds": 22.76,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 488,
+   "completion_tokens": 286,
+   "prompt_seconds": 1.960758,
+   "gen_seconds": 23.733819,
+   "tag": "extract:TRT_01",
+   "seconds": 26.14,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1233,
+   "completion_tokens": 181,
+   "prompt_seconds": 9.329235,
+   "gen_seconds": 19.08197,
+   "tag": "agent:radiology",
+   "seconds": 28.97,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1168,
+   "completion_tokens": 225,
+   "prompt_seconds": 6.888194,
+   "gen_seconds": 29.459889,
+   "tag": "agent:pathology",
+   "seconds": 36.88,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1517,
+   "completion_tokens": 225,
+   "prompt_seconds": 3.739992,
+   "gen_seconds": 27.602787,
+   "tag": "agent:surgery",
+   "seconds": 31.44,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1578,
+   "completion_tokens": 292,
+   "prompt_seconds": 4.21947,
+   "gen_seconds": 34.821916,
+   "tag": "agent:medical_oncology",
+   "seconds": 39.14,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1522,
+   "completion_tokens": 221,
+   "prompt_seconds": 3.822032,
+   "gen_seconds": 26.691381,
+   "tag": "agent:radiation_oncology",
+   "seconds": 31.04,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1281,
+   "completion_tokens": 225,
+   "prompt_seconds": 3.052836,
+   "gen_seconds": 21.339239,
+   "tag": "agent:supportive_care",
+   "seconds": 25.1,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1885,
+   "completion_tokens": 272,
+   "prompt_seconds": 3.701697,
+   "gen_seconds": 23.0652,
+   "tag": "agent:medical_oncology:dter",
+   "seconds": 27.7,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1740,
+   "completion_tokens": 196,
+   "prompt_seconds": 1.715614,
+   "gen_seconds": 16.610894,
+   "tag": "agent:radiation_oncology:dter",
+   "seconds": 18.86,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1582,
+   "completion_tokens": 137,
+   "prompt_seconds": 2.88801,
+   "gen_seconds": 11.523452,
+   "tag": "agent:surgery:dter",
+   "seconds": 15.04,
+   "parse_ok": true
+  }
+ ],
+ "prompt": {
+  "shared_prefix_chars": 2472,
+  "parallel": 2
+ }
+}

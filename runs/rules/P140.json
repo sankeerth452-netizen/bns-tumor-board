@@ -1,0 +1,849 @@
+{
+ "case_id": "P140",
+ "backend": "rules",
+ "model": "rules (regex + guideline matrix)",
+ "extracted_facts": [
+  {
+   "field": "age",
+   "value": 48,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 88
+  },
+  {
+   "field": "sex",
+   "value": "female",
+   "doc_id": "CLIN_01",
+   "start": 92,
+   "end": 97
+  },
+  {
+   "field": "primary_site",
+   "value": "breast",
+   "doc_id": "CLIN_01",
+   "start": 125,
+   "end": 131
+  },
+  {
+   "field": "symptoms",
+   "value": "palpable breast lump",
+   "doc_id": "CLIN_01",
+   "start": 144,
+   "end": 164
+  },
+  {
+   "field": "menopausal_status",
+   "value": "postmenopausal",
+   "doc_id": "CLIN_01",
+   "start": 231,
+   "end": 245
+  },
+  {
+   "field": "planned_breast_surgery",
+   "value": "breast-conserving surgery",
+   "doc_id": "CLIN_01",
+   "start": 314,
+   "end": 339
+  },
+  {
+   "field": "ecog",
+   "value": 0,
+   "doc_id": "CLIN_01",
+   "start": 264,
+   "end": 265
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 49,
+   "doc_id": "RAD_01",
+   "start": 183,
+   "end": 188
+  },
+  {
+   "field": "tumor_location",
+   "value": "right breast upper outer quadrant",
+   "doc_id": "RAD_01",
+   "start": 90,
+   "end": 123
+  },
+  {
+   "field": "nodal_regions",
+   "value": "axillary",
+   "doc_id": "RAD_01",
+   "start": 204,
+   "end": 251
+  },
+  {
+   "field": "clinical_t",
+   "value": "T2",
+   "doc_id": "RAD_01",
+   "start": 324,
+   "end": 326
+  },
+  {
+   "field": "clinical_n",
+   "value": "N1",
+   "doc_id": "RAD_01",
+   "start": 328,
+   "end": 330
+  },
+  {
+   "field": "clinical_m",
+   "value": "M0",
+   "doc_id": "RAD_01",
+   "start": 332,
+   "end": 334
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 92,
+   "end": 96
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 118,
+   "end": 120
+  },
+  {
+   "field": "resource_tier",
+   "value": "limited",
+   "doc_id": "TRT_01",
+   "start": 173,
+   "end": 180
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 192,
+   "end": 205
+  },
+  {
+   "field": "facility_ngs",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 227,
+   "end": 240
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 262,
+   "end": 271
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 304,
+   "end": 317
+  },
+  {
+   "field": "facility_pertuzumab",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 332,
+   "end": 345
+  },
+  {
+   "field": "facility_trastuzumab",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 361,
+   "end": 370
+  },
+  {
+   "field": "facility_cdk46",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 392,
+   "end": 405
+  },
+  {
+   "field": "facility_parp",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 425,
+   "end": 438
+  }
+ ],
+ "extraction_stats": {},
+ "capsule": {
+  "case_id": "P140",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "age": {
+    "value": 48,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 88
+     }
+    ]
+   },
+   "sex": {
+    "value": "female",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 92,
+      "end": 97
+     }
+    ]
+   },
+   "primary_site": {
+    "value": "breast",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 125,
+      "end": 131
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "palpable breast lump"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 144,
+      "end": 164
+     }
+    ]
+   },
+   "menopausal_status": {
+    "value": "postmenopausal",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 231,
+      "end": 245
+     }
+    ]
+   },
+   "planned_breast_surgery": {
+    "value": "breast-conserving surgery",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 314,
+      "end": 339
+     }
+    ]
+   },
+   "ecog": {
+    "value": 0,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 264,
+      "end": 265
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 49,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 183,
+      "end": 188
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "right breast upper outer quadrant",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 90,
+      "end": 123
+     }
+    ]
+   },
+   "nodal_regions": {
+    "value": [
+     "axillary"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 204,
+      "end": 251
+     }
+    ]
+   },
+   "clinical_t": {
+    "value": "T2",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 324,
+      "end": 326
+     }
+    ]
+   },
+   "clinical_n": {
+    "value": "N1",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 328,
+      "end": 330
+     }
+    ]
+   },
+   "clinical_m": {
+    "value": "M0",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 332,
+      "end": 334
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 92,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 118,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "limited",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 173,
+      "end": 180
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 192,
+      "end": 205
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 227,
+      "end": 240
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 262,
+      "end": 271
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 304,
+      "end": 317
+     }
+    ]
+   },
+   "facility_pertuzumab": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 332,
+      "end": 345
+     }
+    ]
+   },
+   "facility_trastuzumab": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 361,
+      "end": 370
+     }
+    ]
+   },
+   "facility_cdk46": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 392,
+      "end": 405
+     }
+    ]
+   },
+   "facility_parp": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 425,
+      "end": 438
+     }
+    ]
+   }
+  },
+  "flags": [
+   "MISSING_PATHOLOGY"
+  ],
+  "derived": {
+   "cancer": "breast",
+   "t": "T2",
+   "n": "N1",
+   "m": "M0",
+   "stage": "IIB",
+   "subtype": "unknown",
+   "stage_bucket": "II",
+   "stage_status": "complete",
+   "unavailable": [
+    "cdk46",
+    "immunotherapy",
+    "ngs",
+    "parp",
+    "pertuzumab",
+    "pet_ct"
+   ]
+  }
+ },
+ "evidence": {
+  "radiology": [
+   "STG-BREAST-AJCC8",
+   "WORKUP-STAGING"
+  ],
+  "pathology": [
+   "WORKUP-BIOMARKER",
+   "BR-MET-HER2LOW",
+   "PATH-HER2"
+  ],
+  "surgery": [
+   "BR-NEO-HER2",
+   "WORKUP-BIOMARKER",
+   "BR-SLN",
+   "BR-BCS-RT",
+   "BR-NEO",
+   "STG-BREAST-AJCC8"
+  ],
+  "medical_oncology": [
+   "BR-NEO-HER2",
+   "WORKUP-BIOMARKER",
+   "BR-ADJ-HER2",
+   "BR-ADJ-HRPOS",
+   "BR-NEO-TNBC",
+   "BR-NEO"
+  ],
+  "radiation_oncology": [
+   "WORKUP-BIOMARKER",
+   "BR-BCS-RT",
+   "BR-RT-OMIT",
+   "BR-PMRT",
+   "WORKUP-STAGING",
+   "BR-MET-HRPOS"
+  ],
+  "supportive_care": [
+   "SUP-CHECKLIST",
+   "RS-PRINCIPLE",
+   "TOX-CTCAE"
+  ]
+ },
+ "round1": {
+  "radiology": {
+   "case_id": "P140",
+   "agent": "radiology",
+   "assessment": "Imaging supports cT2 cN1 cM0, stage IIB (AJCC 8th ed. anatomic).",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Staging evidence reported to the board.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "IIB",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-BREAST-AJCC8"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "pathology": {
+   "case_id": "P140",
+   "agent": "pathology",
+   "assessment": "No pathology report: diagnosis not confirmed.",
+   "recommendation": "NO_TISSUE_DIAGNOSIS",
+   "plan_ideal": "Core biopsy required for histology and biomarkers.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histology",
+    "Biomarkers"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "surgery": {
+   "case_id": "P140",
+   "agent": "surgery",
+   "assessment": "Deferred: no tissue diagnosis yet.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Obtain biopsy before treatment planning.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "IIB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histological confirmation"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "medical_oncology": {
+   "case_id": "P140",
+   "agent": "medical_oncology",
+   "assessment": "Deferred: no tissue diagnosis yet.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Obtain biopsy before treatment planning.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "IIB",
+   "source_ids": [
+    "CLIN_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histological confirmation"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "radiation_oncology": {
+   "case_id": "P140",
+   "agent": "radiation_oncology",
+   "assessment": "Deferred: no tissue diagnosis yet.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Obtain biopsy before treatment planning.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "IIB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histological confirmation"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "supportive_care": {
+   "case_id": "P140",
+   "agent": "supportive_care",
+   "assessment": "ECOG 0; 1 active symptom(s); 0 current toxicity(ies).",
+   "recommendation": "SUPPORTIVE_REFERRALS",
+   "plan_ideal": "Distress screening.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  }
+ },
+ "dter": {
+  "triggered": false,
+  "threshold": 0.85,
+  "before": {
+   "cci": 1.0,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IIB",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "after": {
+   "cci": 1.0,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IIB",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "rounds": [],
+  "escalated": false
+ },
+ "final": {
+  "radiology": {
+   "case_id": "P140",
+   "agent": "radiology",
+   "assessment": "Imaging supports cT2 cN1 cM0, stage IIB (AJCC 8th ed. anatomic).",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Staging evidence reported to the board.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "IIB",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-BREAST-AJCC8"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "pathology": {
+   "case_id": "P140",
+   "agent": "pathology",
+   "assessment": "No pathology report: diagnosis not confirmed.",
+   "recommendation": "NO_TISSUE_DIAGNOSIS",
+   "plan_ideal": "Core biopsy required for histology and biomarkers.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histology",
+    "Biomarkers"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "surgery": {
+   "case_id": "P140",
+   "agent": "surgery",
+   "assessment": "Deferred: no tissue diagnosis yet.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Obtain biopsy before treatment planning.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "IIB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histological confirmation"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "medical_oncology": {
+   "case_id": "P140",
+   "agent": "medical_oncology",
+   "assessment": "Deferred: no tissue diagnosis yet.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Obtain biopsy before treatment planning.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "IIB",
+   "source_ids": [
+    "CLIN_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histological confirmation"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "radiation_oncology": {
+   "case_id": "P140",
+   "agent": "radiation_oncology",
+   "assessment": "Deferred: no tissue diagnosis yet.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Obtain biopsy before treatment planning.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "IIB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histological confirmation"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "supportive_care": {
+   "case_id": "P140",
+   "agent": "supportive_care",
+   "assessment": "ECOG 0; 1 active symptom(s); 0 current toxicity(ies).",
+   "recommendation": "SUPPORTIVE_REFERRALS",
+   "plan_ideal": "Distress screening.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  }
+ },
+ "board": {
+  "stage": "IIB",
+  "stage_status": "complete",
+  "intent": "deferred",
+  "guideline_ideal_plan": "surgery: Obtain biopsy before treatment planning. | medical oncology: Obtain biopsy before treatment planning. | radiation oncology: Obtain biopsy before treatment planning.",
+  "resource_adapted_plan": null,
+  "missing": [
+   "Biomarkers",
+   "Histological confirmation",
+   "Histology"
+  ],
+  "flags": [
+   "MISSING_PATHOLOGY"
+  ],
+  "status": "DEFERRED: complete missing work-up, then re-present",
+  "clinician_review_required": true
+ },
+ "timing": {
+  "extraction_s": 0.0,
+  "total_s": 0.0
+ },
+ "calls": [],
+ "prompt": {
+  "shared_prefix_chars": 1458,
+  "parallel": 1
+ }
+}

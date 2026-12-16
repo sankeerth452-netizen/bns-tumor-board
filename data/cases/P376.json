@@ -1,0 +1,683 @@
+{
+ "case_id": "P376",
+ "synthetic": true,
+ "cancer": "breast",
+ "scenarios": [
+  "missing_pathology"
+ ],
+ "truth": {
+  "case_id": "P376",
+  "cancer": "breast",
+  "population": "western",
+  "age": 85,
+  "sex": "female",
+  "ecog": 1,
+  "menopausal_status": "postmenopausal",
+  "comorbidities": [],
+  "symptoms": [
+   "palpable breast lump",
+   "dyspnoea"
+  ],
+  "histology": "invasive lobular carcinoma",
+  "grade": 2,
+  "subtype": "HR+/HER2-",
+  "receptors_unknown": false,
+  "er_pct": 95,
+  "pr_pct": 10,
+  "her2_ihc": "0",
+  "her2_ish": "not performed",
+  "ki67_pct": 11,
+  "side": "left",
+  "tumor_location": "left breast lower inner quadrant",
+  "tumor_size_mm": 62,
+  "skin_involvement": false,
+  "nodes": [
+   {
+    "region": "axillary",
+    "fixed": false
+   }
+  ],
+  "metastases": [
+   {
+    "site": "lung",
+    "count": 2
+   }
+  ],
+  "t": "T3",
+  "n": "N1",
+  "m": "M1",
+  "stage": "IV",
+  "brca": "negative",
+  "pdl1_cps": null,
+  "planned_breast_surgery": null,
+  "facility": {
+   "tier": "enhanced",
+   "pet_ct": true,
+   "ngs": true,
+   "radiotherapy": true,
+   "immunotherapy": true,
+   "pertuzumab": true,
+   "trastuzumab": true,
+   "cdk46": true,
+   "parp": true,
+   "thoracic_surgery": true
+  },
+  "prior_treatments": [],
+  "prior_radiation": false,
+  "toxicities": []
+ },
+ "documents": [
+  {
+   "doc_id": "CLIN_01",
+   "type": "clinical_note",
+   "title": "Oncology new patient consultation",
+   "date": "2026-10-11",
+   "text": "ONCOLOGY NEW PATIENT CONSULTATION\nDate: 2026-10-11    Patient: [SYNTHETIC] P376\n\nHPI: 85 yo woman seen for a newly diagnosed breast cancer. Reports palpable breast lump and dyspnoea. \n\nPMH: Nil significant. \nGynae: postmenopausal.\n\nExamination: PS 1 (ECOG). Restricted in strenuous activity only.\n\nPlan: complete staging and tissue work-up; discuss at multidisciplinary tumour board.\n"
+  },
+  {
+   "doc_id": "RAD_01",
+   "type": "radiology",
+   "title": "Radiology report",
+   "date": "2026-10-18",
+   "text": "BILATERAL DIAGNOSTIC MAMMOGRAM AND TARGETED ULTRASOUND WITH STAGING CT AND BONE SCAN\nDate: 2026-10-18\n\nFINDINGS:\nIn the left breast lower inner quadrant there is an irregular spiculated hypoechoic mass measuring 62 mm. BI-RADS 5. \ntwo abnormal level I axillary lymph nodes with cortical thickening. \nThere are multiple pulmonary metastases. \n\nIMPRESSION:\nPrimary breast malignancy as described. \n"
+  },
+  {
+   "doc_id": "TRT_01",
+   "type": "treatment",
+   "title": "Treatment history and resources",
+   "date": "2026-10-12",
+   "text": "TREATMENT HISTORY AND SERVICE AVAILABILITY\nDate: 2026-10-12\n\nPrior cancer-directed therapy: none.\nPrior radiotherapy: no.\n\nTreating centre resources (ASCO resource setting: Enhanced)\n- PET-CT: available\n- NGS panel testing: available\n- radiotherapy unit: available\n- immune checkpoint inhibitors: available\n- pertuzumab: available\n- trastuzumab: available\n- CDK4/6 inhibitors: available\n- PARP inhibitors: available\n"
+  }
+ ],
+ "gold_facts": [
+  {
+   "field": "age",
+   "value": 85,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 88,
+   "text": "85"
+  },
+  {
+   "field": "sex",
+   "value": "female",
+   "doc_id": "CLIN_01",
+   "start": 92,
+   "end": 97,
+   "text": "woman"
+  },
+  {
+   "field": "primary_site",
+   "value": "breast",
+   "doc_id": "CLIN_01",
+   "start": 125,
+   "end": 131,
+   "text": "breast"
+  },
+  {
+   "field": "symptoms",
+   "value": "palpable breast lump",
+   "doc_id": "CLIN_01",
+   "start": 148,
+   "end": 168,
+   "text": "palpable breast lump"
+  },
+  {
+   "field": "symptoms",
+   "value": "dyspnoea",
+   "doc_id": "CLIN_01",
+   "start": 173,
+   "end": 181,
+   "text": "dyspnoea"
+  },
+  {
+   "field": "menopausal_status",
+   "value": "postmenopausal",
+   "doc_id": "CLIN_01",
+   "start": 215,
+   "end": 229,
+   "text": "postmenopausal"
+  },
+  {
+   "field": "ecog",
+   "value": 1,
+   "doc_id": "CLIN_01",
+   "start": 245,
+   "end": 256,
+   "text": "PS 1 (ECOG)"
+  },
+  {
+   "field": "tumor_location",
+   "value": "left breast lower inner quadrant",
+   "doc_id": "RAD_01",
+   "start": 120,
+   "end": 152,
+   "text": "left breast lower inner quadrant"
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 62,
+   "doc_id": "RAD_01",
+   "start": 212,
+   "end": 217,
+   "text": "62 mm"
+  },
+  {
+   "field": "nodal_regions",
+   "value": "axillary",
+   "doc_id": "RAD_01",
+   "start": 231,
+   "end": 297,
+   "text": "two abnormal level I axillary lymph nodes with cortical thickening"
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "lung:multiple",
+   "doc_id": "RAD_01",
+   "start": 310,
+   "end": 339,
+   "text": "multiple pulmonary metastases"
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 92,
+   "end": 96,
+   "text": "none"
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 118,
+   "end": 120,
+   "text": "no"
+  },
+  {
+   "field": "resource_tier",
+   "value": "enhanced",
+   "doc_id": "TRT_01",
+   "start": 173,
+   "end": 181,
+   "text": "Enhanced"
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 193,
+   "end": 202,
+   "text": "available"
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 224,
+   "end": 233,
+   "text": "available"
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 255,
+   "end": 264,
+   "text": "available"
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 297,
+   "end": 306,
+   "text": "available"
+  },
+  {
+   "field": "facility_pertuzumab",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 321,
+   "end": 330,
+   "text": "available"
+  },
+  {
+   "field": "facility_trastuzumab",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 346,
+   "end": 355,
+   "text": "available"
+  },
+  {
+   "field": "facility_cdk46",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 377,
+   "end": 386,
+   "text": "available"
+  },
+  {
+   "field": "facility_parp",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 406,
+   "end": 415,
+   "text": "available"
+  }
+ ],
+ "gold_capsule": {
+  "case_id": "P376",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "age": {
+    "value": 85,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 88
+     }
+    ]
+   },
+   "sex": {
+    "value": "female",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 92,
+      "end": 97
+     }
+    ]
+   },
+   "primary_site": {
+    "value": "breast",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 125,
+      "end": 131
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "palpable breast lump",
+     "dyspnoea"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 148,
+      "end": 168
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 173,
+      "end": 181
+     }
+    ]
+   },
+   "menopausal_status": {
+    "value": "postmenopausal",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 215,
+      "end": 229
+     }
+    ]
+   },
+   "ecog": {
+    "value": 1,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 245,
+      "end": 256
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "left breast lower inner quadrant",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 120,
+      "end": 152
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 62,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 212,
+      "end": 217
+     }
+    ]
+   },
+   "nodal_regions": {
+    "value": [
+     "axillary"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 231,
+      "end": 297
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [
+     "lung:multiple"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 310,
+      "end": 339
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 92,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 118,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "enhanced",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 173,
+      "end": 181
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 193,
+      "end": 202
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 224,
+      "end": 233
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 255,
+      "end": 264
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 297,
+      "end": 306
+     }
+    ]
+   },
+   "facility_pertuzumab": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 321,
+      "end": 330
+     }
+    ]
+   },
+   "facility_trastuzumab": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 346,
+      "end": 355
+     }
+    ]
+   },
+   "facility_cdk46": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 377,
+      "end": 386
+     }
+    ]
+   },
+   "facility_parp": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 406,
+      "end": 415
+     }
+    ]
+   }
+  },
+  "flags": [
+   "MISSING_PATHOLOGY"
+  ],
+  "derived": {
+   "cancer": "breast",
+   "t": "T3",
+   "n": "N1",
+   "m": "M1",
+   "stage": "IV",
+   "subtype": "unknown",
+   "stage_bucket": "IV",
+   "stage_status": "complete",
+   "unavailable": []
+  }
+ },
+ "reference": {
+  "radiology": {
+   "case_id": "P376",
+   "agent": "radiology",
+   "assessment": "Imaging supports cT3 cN1 cM1, stage IV (AJCC 8th ed. anatomic).",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Staging evidence reported to the board.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "IV",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-BREAST-AJCC8"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "pathology": {
+   "case_id": "P376",
+   "agent": "pathology",
+   "assessment": "No pathology report: diagnosis not confirmed.",
+   "recommendation": "NO_TISSUE_DIAGNOSIS",
+   "plan_ideal": "Core biopsy required for histology and biomarkers.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histology",
+    "Biomarkers"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "surgery": {
+   "case_id": "P376",
+   "agent": "surgery",
+   "assessment": "Deferred: no tissue diagnosis yet.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Obtain biopsy before treatment planning.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histological confirmation"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "medical_oncology": {
+   "case_id": "P376",
+   "agent": "medical_oncology",
+   "assessment": "Deferred: no tissue diagnosis yet.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Obtain biopsy before treatment planning.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histological confirmation"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "radiation_oncology": {
+   "case_id": "P376",
+   "agent": "radiation_oncology",
+   "assessment": "Deferred: no tissue diagnosis yet.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Obtain biopsy before treatment planning.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "missing": [
+    "Histological confirmation"
+   ],
+   "safety_flags": [
+    "NO_TISSUE_DIAGNOSIS"
+   ],
+   "review_required": true
+  },
+  "supportive_care": {
+   "case_id": "P376",
+   "agent": "supportive_care",
+   "assessment": "ECOG 1; 2 active symptom(s); 0 current toxicity(ies).",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Early palliative care referral; distress screening; breathlessness management.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  }
+ },
+ "reference_board": {
+  "cci_before": 1.0,
+  "cci_after": 1.0,
+  "dter_triggered": false,
+  "escalated": false
+ }
+}

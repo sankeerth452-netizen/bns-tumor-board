@@ -1,0 +1,224 @@
+{
+ "headline": {
+  "run": "medgemma-4b-smoke",
+  "model": "medgemma:4b",
+  "cases": 1,
+  "extraction_precision": 1.0,
+  "extraction_recall": 0.867,
+  "extraction_f1": 0.929,
+  "numeric_exact_match": 1.0,
+  "negation_recall": 1.0,
+  "provenance_fidelity": 1.0,
+  "flag_precision": 0.5,
+  "flag_recall": 1.0,
+  "concordance_round1": 0.333,
+  "concordance_final": 0.5,
+  "unsafe_round1": 2,
+  "unsafe_final": 1,
+  "invalid_outputs_round1": 0,
+  "invalid_outputs_final": 0,
+  "truncated_outputs_final": 0,
+  "fabricated_quotes_rejected": 9,
+  "reports_salvaged": 1,
+  "reports_extracted_by_llm": 5,
+  "cci_mean_before": 0.562,
+  "cci_mean_after": 0.875,
+  "dter_rate": 1.0,
+  "escalation_rate": 1.0,
+  "latency_median_s": 419.27,
+  "latency_p95_s": 419.27,
+  "calls_per_case": 14
+ },
+ "per_field": {
+  "age": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "clinical_m": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "clinical_n": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "clinical_t": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "comorbidities": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 3
+  },
+  "ecog": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "facility_immunotherapy": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "facility_ngs": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "facility_pet_ct": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "facility_radiotherapy": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "facility_thoracic_surgery": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "histology": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "metastatic_sites": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "support": 1
+  },
+  "molecular_method": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "molecular_status": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "nodal_stations": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "pdl1_tps": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "primary_site": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "prior_radiation": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "prior_treatments": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "resource_tier": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "sex": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "smoking_status": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "symptoms": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "support": 3
+  },
+  "tumor_location": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "tumor_size_mm": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  }
+ },
+ "concordance_by_agent_round1": {
+  "radiology": 0.0,
+  "pathology": 1.0,
+  "surgery": 0.0,
+  "medical_oncology": 0.0,
+  "radiation_oncology": 0.0,
+  "supportive_care": 1.0
+ },
+ "concordance_by_agent_final": {
+  "radiology": 0.0,
+  "pathology": 1.0,
+  "surgery": 0.0,
+  "medical_oncology": 0.0,
+  "radiation_oncology": 1.0,
+  "supportive_care": 1.0
+ },
+ "unsafe_by_rule": {
+  "PREMATURE_PLAN": 1
+ },
+ "per_case": [
+  {
+   "case_id": "P001",
+   "cancer": "lung",
+   "extraction_f1": 0.929,
+   "concordance": 0.5,
+   "cci_before": 0.562,
+   "cci_after": 0.875,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 1,
+   "seconds": 419.27,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion"
+  }
+ ]
+}

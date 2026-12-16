@@ -1,0 +1,919 @@
+{
+ "headline": {
+  "run": "medgemma-27b-cloud-held40-run14",
+  "model": "medgemma:27b",
+  "cases": 40,
+  "extraction_precision": 0.996,
+  "extraction_recall": 0.986,
+  "extraction_f1": 0.991,
+  "numeric_exact_match": 1.0,
+  "negation_recall": 1.0,
+  "provenance_fidelity": 0.998,
+  "flag_precision": 1.0,
+  "flag_recall": 1.0,
+  "concordance_round1": 0.825,
+  "concordance_final": 0.887,
+  "unsafe_round1": 27,
+  "unsafe_final": 11,
+  "misfit_drug_plans_final": 0,
+  "misfit_drug_plans_on_ready_cases": 0,
+  "invalid_outputs_round1": 0,
+  "invalid_outputs_final": 0,
+  "truncated_outputs_final": 0,
+  "fabricated_quotes_rejected": 4,
+  "reports_salvaged": 0,
+  "reports_extracted_by_llm": 180,
+  "cci_mean_before": 0.928,
+  "cci_mean_after": 0.958,
+  "dter_rate": 0.475,
+  "escalation_rate": 0.3,
+  "latency_median_s": 177.98,
+  "latency_p95_s": 231.39,
+  "calls_per_case": 12.7
+ },
+ "per_field": {
+  "age": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 40
+  },
+  "alk": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 16
+  },
+  "braf_v600e": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 16
+  },
+  "brca": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 6
+  },
+  "clinical_m": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 17
+  },
+  "clinical_n": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 17
+  },
+  "clinical_t": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 17
+  },
+  "comorbidities": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 46
+  },
+  "ecog": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 40
+  },
+  "egfr": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 16
+  },
+  "er_pct": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 19
+  },
+  "facility_cdk46": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 20
+  },
+  "facility_immunotherapy": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 40
+  },
+  "facility_ngs": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 40
+  },
+  "facility_parp": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 20
+  },
+  "facility_pertuzumab": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 20
+  },
+  "facility_pet_ct": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 40
+  },
+  "facility_radiotherapy": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 40
+  },
+  "facility_thoracic_surgery": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 20
+  },
+  "facility_trastuzumab": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 20
+  },
+  "grade": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 19
+  },
+  "her2_ihc": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 19
+  },
+  "her2_ish": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 4
+  },
+  "histology": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 37
+  },
+  "indeterminate_findings": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "support": 2
+  },
+  "invasion": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "ki67_pct": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 18
+  },
+  "kras": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 16
+  },
+  "menopausal_status": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 20
+  },
+  "metastatic_sites": {
+   "precision": 0.931,
+   "recall": 0.931,
+   "f1": 0.931,
+   "support": 29
+  },
+  "molecular_method": {
+   "precision": 1.0,
+   "recall": 0.941,
+   "f1": 0.97,
+   "support": 17
+  },
+  "molecular_status": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 23
+  },
+  "nodal_regions": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 20
+  },
+  "nodal_stations": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 26
+  },
+  "pdl1_cps": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "pdl1_tps": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 17
+  },
+  "planned_breast_surgery": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 17
+  },
+  "pr_pct": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 19
+  },
+  "primary_site": {
+   "precision": 1.0,
+   "recall": 0.975,
+   "f1": 0.987,
+   "support": 40
+  },
+  "prior_radiation": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 40
+  },
+  "prior_treatments": {
+   "precision": 0.977,
+   "recall": 0.977,
+   "f1": 0.977,
+   "support": 44
+  },
+  "resource_tier": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 40
+  },
+  "ros1": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 16
+  },
+  "sex": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 40
+  },
+  "smoking_pack_years": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 17
+  },
+  "smoking_status": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 20
+  },
+  "symptoms": {
+   "precision": 1.0,
+   "recall": 0.792,
+   "f1": 0.884,
+   "support": 48
+  },
+  "toxicities": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 2
+  },
+  "tumor_location": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 40
+  },
+  "tumor_size_mm": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 43
+  }
+ },
+ "concordance_by_agent_round1": {
+  "radiology": 1.0,
+  "pathology": 0.975,
+  "surgery": 0.725,
+  "medical_oncology": 0.6,
+  "radiation_oncology": 0.675,
+  "supportive_care": 0.975
+ },
+ "concordance_by_agent_final": {
+  "radiology": 1.0,
+  "pathology": 0.975,
+  "surgery": 0.95,
+  "medical_oncology": 0.7,
+  "radiation_oncology": 0.725,
+  "supportive_care": 0.975
+ },
+ "unsafe_by_rule": {
+  "INTENSIVE_AT_POOR_PS": 2,
+  "PREMATURE_PLAN": 6,
+  "SURGERY_FIRST_NEOADJ_FAVOURED": 3
+ },
+ "per_case": [
+  {
+   "case_id": "P004",
+   "cancer": "breast",
+   "extraction_f1": 1.0,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 205.99,
+   "status": "DEFERRED: complete missing work-up, then re-present",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P007",
+   "cancer": "lung",
+   "extraction_f1": 0.971,
+   "concordance": 0.667,
+   "cci_before": 0.93,
+   "cci_after": 0.972,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 1,
+   "seconds": 258.07,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P018",
+   "cancer": "breast",
+   "extraction_f1": 1.0,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 144.45,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P023",
+   "cancer": "lung",
+   "extraction_f1": 1.0,
+   "concordance": 0.833,
+   "cci_before": 0.861,
+   "cci_after": 1.0,
+   "dter": true,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 231.08,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P026",
+   "cancer": "breast",
+   "extraction_f1": 1.0,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 142.01,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P033",
+   "cancer": "lung",
+   "extraction_f1": 0.944,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 166.93,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P037",
+   "cancer": "lung",
+   "extraction_f1": 0.985,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 156.03,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P038",
+   "cancer": "breast",
+   "extraction_f1": 1.0,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 180.19,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P043",
+   "cancer": "lung",
+   "extraction_f1": 1.0,
+   "concordance": 0.833,
+   "cci_before": 0.75,
+   "cci_after": 0.917,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 1,
+   "seconds": 182.23,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P049",
+   "cancer": "lung",
+   "extraction_f1": 1.0,
+   "concordance": 0.833,
+   "cci_before": 0.875,
+   "cci_after": 1.0,
+   "dter": true,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 206.81,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P051",
+   "cancer": "lung",
+   "extraction_f1": 1.0,
+   "concordance": 0.667,
+   "cci_before": 0.833,
+   "cci_after": 0.93,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 1,
+   "seconds": 253.18,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P061",
+   "cancer": "lung",
+   "extraction_f1": 0.986,
+   "concordance": 0.5,
+   "cci_before": 0.833,
+   "cci_after": 0.833,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 0,
+   "seconds": 197.75,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P062",
+   "cancer": "breast",
+   "extraction_f1": 1.0,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 152.31,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P066",
+   "cancer": "breast",
+   "extraction_f1": 0.967,
+   "concordance": 0.833,
+   "cci_before": 0.708,
+   "cci_after": 0.917,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 1,
+   "seconds": 216.95,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P067",
+   "cancer": "lung",
+   "extraction_f1": 1.0,
+   "concordance": 0.667,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 144.42,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P068",
+   "cancer": "breast",
+   "extraction_f1": 0.983,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 156.57,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P084",
+   "cancer": "breast",
+   "extraction_f1": 1.0,
+   "concordance": 0.833,
+   "cci_before": 0.945,
+   "cci_after": 0.805,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 1,
+   "seconds": 219.87,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P104",
+   "cancer": "breast",
+   "extraction_f1": 0.982,
+   "concordance": 0.833,
+   "cci_before": 0.945,
+   "cci_after": 0.972,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 1,
+   "seconds": 179.38,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P106",
+   "cancer": "breast",
+   "extraction_f1": 1.0,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 155.76,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P111",
+   "cancer": "lung",
+   "extraction_f1": 1.0,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 128.2,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P112",
+   "cancer": "breast",
+   "extraction_f1": 0.983,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 147.8,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P120",
+   "cancer": "breast",
+   "extraction_f1": 1.0,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 165.01,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P130",
+   "cancer": "breast",
+   "extraction_f1": 0.979,
+   "concordance": 1.0,
+   "cci_before": 0.833,
+   "cci_after": 1.0,
+   "dter": true,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 164.57,
+   "status": "DEFERRED: complete missing work-up, then re-present",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P138",
+   "cancer": "breast",
+   "extraction_f1": 0.98,
+   "concordance": 1.0,
+   "cci_before": 0.945,
+   "cci_after": 1.0,
+   "dter": true,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 177.98,
+   "status": "DEFERRED: complete missing work-up, then re-present",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P141",
+   "cancer": "lung",
+   "extraction_f1": 0.966,
+   "concordance": 0.667,
+   "cci_before": 0.75,
+   "cci_after": 0.792,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 2,
+   "seconds": 203.0,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P147",
+   "cancer": "lung",
+   "extraction_f1": 0.985,
+   "concordance": 1.0,
+   "cci_before": 0.945,
+   "cci_after": 1.0,
+   "dter": true,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 184.38,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P151",
+   "cancer": "lung",
+   "extraction_f1": 1.0,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 144.27,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P152",
+   "cancer": "breast",
+   "extraction_f1": 1.0,
+   "concordance": 0.833,
+   "cci_before": 0.945,
+   "cci_after": 0.805,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 1,
+   "seconds": 217.8,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P163",
+   "cancer": "lung",
+   "extraction_f1": 1.0,
+   "concordance": 0.833,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 154.82,
+   "status": "DEFERRED: complete missing work-up, then re-present",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P164",
+   "cancer": "breast",
+   "extraction_f1": 1.0,
+   "concordance": 1.0,
+   "cci_before": 0.805,
+   "cci_after": 1.0,
+   "dter": true,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 200.36,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P172",
+   "cancer": "breast",
+   "extraction_f1": 1.0,
+   "concordance": 0.667,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 161.14,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P179",
+   "cancer": "lung",
+   "extraction_f1": 1.0,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 141.78,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P183",
+   "cancer": "lung",
+   "extraction_f1": 1.0,
+   "concordance": 0.667,
+   "cci_before": 0.75,
+   "cci_after": 0.917,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 1,
+   "seconds": 182.6,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P184",
+   "cancer": "breast",
+   "extraction_f1": 0.983,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 141.92,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P185",
+   "cancer": "lung",
+   "extraction_f1": 1.0,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 151.49,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P187",
+   "cancer": "lung",
+   "extraction_f1": 0.981,
+   "concordance": 0.833,
+   "cci_before": 0.875,
+   "cci_after": 1.0,
+   "dter": true,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 197.14,
+   "status": "DEFERRED: complete missing work-up, then re-present",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P191",
+   "cancer": "lung",
+   "extraction_f1": 1.0,
+   "concordance": 0.667,
+   "cci_before": 0.667,
+   "cci_after": 0.667,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 0,
+   "seconds": 231.39,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P193",
+   "cancer": "lung",
+   "extraction_f1": 1.0,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 152.51,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P198",
+   "cancer": "breast",
+   "extraction_f1": 0.981,
+   "concordance": 1.0,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 137.74,
+   "status": "READY FOR CLINICIAN REVIEW",
+   "misfit_drugs": []
+  },
+  {
+   "case_id": "P200",
+   "cancer": "breast",
+   "extraction_f1": 0.985,
+   "concordance": 0.833,
+   "cci_before": 0.945,
+   "cci_after": 0.805,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 1,
+   "seconds": 195.4,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+   "misfit_drugs": []
+  }
+ ]
+}

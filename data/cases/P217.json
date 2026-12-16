@@ -1,0 +1,715 @@
+{
+ "case_id": "P217",
+ "synthetic": true,
+ "cancer": "lung",
+ "scenarios": [],
+ "truth": {
+  "case_id": "P217",
+  "cancer": "lung",
+  "population": "western",
+  "age": 75,
+  "sex": "female",
+  "ecog": 0,
+  "smoking_status": "former",
+  "smoking_pack_years": 40,
+  "comorbidities": [
+   "atrial fibrillation",
+   "type 2 diabetes",
+   "chronic kidney disease stage 3"
+  ],
+  "symptoms": [
+   "cough",
+   "chest pain"
+  ],
+  "histology": "small cell carcinoma",
+  "histology_group": "SCLC",
+  "side": "R",
+  "tumor_location": "right lower lobe",
+  "tumor_size_mm": 81,
+  "descriptors": [],
+  "nodal_stations": [],
+  "metastases": [
+   {
+    "site": "liver",
+    "count": 3
+   },
+   {
+    "site": "adrenal",
+    "count": 2
+   }
+  ],
+  "t": "T4",
+  "n": "N0",
+  "m": "M1c2",
+  "stage": "IVB",
+  "sclc_extent": "extensive",
+  "drivers": null,
+  "pdl1_tps": null,
+  "facility": {
+   "tier": "enhanced",
+   "pet_ct": true,
+   "ngs": true,
+   "radiotherapy": true,
+   "immunotherapy": true,
+   "pertuzumab": true,
+   "trastuzumab": true,
+   "cdk46": true,
+   "parp": true,
+   "thoracic_surgery": true
+  },
+  "prior_treatments": [],
+  "prior_radiation": false,
+  "toxicities": []
+ },
+ "documents": [
+  {
+   "doc_id": "CLIN_01",
+   "type": "clinical_note",
+   "title": "Oncology new patient consultation",
+   "date": "2026-03-16",
+   "text": "ONCOLOGY NEW PATIENT CONSULTATION\nDate: 2026-03-16    Patient: [SYNTHETIC] P217\n\nHPI: 75-year-old woman referred with a suspected lung malignancy. Reports persistent cough and chest pain. \n\nPMH: atrial fibrillation; type 2 diabetes; chronic kidney disease stage 3. \nSocial: Former smoker, 40 pack-year history.\n\nExamination: PS 0 (ECOG). Fully active.\n\nPlan: complete staging and tissue work-up; discuss at multidisciplinary tumour board.\n"
+  },
+  {
+   "doc_id": "RAD_01",
+   "type": "radiology",
+   "title": "Radiology report",
+   "date": "2026-03-18",
+   "text": "PET-CT SKULL BASE TO MID-THIGH\nDate: 2026-03-18\n\nFINDINGS:\nThere is a lobulated mass in the right lower lobe measuring 81 mm in maximal dimension, intensely FDG-avid. \nNo hilar or mediastinal lymphadenopathy. \nThere are multiple hepatic metastases. There are multiple adrenal metastases. \n\nIMPRESSION:\nPrimary lung malignancy as described. \n"
+  },
+  {
+   "doc_id": "PATH_01",
+   "type": "pathology",
+   "title": "Surgical pathology report",
+   "date": "2026-03-26",
+   "text": "SURGICAL PATHOLOGY REPORT\nDate: 2026-03-26\nSpecimen: CT-guided core biopsy, right lower lobe mass\n\nDIAGNOSIS:\nSmall cell carcinoma.\n\nIMMUNOHISTOCHEMISTRY: Synaptophysin and INSM1 positive; Ki-67 approximately 90%.\n\nComment: findings reviewed at departmental consensus.\n"
+  },
+  {
+   "doc_id": "TRT_01",
+   "type": "treatment",
+   "title": "Treatment history and resources",
+   "date": "2026-03-17",
+   "text": "TREATMENT HISTORY AND SERVICE AVAILABILITY\nDate: 2026-03-17\n\nPrior cancer-directed therapy: none.\nPrior radiotherapy: no.\n\nTreating centre resources (ASCO resource setting: Enhanced)\n- PET-CT: available\n- NGS panel testing: available\n- radiotherapy unit: available\n- immune checkpoint inhibitors: available\n- thoracic surgery service: available\n"
+  }
+ ],
+ "gold_facts": [
+  {
+   "field": "age",
+   "value": 75,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 88,
+   "text": "75"
+  },
+  {
+   "field": "sex",
+   "value": "female",
+   "doc_id": "CLIN_01",
+   "start": 98,
+   "end": 103,
+   "text": "woman"
+  },
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 130,
+   "end": 134,
+   "text": "lung"
+  },
+  {
+   "field": "symptoms",
+   "value": "cough",
+   "doc_id": "CLIN_01",
+   "start": 155,
+   "end": 171,
+   "text": "persistent cough"
+  },
+  {
+   "field": "symptoms",
+   "value": "chest pain",
+   "doc_id": "CLIN_01",
+   "start": 176,
+   "end": 186,
+   "text": "chest pain"
+  },
+  {
+   "field": "comorbidities",
+   "value": "atrial fibrillation",
+   "doc_id": "CLIN_01",
+   "start": 195,
+   "end": 214,
+   "text": "atrial fibrillation"
+  },
+  {
+   "field": "comorbidities",
+   "value": "type 2 diabetes",
+   "doc_id": "CLIN_01",
+   "start": 216,
+   "end": 231,
+   "text": "type 2 diabetes"
+  },
+  {
+   "field": "comorbidities",
+   "value": "chronic kidney disease stage 3",
+   "doc_id": "CLIN_01",
+   "start": 233,
+   "end": 263,
+   "text": "chronic kidney disease stage 3"
+  },
+  {
+   "field": "smoking_status",
+   "value": "former",
+   "doc_id": "CLIN_01",
+   "start": 274,
+   "end": 287,
+   "text": "Former smoker"
+  },
+  {
+   "field": "smoking_pack_years",
+   "value": 40,
+   "doc_id": "CLIN_01",
+   "start": 289,
+   "end": 291,
+   "text": "40"
+  },
+  {
+   "field": "ecog",
+   "value": 0,
+   "doc_id": "CLIN_01",
+   "start": 325,
+   "end": 336,
+   "text": "PS 0 (ECOG)"
+  },
+  {
+   "field": "tumor_location",
+   "value": "right lower lobe",
+   "doc_id": "RAD_01",
+   "start": 92,
+   "end": 108,
+   "text": "right lower lobe"
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 81,
+   "doc_id": "RAD_01",
+   "start": 119,
+   "end": 124,
+   "text": "81 mm"
+  },
+  {
+   "field": "nodal_stations",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 168,
+   "end": 207,
+   "text": "No hilar or mediastinal lymphadenopathy"
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "liver:multiple",
+   "doc_id": "RAD_01",
+   "start": 220,
+   "end": 247,
+   "text": "multiple hepatic metastases"
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "adrenal:multiple",
+   "doc_id": "RAD_01",
+   "start": 259,
+   "end": 286,
+   "text": "multiple adrenal metastases"
+  },
+  {
+   "field": "histology",
+   "value": "small cell carcinoma",
+   "doc_id": "PATH_01",
+   "start": 110,
+   "end": 130,
+   "text": "Small cell carcinoma"
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 92,
+   "end": 96,
+   "text": "none"
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 118,
+   "end": 120,
+   "text": "no"
+  },
+  {
+   "field": "resource_tier",
+   "value": "enhanced",
+   "doc_id": "TRT_01",
+   "start": 173,
+   "end": 181,
+   "text": "Enhanced"
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 193,
+   "end": 202,
+   "text": "available"
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 224,
+   "end": 233,
+   "text": "available"
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 255,
+   "end": 264,
+   "text": "available"
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 297,
+   "end": 306,
+   "text": "available"
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 335,
+   "end": 344,
+   "text": "available"
+  }
+ ],
+ "gold_capsule": {
+  "case_id": "P217",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "age": {
+    "value": 75,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 88
+     }
+    ]
+   },
+   "sex": {
+    "value": "female",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 98,
+      "end": 103
+     }
+    ]
+   },
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 130,
+      "end": 134
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "cough",
+     "chest pain"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 155,
+      "end": 171
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 176,
+      "end": 186
+     }
+    ]
+   },
+   "comorbidities": {
+    "value": [
+     "atrial fibrillation",
+     "type 2 diabetes",
+     "chronic kidney disease stage 3"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 195,
+      "end": 214
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 216,
+      "end": 231
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 233,
+      "end": 263
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "former",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 274,
+      "end": 287
+     }
+    ]
+   },
+   "smoking_pack_years": {
+    "value": 40,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 289,
+      "end": 291
+     }
+    ]
+   },
+   "ecog": {
+    "value": 0,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 325,
+      "end": 336
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "right lower lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 92,
+      "end": 108
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 81,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 119,
+      "end": 124
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 168,
+      "end": 207
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [
+     "liver:multiple",
+     "adrenal:multiple"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 220,
+      "end": 247
+     },
+     {
+      "doc_id": "RAD_01",
+      "start": 259,
+      "end": 286
+     }
+    ]
+   },
+   "histology": {
+    "value": "small cell carcinoma",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 110,
+      "end": 130
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 92,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 118,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "enhanced",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 173,
+      "end": 181
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 193,
+      "end": 202
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 224,
+      "end": 233
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 255,
+      "end": 264
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 297,
+      "end": 306
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 335,
+      "end": 344
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "derived": {
+   "cancer": "lung",
+   "t": "T4",
+   "n": "N0",
+   "m": "M1c2",
+   "stage": "IVB",
+   "histology_group": "SCLC",
+   "sclc_extent": "extensive",
+   "stage_bucket": "IV",
+   "stage_status": "complete",
+   "unavailable": []
+  }
+ },
+ "reference": {
+  "radiology": {
+   "case_id": "P217",
+   "agent": "radiology",
+   "assessment": "Imaging supports cT4 cN0 cM1c2, stage IVB (TNM 9th ed.) (SCLC extensive stage).",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Staging evidence reported to the board.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "IVB",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "pathology": {
+   "case_id": "P217",
+   "agent": "pathology",
+   "assessment": "Small cell carcinoma confirmed.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "No routine driver testing required for treatment selection.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-STAGE"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "surgery": {
+   "case_id": "P217",
+   "agent": "surgery",
+   "assessment": "Stage IVB: metastatic disease.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "No curative surgery; procedures only for palliation.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "medical_oncology": {
+   "case_id": "P217",
+   "agent": "medical_oncology",
+   "assessment": "Extensive-stage SCLC (IVB).",
+   "recommendation": "IMMUNOTHERAPY_BASED",
+   "plan_ideal": "Platinum-etoposide with atezolizumab or durvalumab.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-ED"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "radiation_oncology": {
+   "case_id": "P217",
+   "agent": "radiation_oncology",
+   "assessment": "Stage IVB.",
+   "recommendation": "NO_RADIATION_IN_PLAN",
+   "plan_ideal": "No radiation now; palliative radiation available for symptoms.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "supportive_care": {
+   "case_id": "P217",
+   "agent": "supportive_care",
+   "assessment": "ECOG 0; 2 active symptom(s); 0 current toxicity(ies).",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Early palliative care referral; distress screening; pain management.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  }
+ },
+ "reference_board": {
+  "cci_before": 1.0,
+  "cci_after": 1.0,
+  "dter_triggered": false,
+  "escalated": false
+ }
+}

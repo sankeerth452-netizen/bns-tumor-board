@@ -1,0 +1,15 @@
+# Read-only hosted copy: shows the saved cases and runs. No model runs on the host
+# (Render has no GPU/Ollama), so live runs are switched off; run MedGemma locally or on a
+# GPU and commit the runs/ folder to publish new results.
+services:
+  - type: web
+    name: bns-tumor-board
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: BNS_ALLOW_LIVE
+        value: "0"
+      - key: PYTHON_VERSION
+        value: "3.12.7"

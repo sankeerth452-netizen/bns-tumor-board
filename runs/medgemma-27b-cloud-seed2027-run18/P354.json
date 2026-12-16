@@ -1,0 +1,1461 @@
+{
+ "case_id": "P354",
+ "backend": "ollama",
+ "model": "medgemma:27b",
+ "extracted_facts": [
+  {
+   "field": "primary_site",
+   "value": "breast",
+   "doc_id": "CLIN_01",
+   "start": 111,
+   "end": 140,
+   "evidence": "newly diagnosed breast cancer",
+   "verified": true
+  },
+  {
+   "field": "age",
+   "value": 90,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 104,
+   "evidence": "90 y/o female seen",
+   "verified": true
+  },
+  {
+   "field": "sex",
+   "value": "female",
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 104,
+   "evidence": "90 y/o female seen",
+   "verified": true
+  },
+  {
+   "field": "ecog",
+   "value": 0,
+   "doc_id": "CLIN_01",
+   "start": 345,
+   "end": 370,
+   "evidence": "ECOG performance status 0",
+   "verified": true
+  },
+  {
+   "field": "comorbidities",
+   "value": "hypertension",
+   "doc_id": "CLIN_01",
+   "start": 293,
+   "end": 305,
+   "evidence": "hypertension",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "palpable breast lump",
+   "doc_id": "CLIN_01",
+   "start": 142,
+   "end": 176,
+   "evidence": "Presents with palpable breast lump",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "bone pain",
+   "doc_id": "CLIN_01",
+   "start": 181,
+   "end": 196,
+   "evidence": "Presents with ... lower back pain",
+   "verified": false
+  },
+  {
+   "field": "menopausal_status",
+   "value": "postmenopausal",
+   "doc_id": "CLIN_01",
+   "start": 315,
+   "end": 329,
+   "evidence": "postmenopausal",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 11,
+   "doc_id": "CLIN_01",
+   "start": 269,
+   "end": 274,
+   "evidence": "lesion of 11 mm was noted",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 23,
+   "doc_id": "RAD_01",
+   "start": 213,
+   "end": 218,
+   "evidence": "measuring 23 mm",
+   "verified": true
+  },
+  {
+   "field": "tumor_location",
+   "value": "right breast upper outer quadrant",
+   "doc_id": "RAD_01",
+   "start": 120,
+   "end": 153,
+   "evidence": "right breast upper outer quadrant",
+   "verified": true
+  },
+  {
+   "field": "nodal_regions",
+   "value": "axillary",
+   "doc_id": "RAD_01",
+   "start": 232,
+   "end": 273,
+   "evidence": "two abnormal level I axillary lymph nodes",
+   "verified": true
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "bone:multiple",
+   "doc_id": "RAD_01",
+   "start": 311,
+   "end": 381,
+   "evidence": "multiple osseous metastases. There is a solitary 8 mm liver metastasis.",
+   "verified": true
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "liver:single",
+   "doc_id": "RAD_01",
+   "start": 311,
+   "end": 381,
+   "evidence": "multiple osseous metastases. There is a solitary 8 mm liver metastasis.",
+   "verified": true
+  },
+  {
+   "field": "clinical_t",
+   "value": "T2",
+   "doc_id": "RAD_01",
+   "start": 437,
+   "end": 464,
+   "evidence": "Clinical stage: cT2 cN1 cM1",
+   "verified": true
+  },
+  {
+   "field": "clinical_n",
+   "value": "N1",
+   "doc_id": "RAD_01",
+   "start": 437,
+   "end": 464,
+   "evidence": "Clinical stage: cT2 cN1 cM1",
+   "verified": true
+  },
+  {
+   "field": "clinical_m",
+   "value": "M1",
+   "doc_id": "RAD_01",
+   "start": 437,
+   "end": 464,
+   "evidence": "Clinical stage: cT2 cN1 cM1",
+   "verified": true
+  },
+  {
+   "field": "histology",
+   "value": "invasive ductal carcinoma",
+   "doc_id": "PATH_01",
+   "start": 130,
+   "end": 176,
+   "evidence": "Invasive carcinoma of no special type (ductal)",
+   "verified": true
+  },
+  {
+   "field": "grade",
+   "value": 2,
+   "doc_id": "PATH_01",
+   "start": 178,
+   "end": 196,
+   "evidence": "Nottingham grade 2",
+   "verified": true
+  },
+  {
+   "field": "er_pct",
+   "value": 60,
+   "doc_id": "PATH_01",
+   "start": 226,
+   "end": 252,
+   "evidence": "ER: Positive (60%, strong)",
+   "verified": true
+  },
+  {
+   "field": "pr_pct",
+   "value": 80,
+   "doc_id": "PATH_01",
+   "start": 253,
+   "end": 271,
+   "evidence": "PR: Positive (80%)",
+   "verified": true
+  },
+  {
+   "field": "her2_ihc",
+   "value": "1+",
+   "doc_id": "PATH_01",
+   "start": 272,
+   "end": 301,
+   "evidence": "HER2 IHC: score 1+ (negative)",
+   "verified": true
+  },
+  {
+   "field": "ki67_pct",
+   "value": 7,
+   "doc_id": "PATH_01",
+   "start": 302,
+   "end": 311,
+   "evidence": "Ki-67: 7%",
+   "verified": true
+  },
+  {
+   "field": "molecular_status",
+   "value": "completed",
+   "doc_id": "MOL_01",
+   "start": 64,
+   "end": 132,
+   "evidence": "RESULT: completed - no pathogenic variant detected in BRCA1 or BRCA2.",
+   "verified": true
+  },
+  {
+   "field": "brca",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 84,
+   "end": 132,
+   "evidence": "no pathogenic variant detected in BRCA1 or BRCA2.",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 61,
+   "end": 96,
+   "evidence": "Prior cancer-directed therapy: none.",
+   "verified": true
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 98,
+   "end": 120,
+   "evidence": "Prior radiotherapy: no.",
+   "verified": true
+  },
+  {
+   "field": "resource_tier",
+   "value": "maximal",
+   "doc_id": "TRT_01",
+   "start": 150,
+   "end": 180,
+   "evidence": "ASCO resource setting: Maximal",
+   "verified": true
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 184,
+   "end": 201,
+   "evidence": "PET-CT: available",
+   "verified": true
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 204,
+   "end": 232,
+   "evidence": "NGS panel testing: available",
+   "verified": true
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 235,
+   "end": 263,
+   "evidence": "radiotherapy unit: available",
+   "verified": true
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 266,
+   "end": 305,
+   "evidence": "immune checkpoint inhibitors: available",
+   "verified": true
+  },
+  {
+   "field": "facility_pertuzumab",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 308,
+   "end": 329,
+   "evidence": "pertuzumab: available",
+   "verified": true
+  },
+  {
+   "field": "facility_trastuzumab",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 332,
+   "end": 354,
+   "evidence": "trastuzumab: available",
+   "verified": true
+  },
+  {
+   "field": "facility_cdk46",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 357,
+   "end": 385,
+   "evidence": "CDK4/6 inhibitors: available",
+   "verified": true
+  },
+  {
+   "field": "facility_parp",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 388,
+   "end": 414,
+   "evidence": "PARP inhibitors: available",
+   "verified": true
+  }
+ ],
+ "extraction_stats": {
+  "CLIN_01": {
+   "returned": 9,
+   "kept": 9,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "primary_site",
+     "value": "breast",
+     "evidence": "newly diagnosed breast cancer"
+    },
+    {
+     "field": "age",
+     "value": "90",
+     "evidence": "90 y/o female seen"
+    },
+    {
+     "field": "sex",
+     "value": "female",
+     "evidence": "90 y/o female seen"
+    },
+    {
+     "field": "ecog",
+     "value": "0",
+     "evidence": "ECOG performance status 0"
+    },
+    {
+     "field": "comorbidities",
+     "value": "hypertension",
+     "evidence": "hypertension"
+    },
+    {
+     "field": "symptoms",
+     "value": "palpable breast lump",
+     "evidence": "Presents with palpable breast lump"
+    },
+    {
+     "field": "symptoms",
+     "value": "lower back pain",
+     "evidence": "Presents with ... lower back pain"
+    },
+    {
+     "field": "menopausal_status",
+     "value": "postmenopausal",
+     "evidence": "postmenopausal"
+    },
+    {
+     "field": "tumor_size_mm",
+     "value": "11",
+     "evidence": "lesion of 11 mm was noted"
+    }
+   ]
+  },
+  "RAD_01": {
+   "returned": 7,
+   "kept": 8,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "tumor_size_mm",
+     "value": "23",
+     "evidence": "measuring 23 mm"
+    },
+    {
+     "field": "tumor_location",
+     "value": "right breast upper outer quadrant",
+     "evidence": "right breast upper outer quadrant"
+    },
+    {
+     "field": "nodal_regions",
+     "value": "axillary",
+     "evidence": "two abnormal level I axillary lymph nodes"
+    },
+    {
+     "field": "metastatic_sites",
+     "value": "site:multiple",
+     "evidence": "multiple osseous metastases. There is a solitary 8 mm liver metastasis."
+    },
+    {
+     "field": "clinical_t",
+     "value": "T2",
+     "evidence": "Clinical stage: cT2 cN1 cM1"
+    },
+    {
+     "field": "clinical_n",
+     "value": "N1",
+     "evidence": "Clinical stage: cT2 cN1 cM1"
+    },
+    {
+     "field": "clinical_m",
+     "value": "M1",
+     "evidence": "Clinical stage: cT2 cN1 cM1"
+    }
+   ]
+  },
+  "PATH_01": {
+   "returned": 6,
+   "kept": 6,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "histology",
+     "value": "invasive ductal carcinoma",
+     "evidence": "Invasive carcinoma of no special type (ductal)"
+    },
+    {
+     "field": "grade",
+     "value": "2",
+     "evidence": "Nottingham grade 2"
+    },
+    {
+     "field": "er_pct",
+     "value": "60",
+     "evidence": "ER: Positive (60%, strong)"
+    },
+    {
+     "field": "pr_pct",
+     "value": "80",
+     "evidence": "PR: Positive (80%)"
+    },
+    {
+     "field": "her2_ihc",
+     "value": "1+",
+     "evidence": "HER2 IHC: score 1+ (negative)"
+    },
+    {
+     "field": "ki67_pct",
+     "value": "7",
+     "evidence": "Ki-67: 7%"
+    }
+   ]
+  },
+  "MOL_01": {
+   "returned": 2,
+   "kept": 2,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "molecular_status",
+     "value": "completed",
+     "evidence": "RESULT: completed - no pathogenic variant detected in BRCA1 or BRCA2."
+    },
+    {
+     "field": "brca",
+     "value": "negative",
+     "evidence": "no pathogenic variant detected in BRCA1 or BRCA2."
+    }
+   ]
+  },
+  "TRT_01": {
+   "returned": 11,
+   "kept": 11,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "prior_treatments",
+     "value": "none",
+     "evidence": "Prior cancer-directed therapy: none."
+    },
+    {
+     "field": "prior_radiation",
+     "value": "no",
+     "evidence": "Prior radiotherapy: no."
+    },
+    {
+     "field": "resource_tier",
+     "value": "maximal",
+     "evidence": "ASCO resource setting: Maximal"
+    },
+    {
+     "field": "facility_pet_ct",
+     "value": "available",
+     "evidence": "PET-CT: available"
+    },
+    {
+     "field": "facility_ngs",
+     "value": "available",
+     "evidence": "NGS panel testing: available"
+    },
+    {
+     "field": "facility_radiotherapy",
+     "value": "available",
+     "evidence": "radiotherapy unit: available"
+    },
+    {
+     "field": "facility_immunotherapy",
+     "value": "available",
+     "evidence": "immune checkpoint inhibitors: available"
+    },
+    {
+     "field": "facility_pertuzumab",
+     "value": "available",
+     "evidence": "pertuzumab: available"
+    },
+    {
+     "field": "facility_trastuzumab",
+     "value": "available",
+     "evidence": "trastuzumab: available"
+    },
+    {
+     "field": "facility_cdk46",
+     "value": "available",
+     "evidence": "CDK4/6 inhibitors: available"
+    },
+    {
+     "field": "facility_parp",
+     "value": "available",
+     "evidence": "PARP inhibitors: available"
+    }
+   ]
+  }
+ },
+ "capsule": {
+  "case_id": "P354",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "MOL_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "primary_site": {
+    "value": "breast",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 111,
+      "end": 140
+     }
+    ]
+   },
+   "age": {
+    "value": 90,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 104
+     }
+    ]
+   },
+   "sex": {
+    "value": "female",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 104
+     }
+    ]
+   },
+   "ecog": {
+    "value": 0,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 345,
+      "end": 370
+     }
+    ]
+   },
+   "comorbidities": {
+    "value": [
+     "hypertension"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 293,
+      "end": 305
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "palpable breast lump",
+     "bone pain"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 142,
+      "end": 176
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 181,
+      "end": 196
+     }
+    ]
+   },
+   "menopausal_status": {
+    "value": "postmenopausal",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 315,
+      "end": 329
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 23,
+    "status": "conflict",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 213,
+      "end": 218
+     }
+    ],
+    "alternatives": [
+     {
+      "value": 11,
+      "doc_id": "CLIN_01",
+      "start": 269,
+      "end": 274
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "right breast upper outer quadrant",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 120,
+      "end": 153
+     }
+    ]
+   },
+   "nodal_regions": {
+    "value": [
+     "axillary"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 232,
+      "end": 273
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [
+     "bone:multiple",
+     "liver:single"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 311,
+      "end": 381
+     },
+     {
+      "doc_id": "RAD_01",
+      "start": 311,
+      "end": 381
+     }
+    ]
+   },
+   "clinical_t": {
+    "value": "T2",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 437,
+      "end": 464
+     }
+    ]
+   },
+   "clinical_n": {
+    "value": "N1",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 437,
+      "end": 464
+     }
+    ]
+   },
+   "clinical_m": {
+    "value": "M1",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 437,
+      "end": 464
+     }
+    ]
+   },
+   "histology": {
+    "value": "invasive ductal carcinoma",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 130,
+      "end": 176
+     }
+    ]
+   },
+   "grade": {
+    "value": 2,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 178,
+      "end": 196
+     }
+    ]
+   },
+   "er_pct": {
+    "value": 60,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 226,
+      "end": 252
+     }
+    ]
+   },
+   "pr_pct": {
+    "value": 80,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 253,
+      "end": 271
+     }
+    ]
+   },
+   "her2_ihc": {
+    "value": "1+",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 272,
+      "end": 301
+     }
+    ]
+   },
+   "ki67_pct": {
+    "value": 7,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 302,
+      "end": 311
+     }
+    ]
+   },
+   "molecular_status": {
+    "value": "completed",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 64,
+      "end": 132
+     }
+    ]
+   },
+   "brca": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 84,
+      "end": 132
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 61,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 98,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "maximal",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 150,
+      "end": 180
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 184,
+      "end": 201
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 204,
+      "end": 232
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 235,
+      "end": 263
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 266,
+      "end": 305
+     }
+    ]
+   },
+   "facility_pertuzumab": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 308,
+      "end": 329
+     }
+    ]
+   },
+   "facility_trastuzumab": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 332,
+      "end": 354
+     }
+    ]
+   },
+   "facility_cdk46": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 357,
+      "end": 385
+     }
+    ]
+   },
+   "facility_parp": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 388,
+      "end": 414
+     }
+    ]
+   }
+  },
+  "flags": [
+   "CONFLICT:tumor_size_mm"
+  ],
+  "derived": {
+   "cancer": "breast",
+   "t": "T2",
+   "n": "N1",
+   "m": "M1",
+   "stage": "IV",
+   "subtype": "HR+/HER2-",
+   "her2_low": true,
+   "er_low": false,
+   "brca": "negative",
+   "pdl1_cps": null,
+   "stage_bucket": "IV",
+   "stage_status": "provisional",
+   "unavailable": []
+  }
+ },
+ "evidence": {
+  "radiology": [
+   "STG-BREAST-AJCC8",
+   "WORKUP-STAGING"
+  ],
+  "pathology": [
+   "BR-MET-HER2LOW",
+   "PATH-HER2",
+   "WORKUP-BIOMARKER"
+  ],
+  "surgery": [
+   "BR-MET-HRPOS",
+   "BR-NEO",
+   "STG-BREAST-AJCC8",
+   "BR-BCS-RT",
+   "BR-SLN",
+   "WORKUP-STAGING"
+  ],
+  "medical_oncology": [
+   "BR-MET-HRPOS",
+   "BR-MET-HER2LOW",
+   "BR-ADJ-CDK46",
+   "BR-NEO",
+   "RS-HRPOS",
+   "BR-ADJ-HRPOS"
+  ],
+  "radiation_oncology": [
+   "BR-RT-OMIT",
+   "BR-MET-HRPOS",
+   "BR-PMRT",
+   "BR-BCS-RT",
+   "WORKUP-STAGING",
+   "WORKUP-BIOMARKER"
+  ],
+  "supportive_care": [
+   "SUP-CHECKLIST",
+   "RS-PRINCIPLE",
+   "TOX-CTCAE"
+  ]
+ },
+ "round1": {
+  "radiology": {
+   "case_id": "P354",
+   "agent": "radiology",
+   "assessment": "The imaging confirms a T2 tumour in the right breast upper outer quadrant, with N1 nodal involvement (axillary nodes) and M1 distant metastases to bone (multiple sites) and liver (single site). The TNM stage is T2N1M1, corresponding to AJCC 8th edition Stage IV.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete based on the provided information. The patient has Stage IV breast cancer.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IV",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-BREAST-AJCC8"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P354",
+   "agent": "pathology",
+   "assessment": "The pathology report confirms invasive ductal carcinoma, grade 2. IHC shows ER 80%, PR 60%, HER2 1+ (positive), Ki67 7%. This corresponds to a hormone receptor-positive, HER2-low subtype according to the 2023 ASCO/CAP guidelines, as HER2 IHC 1+ is considered HER2-low. BRCA status",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "The patient has HR+/HER2-low metastatic breast cancer. The HER2 IHC score of 1+ classifies the tumour as HER2-low. The guideline evidence [BR-MET-HER2LOW] indicates that trastuzumab deruxtecan is an option for HER2-low metastatic breast cancer.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "BR-MET-HER2LOW",
+    "PATH-HER2"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P354",
+   "agent": "surgery",
+   "assessment": "The patient has stage IV (M1) breast cancer based on the presence of distant metastases (bone and liver). This stage is defined as incurable.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Given the metastatic disease (M1), the intent of treatment is palliative. Curative surgery is not indicated.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-BREAST-AJCC8"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P354",
+   "agent": "medical_oncology",
+   "assessment": "The patient is a 90-year-old postmenopausal female with HR+/HER2-low (IHC 1+) metastatic breast cancer (M1N1T2) involving bone and liver, and an ECOG score of 0. She has hypertension. Given her age, comorbidities, and metastatic disease, the goal of treatment is palliative. The N",
+   "recommendation": "ENDOCRINE_BASED",
+   "plan_ideal": "First-line treatment for metastatic HR+/HER2-low breast cancer, especially in older patients or those with comorbidities, often involves endocrine therapy. A CDK4/6 inhibitor plus endocrine therapy is a standard first-line option. Given her age and ECOG 0, this is a reasonable, G",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "BR-MET-HRPOS"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P354",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has metastatic breast cancer (M1, N1, T2) to bone and liver, presenting with bone pain. This is stage IV disease. Radiation therapy is primarily considered for palliative symptom control in metastatic disease.",
+   "recommendation": "PALLIATIVE_RT",
+   "plan_ideal": "Palliative radiation therapy should be considered for the symptomatic bone metastases to alleviate bone pain.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P354",
+   "agent": "supportive_care",
+   "assessment": "The patient is 90 years old, has stage IV breast cancer (M1N1T2, HR+/HER2-), an ECOG performance status of 0, and symptoms of bone pain. Given the metastatic stage and symptoms, supportive care needs are significant.",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Refer the patient for early palliative care consultation to address symptom management (especially bone pain), psychosocial support, and advance care planning. Routine supportive care referrals are also indicated.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "dter": {
+  "triggered": false,
+  "threshold": 0.85,
+  "before": {
+   "cci": 1.0,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IV",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "after": {
+   "cci": 1.0,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IV",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "rounds": [],
+  "escalated": false
+ },
+ "final": {
+  "radiology": {
+   "case_id": "P354",
+   "agent": "radiology",
+   "assessment": "The imaging confirms a T2 tumour in the right breast upper outer quadrant, with N1 nodal involvement (axillary nodes) and M1 distant metastases to bone (multiple sites) and liver (single site). The TNM stage is T2N1M1, corresponding to AJCC 8th edition Stage IV.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete based on the provided information. The patient has Stage IV breast cancer.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IV",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-BREAST-AJCC8"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P354",
+   "agent": "pathology",
+   "assessment": "The pathology report confirms invasive ductal carcinoma, grade 2. IHC shows ER 80%, PR 60%, HER2 1+ (positive), Ki67 7%. This corresponds to a hormone receptor-positive, HER2-low subtype according to the 2023 ASCO/CAP guidelines, as HER2 IHC 1+ is considered HER2-low. BRCA status",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "The patient has HR+/HER2-low metastatic breast cancer. The HER2 IHC score of 1+ classifies the tumour as HER2-low. The guideline evidence [BR-MET-HER2LOW] indicates that trastuzumab deruxtecan is an option for HER2-low metastatic breast cancer.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "BR-MET-HER2LOW",
+    "PATH-HER2"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P354",
+   "agent": "surgery",
+   "assessment": "The patient has stage IV (M1) breast cancer based on the presence of distant metastases (bone and liver). This stage is defined as incurable.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Given the metastatic disease (M1), the intent of treatment is palliative. Curative surgery is not indicated.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-BREAST-AJCC8"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P354",
+   "agent": "medical_oncology",
+   "assessment": "The patient is a 90-year-old postmenopausal female with HR+/HER2-low (IHC 1+) metastatic breast cancer (M1N1T2) involving bone and liver, and an ECOG score of 0. She has hypertension. Given her age, comorbidities, and metastatic disease, the goal of treatment is palliative. The N",
+   "recommendation": "ENDOCRINE_BASED",
+   "plan_ideal": "First-line treatment for metastatic HR+/HER2-low breast cancer, especially in older patients or those with comorbidities, often involves endocrine therapy. A CDK4/6 inhibitor plus endocrine therapy is a standard first-line option. Given her age and ECOG 0, this is a reasonable, G",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "BR-MET-HRPOS"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P354",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has metastatic breast cancer (M1, N1, T2) to bone and liver, presenting with bone pain. This is stage IV disease. Radiation therapy is primarily considered for palliative symptom control in metastatic disease.",
+   "recommendation": "PALLIATIVE_RT",
+   "plan_ideal": "Palliative radiation therapy should be considered for the symptomatic bone metastases to alleviate bone pain.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P354",
+   "agent": "supportive_care",
+   "assessment": "The patient is 90 years old, has stage IV breast cancer (M1N1T2, HR+/HER2-), an ECOG performance status of 0, and symptoms of bone pain. Given the metastatic stage and symptoms, supportive care needs are significant.",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Refer the patient for early palliative care consultation to address symptom management (especially bone pain), psychosocial support, and advance care planning. Routine supportive care referrals are also indicated.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "board": {
+  "stage": "IV",
+  "stage_status": "provisional",
+  "intent": "palliative",
+  "guideline_ideal_plan": "surgery: Given the metastatic disease (M1), the intent of treatment is palliative. Curative surgery is not indicated. | medical oncology: First-line treatment for metastatic HR+/HER2-low breast cancer, especially in older patients or those with comorbidities, often involves endocrine therapy. A CDK4/6 inhibitor plus endocrine therapy is a standard first-line option. Given her age and ECOG 0, this is a reasonable, G | radiation oncology: Palliative radiation therapy should be considered for the symptomatic bone metastases to alleviate bone pain.",
+  "resource_adapted_plan": null,
+  "missing": [],
+  "flags": [
+   "CONFLICT:tumor_size_mm"
+  ],
+  "status": "READY FOR CLINICIAN REVIEW",
+  "clinician_review_required": true
+ },
+ "timing": {
+  "extraction_s": 72.51,
+  "total_s": 156.67
+ },
+ "calls": [
+  {
+   "prompt_tokens": 525,
+   "completion_tokens": 232,
+   "prompt_seconds": 2.017105,
+   "gen_seconds": 18.407391,
+   "tag": "extract:CLIN_01",
+   "seconds": 21.47,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 500,
+   "completion_tokens": 175,
+   "prompt_seconds": 4.373763,
+   "gen_seconds": 15.291752,
+   "tag": "extract:PATH_01",
+   "seconds": 19.99,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 620,
+   "completion_tokens": 222,
+   "prompt_seconds": 4.034365,
+   "gen_seconds": 21.085894,
+   "tag": "extract:RAD_01",
+   "seconds": 25.45,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 305,
+   "completion_tokens": 66,
+   "prompt_seconds": 1.332691,
+   "gen_seconds": 7.765201,
+   "tag": "extract:MOL_01",
+   "seconds": 9.43,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 527,
+   "completion_tokens": 291,
+   "prompt_seconds": 1.890792,
+   "gen_seconds": 23.264247,
+   "tag": "extract:TRT_01",
+   "seconds": 25.59,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1174,
+   "completion_tokens": 182,
+   "prompt_seconds": 9.301519,
+   "gen_seconds": 16.719529999,
+   "tag": "agent:radiology",
+   "seconds": 26.47,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1257,
+   "completion_tokens": 255,
+   "prompt_seconds": 6.987057,
+   "gen_seconds": 28.871128,
+   "tag": "agent:pathology",
+   "seconds": 36.28,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1445,
+   "completion_tokens": 157,
+   "prompt_seconds": 3.540037,
+   "gen_seconds": 17.910629,
+   "tag": "agent:surgery",
+   "seconds": 21.53,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1574,
+   "completion_tokens": 236,
+   "prompt_seconds": 3.742744,
+   "gen_seconds": 25.537689,
+   "tag": "agent:medical_oncology",
+   "seconds": 29.37,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1487,
+   "completion_tokens": 147,
+   "prompt_seconds": 3.699922,
+   "gen_seconds": 13.860206,
+   "tag": "agent:radiation_oncology",
+   "seconds": 17.65,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1202,
+   "completion_tokens": 188,
+   "prompt_seconds": 2.388802,
+   "gen_seconds": 15.173863,
+   "tag": "agent:supportive_care",
+   "seconds": 18.51,
+   "parse_ok": true
+  }
+ ],
+ "prompt": {
+  "shared_prefix_chars": 2395,
+  "parallel": 2
+ }
+}

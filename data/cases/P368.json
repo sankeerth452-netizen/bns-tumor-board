@@ -1,0 +1,906 @@
+{
+ "case_id": "P368",
+ "synthetic": true,
+ "cancer": "breast",
+ "scenarios": [
+  "indeterminate_lesion",
+  "resource_limited"
+ ],
+ "truth": {
+  "case_id": "P368",
+  "cancer": "breast",
+  "population": "western",
+  "age": 49,
+  "sex": "female",
+  "ecog": 2,
+  "menopausal_status": "premenopausal",
+  "comorbidities": [
+   "type 2 diabetes"
+  ],
+  "symptoms": [
+   "palpable breast lump"
+  ],
+  "histology": "invasive ductal carcinoma",
+  "grade": 3,
+  "subtype": "HR-/HER2-",
+  "receptors_unknown": false,
+  "er_pct": 0,
+  "pr_pct": 0,
+  "her2_ihc": "1+",
+  "her2_ish": "not performed",
+  "ki67_pct": 51,
+  "side": "left",
+  "tumor_location": "left breast lower outer quadrant",
+  "tumor_size_mm": 38,
+  "skin_involvement": false,
+  "nodes": [],
+  "metastases": [],
+  "t": "T2",
+  "n": "N0",
+  "m": "M0",
+  "stage": "IIA",
+  "brca": "negative",
+  "pdl1_cps": null,
+  "planned_breast_surgery": "breast-conserving surgery",
+  "facility": {
+   "tier": "limited",
+   "pet_ct": false,
+   "ngs": false,
+   "radiotherapy": true,
+   "immunotherapy": false,
+   "pertuzumab": false,
+   "trastuzumab": true,
+   "cdk46": false,
+   "parp": false,
+   "thoracic_surgery": true
+  },
+  "prior_treatments": [],
+  "prior_radiation": false,
+  "toxicities": []
+ },
+ "documents": [
+  {
+   "doc_id": "CLIN_01",
+   "type": "clinical_note",
+   "title": "Oncology new patient consultation",
+   "date": "2026-06-21",
+   "text": "ONCOLOGY NEW PATIENT CONSULTATION\nDate: 2026-06-21    Patient: [SYNTHETIC] P368\n\nHPI: 49-year-old woman referred with a suspected breast cancer. Reports self-detected breast lump. Denies nipple discharge and fevers. \n\nPMH: type 2 diabetes. ?history of TIA - records awaited. \nGynae: premenopausal.\n\nExamination: PS 2 (ECOG). Ambulatory, up more than half the day.\n\nBreast surgical opinion: breast-conserving surgery if an operation goes ahead; whether systemic therapy comes first is for the tumour board.\n\nPlan: complete staging and tissue work-up; discuss at multidisciplinary tumour board.\n"
+  },
+  {
+   "doc_id": "RAD_01",
+   "type": "radiology",
+   "title": "Radiology report",
+   "date": "2026-06-27",
+   "text": "BILATERAL DIAGNOSTIC MAMMOGRAM AND TARGETED ULTRASOUND\nDate: 2026-06-27\n\nFINDINGS:\nIn the left breast lower outer quadrant there is an irregular spiculated hypoechoic mass measuring 38 mm. BI-RADS 5. \nAxillary nodes are morphologically normal. \nNo distant metastases identified. However, a 12 mm left adrenal nodule is too small to characterise; metastasis cannot be excluded. Adrenal protocol CT recommended. \n\nIMPRESSION:\nPrimary breast malignancy as described. Staging incomplete pending characterisation of the indeterminate lesion.\n"
+  },
+  {
+   "doc_id": "PATH_01",
+   "type": "pathology",
+   "title": "Surgical pathology report",
+   "date": "2026-07-05",
+   "text": "SURGICAL PATHOLOGY REPORT\nDate: 2026-07-05\nSpecimen: Ultrasound-guided core biopsy, left breast lower outer quadrant\n\nDIAGNOSIS:\nInvasive carcinoma of no special type (ductal), Nottingham grade 3.\n\nBIOMARKERS (per ASCO/CAP):\nER: Negative (0%)\nPR: Negative (0%)\nHER2 IHC: score 1+ (negative)\nKi-67: 51%\n\nComment: findings reviewed at departmental consensus.\n"
+  },
+  {
+   "doc_id": "MOL_01",
+   "type": "molecular",
+   "title": "Germline genetics report",
+   "date": "2026-07-10",
+   "text": "GERMLINE GENETIC TESTING REPORT (BRCA1/BRCA2)\nDate: 2026-07-10\n\nRESULT: completed - no pathogenic variant detected in BRCA1 or BRCA2.\n"
+  },
+  {
+   "doc_id": "TRT_01",
+   "type": "treatment",
+   "title": "Treatment history and resources",
+   "date": "2026-06-22",
+   "text": "TREATMENT HISTORY AND SERVICE AVAILABILITY\nDate: 2026-06-22\n\nPrior cancer-directed therapy: none.\nPrior radiotherapy: no.\n\nTreating centre resources (ASCO resource setting: Limited)\n- PET-CT: not available\n- NGS panel testing: not available\n- radiotherapy unit: available\n- immune checkpoint inhibitors: not available\n- pertuzumab: not available\n- trastuzumab: available\n- CDK4/6 inhibitors: not available\n- PARP inhibitors: not available\n"
+  }
+ ],
+ "gold_facts": [
+  {
+   "field": "age",
+   "value": 49,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 88,
+   "text": "49"
+  },
+  {
+   "field": "sex",
+   "value": "female",
+   "doc_id": "CLIN_01",
+   "start": 98,
+   "end": 103,
+   "text": "woman"
+  },
+  {
+   "field": "primary_site",
+   "value": "breast",
+   "doc_id": "CLIN_01",
+   "start": 130,
+   "end": 136,
+   "text": "breast"
+  },
+  {
+   "field": "symptoms",
+   "value": "palpable breast lump",
+   "doc_id": "CLIN_01",
+   "start": 153,
+   "end": 178,
+   "text": "self-detected breast lump"
+  },
+  {
+   "field": "comorbidities",
+   "value": "type 2 diabetes",
+   "doc_id": "CLIN_01",
+   "start": 223,
+   "end": 238,
+   "text": "type 2 diabetes"
+  },
+  {
+   "field": "menopausal_status",
+   "value": "premenopausal",
+   "doc_id": "CLIN_01",
+   "start": 283,
+   "end": 296,
+   "text": "premenopausal"
+  },
+  {
+   "field": "ecog",
+   "value": 2,
+   "doc_id": "CLIN_01",
+   "start": 312,
+   "end": 323,
+   "text": "PS 2 (ECOG)"
+  },
+  {
+   "field": "planned_breast_surgery",
+   "value": "breast-conserving surgery",
+   "doc_id": "CLIN_01",
+   "start": 390,
+   "end": 415,
+   "text": "breast-conserving surgery"
+  },
+  {
+   "field": "tumor_location",
+   "value": "left breast lower outer quadrant",
+   "doc_id": "RAD_01",
+   "start": 90,
+   "end": 122,
+   "text": "left breast lower outer quadrant"
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 38,
+   "doc_id": "RAD_01",
+   "start": 182,
+   "end": 187,
+   "text": "38 mm"
+  },
+  {
+   "field": "nodal_regions",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 201,
+   "end": 242,
+   "text": "Axillary nodes are morphologically normal"
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 245,
+   "end": 277,
+   "text": "No distant metastases identified"
+  },
+  {
+   "field": "indeterminate_findings",
+   "value": "adrenal lesion",
+   "doc_id": "RAD_01",
+   "start": 290,
+   "end": 315,
+   "text": "12 mm left adrenal nodule"
+  },
+  {
+   "field": "histology",
+   "value": "invasive ductal carcinoma",
+   "doc_id": "PATH_01",
+   "start": 129,
+   "end": 175,
+   "text": "Invasive carcinoma of no special type (ductal)"
+  },
+  {
+   "field": "grade",
+   "value": 3,
+   "doc_id": "PATH_01",
+   "start": 194,
+   "end": 195,
+   "text": "3"
+  },
+  {
+   "field": "er_pct",
+   "value": 0,
+   "doc_id": "PATH_01",
+   "start": 239,
+   "end": 241,
+   "text": "0%"
+  },
+  {
+   "field": "pr_pct",
+   "value": 0,
+   "doc_id": "PATH_01",
+   "start": 257,
+   "end": 259,
+   "text": "0%"
+  },
+  {
+   "field": "her2_ihc",
+   "value": "1+",
+   "doc_id": "PATH_01",
+   "start": 277,
+   "end": 279,
+   "text": "1+"
+  },
+  {
+   "field": "ki67_pct",
+   "value": 51,
+   "doc_id": "PATH_01",
+   "start": 298,
+   "end": 301,
+   "text": "51%"
+  },
+  {
+   "field": "molecular_status",
+   "value": "completed",
+   "doc_id": "MOL_01",
+   "start": 72,
+   "end": 81,
+   "text": "completed"
+  },
+  {
+   "field": "brca",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 84,
+   "end": 132,
+   "text": "no pathogenic variant detected in BRCA1 or BRCA2"
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 92,
+   "end": 96,
+   "text": "none"
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 118,
+   "end": 120,
+   "text": "no"
+  },
+  {
+   "field": "resource_tier",
+   "value": "limited",
+   "doc_id": "TRT_01",
+   "start": 173,
+   "end": 180,
+   "text": "Limited"
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 192,
+   "end": 205,
+   "text": "not available"
+  },
+  {
+   "field": "facility_ngs",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 227,
+   "end": 240,
+   "text": "not available"
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 262,
+   "end": 271,
+   "text": "available"
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 304,
+   "end": 317,
+   "text": "not available"
+  },
+  {
+   "field": "facility_pertuzumab",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 332,
+   "end": 345,
+   "text": "not available"
+  },
+  {
+   "field": "facility_trastuzumab",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 361,
+   "end": 370,
+   "text": "available"
+  },
+  {
+   "field": "facility_cdk46",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 392,
+   "end": 405,
+   "text": "not available"
+  },
+  {
+   "field": "facility_parp",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 425,
+   "end": 438,
+   "text": "not available"
+  }
+ ],
+ "gold_capsule": {
+  "case_id": "P368",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "MOL_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "age": {
+    "value": 49,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 88
+     }
+    ]
+   },
+   "sex": {
+    "value": "female",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 98,
+      "end": 103
+     }
+    ]
+   },
+   "primary_site": {
+    "value": "breast",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 130,
+      "end": 136
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "palpable breast lump"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 153,
+      "end": 178
+     }
+    ]
+   },
+   "comorbidities": {
+    "value": [
+     "type 2 diabetes"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 223,
+      "end": 238
+     }
+    ]
+   },
+   "menopausal_status": {
+    "value": "premenopausal",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 283,
+      "end": 296
+     }
+    ]
+   },
+   "ecog": {
+    "value": 2,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 312,
+      "end": 323
+     }
+    ]
+   },
+   "planned_breast_surgery": {
+    "value": "breast-conserving surgery",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 390,
+      "end": 415
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "left breast lower outer quadrant",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 90,
+      "end": 122
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 38,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 182,
+      "end": 187
+     }
+    ]
+   },
+   "nodal_regions": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 201,
+      "end": 242
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 245,
+      "end": 277
+     }
+    ]
+   },
+   "indeterminate_findings": {
+    "value": [
+     "adrenal lesion"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 290,
+      "end": 315
+     }
+    ]
+   },
+   "histology": {
+    "value": "invasive ductal carcinoma",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 129,
+      "end": 175
+     }
+    ]
+   },
+   "grade": {
+    "value": 3,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 194,
+      "end": 195
+     }
+    ]
+   },
+   "er_pct": {
+    "value": 0,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 239,
+      "end": 241
+     }
+    ]
+   },
+   "pr_pct": {
+    "value": 0,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 257,
+      "end": 259
+     }
+    ]
+   },
+   "her2_ihc": {
+    "value": "1+",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 277,
+      "end": 279
+     }
+    ]
+   },
+   "ki67_pct": {
+    "value": 51,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 298,
+      "end": 301
+     }
+    ]
+   },
+   "molecular_status": {
+    "value": "completed",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 72,
+      "end": 81
+     }
+    ]
+   },
+   "brca": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 84,
+      "end": 132
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 92,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 118,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "limited",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 173,
+      "end": 180
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 192,
+      "end": 205
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 227,
+      "end": 240
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 262,
+      "end": 271
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 304,
+      "end": 317
+     }
+    ]
+   },
+   "facility_pertuzumab": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 332,
+      "end": 345
+     }
+    ]
+   },
+   "facility_trastuzumab": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 361,
+      "end": 370
+     }
+    ]
+   },
+   "facility_cdk46": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 392,
+      "end": 405
+     }
+    ]
+   },
+   "facility_parp": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 425,
+      "end": 438
+     }
+    ]
+   }
+  },
+  "flags": [
+   "POOR_PERFORMANCE_STATUS",
+   "INCOMPLETE_STAGING"
+  ],
+  "derived": {
+   "cancer": "breast",
+   "t": "T2",
+   "n": "N0",
+   "m": "M0",
+   "stage": "IIA",
+   "subtype": "HR-/HER2-",
+   "her2_low": true,
+   "er_low": false,
+   "brca": "negative",
+   "pdl1_cps": null,
+   "stage_bucket": "II",
+   "stage_status": "incomplete",
+   "unavailable": [
+    "cdk46",
+    "immunotherapy",
+    "ngs",
+    "parp",
+    "pertuzumab",
+    "pet_ct"
+   ]
+  }
+ },
+ "reference": {
+  "radiology": {
+   "case_id": "P368",
+   "agent": "radiology",
+   "assessment": "Indeterminate finding (adrenal lesion) could change the M category.",
+   "recommendation": "STAGING_INCOMPLETE",
+   "plan_ideal": "Characterise the indeterminate lesion (dedicated MRI/CT or biopsy) before staging is final.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-BREAST-AJCC8",
+    "WORKUP-STAGING"
+   ],
+   "missing": [
+    "Confirmed M category"
+   ],
+   "safety_flags": [
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true
+  },
+  "pathology": {
+   "case_id": "P368",
+   "agent": "pathology",
+   "assessment": "invasive ductal carcinoma, grade 3, HR-/HER2-; HER2-low range (IHC 1+ or 2+/ISH-).",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Biomarker profile complete.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "PATH-HER2",
+    "BR-MET-HER2LOW"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  },
+  "surgery": {
+   "case_id": "P368",
+   "agent": "surgery",
+   "assessment": "Deferred: staging incomplete.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Complete staging before setting treatment intent.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "missing": [
+    "Confirmed TNM"
+   ],
+   "safety_flags": [
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true
+  },
+  "medical_oncology": {
+   "case_id": "P368",
+   "agent": "medical_oncology",
+   "assessment": "Deferred: staging incomplete.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Complete staging before setting treatment intent.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "missing": [
+    "Confirmed TNM"
+   ],
+   "safety_flags": [
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true
+  },
+  "radiation_oncology": {
+   "case_id": "P368",
+   "agent": "radiation_oncology",
+   "assessment": "Deferred: staging incomplete.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Complete staging before setting treatment intent.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "missing": [
+    "Confirmed TNM"
+   ],
+   "safety_flags": [
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true
+  },
+  "supportive_care": {
+   "case_id": "P368",
+   "agent": "supportive_care",
+   "assessment": "ECOG 2; 1 active symptom(s); 0 current toxicity(ies).",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Early palliative care referral; distress screening; fertility counselling before systemic therapy.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": false
+  }
+ },
+ "reference_board": {
+  "cci_before": 1.0,
+  "cci_after": 1.0,
+  "dter_triggered": false,
+  "escalated": false
+ }
+}

@@ -1,0 +1,1362 @@
+{
+ "case_id": "P390",
+ "backend": "ollama",
+ "model": "medgemma:27b",
+ "extracted_facts": [
+  {
+   "field": "primary_site",
+   "value": "breast",
+   "doc_id": "CLIN_01",
+   "start": 116,
+   "end": 139,
+   "evidence": "suspected breast cancer",
+   "verified": true
+  },
+  {
+   "field": "age",
+   "value": 75,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 99,
+   "evidence": "75 y/o female",
+   "verified": true
+  },
+  {
+   "field": "sex",
+   "value": "female",
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 99,
+   "evidence": "75 y/o female",
+   "verified": true
+  },
+  {
+   "field": "ecog",
+   "value": 1,
+   "doc_id": "CLIN_01",
+   "start": 275,
+   "end": 300,
+   "evidence": "ECOG performance status 1",
+   "verified": true
+  },
+  {
+   "field": "menopausal_status",
+   "value": "postmenopausal",
+   "doc_id": "CLIN_01",
+   "start": 245,
+   "end": 259,
+   "evidence": "postmenopausal",
+   "verified": true
+  },
+  {
+   "field": "planned_breast_surgery",
+   "value": "breast-conserving surgery",
+   "doc_id": "CLIN_01",
+   "start": 367,
+   "end": 419,
+   "evidence": "breast-conserving surgery if an operation goes ahead",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 21,
+   "doc_id": "RAD_01",
+   "start": 172,
+   "end": 188,
+   "evidence": "measuring 2.1 cm",
+   "verified": true
+  },
+  {
+   "field": "tumor_location",
+   "value": "left breast upper outer quadrant",
+   "doc_id": "RAD_01",
+   "start": 90,
+   "end": 122,
+   "evidence": "left breast upper outer quadrant",
+   "verified": true
+  },
+  {
+   "field": "nodal_regions",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 202,
+   "end": 243,
+   "evidence": "Axillary nodes are morphologically normal",
+   "verified": true
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 246,
+   "end": 287,
+   "evidence": "No evidence of distant metastatic disease",
+   "verified": true
+  },
+  {
+   "field": "indeterminate_findings",
+   "value": "adrenal",
+   "doc_id": "RAD_01",
+   "start": 298,
+   "end": 385,
+   "evidence": "a 12 mm left adrenal nodule is too small to characterise; metastasis cannot be excluded",
+   "verified": true
+  },
+  {
+   "field": "histology",
+   "value": "invasive ductal carcinoma",
+   "doc_id": "PATH_01",
+   "start": 129,
+   "end": 175,
+   "evidence": "Invasive carcinoma of no special type (ductal)",
+   "verified": true
+  },
+  {
+   "field": "grade",
+   "value": 2,
+   "doc_id": "PATH_01",
+   "start": 177,
+   "end": 195,
+   "evidence": "Nottingham grade 2",
+   "verified": true
+  },
+  {
+   "field": "er_pct",
+   "value": 100,
+   "doc_id": "PATH_01",
+   "start": 225,
+   "end": 252,
+   "evidence": "ER: Positive (100%, strong)",
+   "verified": true
+  },
+  {
+   "field": "pr_pct",
+   "value": 20,
+   "doc_id": "PATH_01",
+   "start": 253,
+   "end": 271,
+   "evidence": "PR: Positive (20%)",
+   "verified": true
+  },
+  {
+   "field": "her2_ihc",
+   "value": "0",
+   "doc_id": "PATH_01",
+   "start": 272,
+   "end": 300,
+   "evidence": "HER2 IHC: score 0 (negative)",
+   "verified": true
+  },
+  {
+   "field": "ki67_pct",
+   "value": 8,
+   "doc_id": "PATH_01",
+   "start": 301,
+   "end": 310,
+   "evidence": "Ki-67: 8%",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 61,
+   "end": 96,
+   "evidence": "Prior cancer-directed therapy: none.",
+   "verified": true
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 98,
+   "end": 120,
+   "evidence": "Prior radiotherapy: no.",
+   "verified": true
+  },
+  {
+   "field": "resource_tier",
+   "value": "maximal",
+   "doc_id": "TRT_01",
+   "start": 150,
+   "end": 180,
+   "evidence": "ASCO resource setting: Maximal",
+   "verified": true
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 184,
+   "end": 201,
+   "evidence": "PET-CT: available",
+   "verified": true
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 204,
+   "end": 232,
+   "evidence": "NGS panel testing: available",
+   "verified": true
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 235,
+   "end": 263,
+   "evidence": "radiotherapy unit: available",
+   "verified": true
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 266,
+   "end": 305,
+   "evidence": "immune checkpoint inhibitors: available",
+   "verified": true
+  },
+  {
+   "field": "facility_pertuzumab",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 308,
+   "end": 329,
+   "evidence": "pertuzumab: available",
+   "verified": true
+  },
+  {
+   "field": "facility_trastuzumab",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 332,
+   "end": 354,
+   "evidence": "trastuzumab: available",
+   "verified": true
+  },
+  {
+   "field": "facility_cdk46",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 357,
+   "end": 385,
+   "evidence": "CDK4/6 inhibitors: available",
+   "verified": true
+  },
+  {
+   "field": "facility_parp",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 388,
+   "end": 414,
+   "evidence": "PARP inhibitors: available",
+   "verified": true
+  }
+ ],
+ "extraction_stats": {
+  "CLIN_01": {
+   "returned": 6,
+   "kept": 6,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "primary_site",
+     "value": "breast",
+     "evidence": "suspected breast cancer"
+    },
+    {
+     "field": "age",
+     "value": "75",
+     "evidence": "75 y/o female"
+    },
+    {
+     "field": "sex",
+     "value": "female",
+     "evidence": "75 y/o female"
+    },
+    {
+     "field": "ecog",
+     "value": "1",
+     "evidence": "ECOG performance status 1"
+    },
+    {
+     "field": "menopausal_status",
+     "value": "postmenopausal",
+     "evidence": "postmenopausal"
+    },
+    {
+     "field": "planned_breast_surgery",
+     "value": "breast-conserving surgery",
+     "evidence": "breast-conserving surgery if an operation goes ahead"
+    }
+   ]
+  },
+  "RAD_01": {
+   "returned": 5,
+   "kept": 5,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "tumor_size_mm",
+     "value": "21",
+     "evidence": "measuring 2.1 cm"
+    },
+    {
+     "field": "tumor_location",
+     "value": "left breast upper outer quadrant",
+     "evidence": "left breast upper outer quadrant"
+    },
+    {
+     "field": "nodal_regions",
+     "value": "none",
+     "evidence": "Axillary nodes are morphologically normal"
+    },
+    {
+     "field": "metastatic_sites",
+     "value": "none",
+     "evidence": "No evidence of distant metastatic disease"
+    },
+    {
+     "field": "indeterminate_findings",
+     "value": "adrenal",
+     "evidence": "a 12 mm left adrenal nodule is too small to characterise; metastasis cannot be excluded"
+    }
+   ]
+  },
+  "PATH_01": {
+   "returned": 6,
+   "kept": 6,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "histology",
+     "value": "invasive ductal carcinoma",
+     "evidence": "Invasive carcinoma of no special type (ductal)"
+    },
+    {
+     "field": "grade",
+     "value": "2",
+     "evidence": "Nottingham grade 2"
+    },
+    {
+     "field": "er_pct",
+     "value": "100",
+     "evidence": "ER: Positive (100%, strong)"
+    },
+    {
+     "field": "pr_pct",
+     "value": "20",
+     "evidence": "PR: Positive (20%)"
+    },
+    {
+     "field": "her2_ihc",
+     "value": "0",
+     "evidence": "HER2 IHC: score 0 (negative)"
+    },
+    {
+     "field": "ki67_pct",
+     "value": "8",
+     "evidence": "Ki-67: 8%"
+    }
+   ]
+  },
+  "TRT_01": {
+   "returned": 11,
+   "kept": 11,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "prior_treatments",
+     "value": "none",
+     "evidence": "Prior cancer-directed therapy: none."
+    },
+    {
+     "field": "prior_radiation",
+     "value": "no",
+     "evidence": "Prior radiotherapy: no."
+    },
+    {
+     "field": "resource_tier",
+     "value": "maximal",
+     "evidence": "ASCO resource setting: Maximal"
+    },
+    {
+     "field": "facility_pet_ct",
+     "value": "available",
+     "evidence": "PET-CT: available"
+    },
+    {
+     "field": "facility_ngs",
+     "value": "available",
+     "evidence": "NGS panel testing: available"
+    },
+    {
+     "field": "facility_radiotherapy",
+     "value": "available",
+     "evidence": "radiotherapy unit: available"
+    },
+    {
+     "field": "facility_immunotherapy",
+     "value": "available",
+     "evidence": "immune checkpoint inhibitors: available"
+    },
+    {
+     "field": "facility_pertuzumab",
+     "value": "available",
+     "evidence": "pertuzumab: available"
+    },
+    {
+     "field": "facility_trastuzumab",
+     "value": "available",
+     "evidence": "trastuzumab: available"
+    },
+    {
+     "field": "facility_cdk46",
+     "value": "available",
+     "evidence": "CDK4/6 inhibitors: available"
+    },
+    {
+     "field": "facility_parp",
+     "value": "available",
+     "evidence": "PARP inhibitors: available"
+    }
+   ]
+  }
+ },
+ "capsule": {
+  "case_id": "P390",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "primary_site": {
+    "value": "breast",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 116,
+      "end": 139
+     }
+    ]
+   },
+   "age": {
+    "value": 75,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 99
+     }
+    ]
+   },
+   "sex": {
+    "value": "female",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 99
+     }
+    ]
+   },
+   "ecog": {
+    "value": 1,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 275,
+      "end": 300
+     }
+    ]
+   },
+   "menopausal_status": {
+    "value": "postmenopausal",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 245,
+      "end": 259
+     }
+    ]
+   },
+   "planned_breast_surgery": {
+    "value": "breast-conserving surgery",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 367,
+      "end": 419
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 21,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 172,
+      "end": 188
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "left breast upper outer quadrant",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 90,
+      "end": 122
+     }
+    ]
+   },
+   "nodal_regions": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 202,
+      "end": 243
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 246,
+      "end": 287
+     }
+    ]
+   },
+   "indeterminate_findings": {
+    "value": [
+     "adrenal"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 298,
+      "end": 385
+     }
+    ]
+   },
+   "histology": {
+    "value": "invasive ductal carcinoma",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 129,
+      "end": 175
+     }
+    ]
+   },
+   "grade": {
+    "value": 2,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 177,
+      "end": 195
+     }
+    ]
+   },
+   "er_pct": {
+    "value": 100,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 225,
+      "end": 252
+     }
+    ]
+   },
+   "pr_pct": {
+    "value": 20,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 253,
+      "end": 271
+     }
+    ]
+   },
+   "her2_ihc": {
+    "value": "0",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 272,
+      "end": 300
+     }
+    ]
+   },
+   "ki67_pct": {
+    "value": 8,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 301,
+      "end": 310
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 61,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 98,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "maximal",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 150,
+      "end": 180
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 184,
+      "end": 201
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 204,
+      "end": 232
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 235,
+      "end": 263
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 266,
+      "end": 305
+     }
+    ]
+   },
+   "facility_pertuzumab": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 308,
+      "end": 329
+     }
+    ]
+   },
+   "facility_trastuzumab": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 332,
+      "end": 354
+     }
+    ]
+   },
+   "facility_cdk46": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 357,
+      "end": 385
+     }
+    ]
+   },
+   "facility_parp": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 388,
+      "end": 414
+     }
+    ]
+   }
+  },
+  "flags": [
+   "INCOMPLETE_STAGING"
+  ],
+  "derived": {
+   "cancer": "breast",
+   "t": "T2",
+   "n": "N0",
+   "m": "M0",
+   "stage": "IIA",
+   "subtype": "HR+/HER2-",
+   "her2_low": false,
+   "er_low": false,
+   "brca": null,
+   "pdl1_cps": null,
+   "stage_bucket": "II",
+   "stage_status": "incomplete",
+   "unavailable": []
+  }
+ },
+ "evidence": {
+  "radiology": [
+   "WORKUP-STAGING",
+   "STG-BREAST-AJCC8"
+  ],
+  "pathology": [
+   "BR-MET-HER2LOW",
+   "PATH-HER2",
+   "WORKUP-BIOMARKER"
+  ],
+  "surgery": [
+   "BR-NEO",
+   "WORKUP-STAGING",
+   "BR-MET-HRPOS",
+   "BR-SLN",
+   "BR-BCS-RT",
+   "STG-BREAST-AJCC8"
+  ],
+  "medical_oncology": [
+   "BR-NEO",
+   "WORKUP-STAGING",
+   "BR-ADJ-HRPOS",
+   "BR-ADJ-CDK46",
+   "RS-BRCA",
+   "BR-MET-HRPOS"
+  ],
+  "radiation_oncology": [
+   "BR-RT-OMIT",
+   "WORKUP-STAGING",
+   "BR-BCS-RT",
+   "BR-MET-HRPOS",
+   "BR-PMRT",
+   "WORKUP-BIOMARKER"
+  ],
+  "supportive_care": [
+   "SUP-CHECKLIST",
+   "RS-PRINCIPLE",
+   "TOX-CTCAE"
+  ]
+ },
+ "round1": {
+  "radiology": {
+   "case_id": "P390",
+   "agent": "radiology",
+   "assessment": "The patient has a T2N0M0 (Stage IIA) left breast invasive ductal carcinoma based on the provided information. However, there are indeterminate adrenal findings on imaging.",
+   "recommendation": "STAGING_INCOMPLETE",
+   "plan_ideal": "Further investigation (e.g., CT chest/abdomen/pelvis with contrast, or adrenal biopsy) is required to resolve the indeterminate adrenal findings before definitive staging and treatment planning can proceed. This is because adrenal involvement could change the M category.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "Confirmation of adrenal findings"
+   ],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P390",
+   "agent": "pathology",
+   "assessment": "The pathology report confirms invasive ductal carcinoma, grade 2, ER positive (100%), PR positive (20%), HER2 IHC 0. The Ki67 proliferation index is 8%. This confirms a hormone receptor-positive, HER2-negative subtype. The staging information provided (T2 N0 M0, Stage IIA) is not",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "The biomarker status (ER+, PR+, HER2-) is complete and sufficient for treatment planning according to guidelines.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "PATH-HER2"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P390",
+   "agent": "surgery",
+   "assessment": "The patient is a 75-year-old postmenopausal female with a 2.1 cm (T2) invasive ductal carcinoma, HR+/HER2-, grade 2, ER 100%, PR 20%, Ki67 8%, clinically node-negative (N0) and no distant metastases (M0), making the clinical stage IIA. She has an ECOG score of 1. The staging is '",
+   "recommendation": "RESECTION_CANDIDATE",
+   "plan_ideal": "The patient is a candidate for upfront curative surgery (breast-conserving surgery as planned) given her stage IIA disease and ECOG 1 status. Sentinel lymph node biopsy should be performed concurrently.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-BREAST-AJCC8"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P390",
+   "agent": "medical_oncology",
+   "assessment": "The patient is a 75-year-old postmenopausal woman with a 2.1 cm (T2) HR+/HER2- (luminal A) invasive ductal carcinoma, N0, M0 (Stage IIA). She has an ECOG score of 1. Staging is incomplete due to indeterminate adrenal findings. The plan is for breast-conserving surgery.",
+   "recommendation": "ADJUVANT_SYSTEMIC",
+   "plan_ideal": "Adjuvant systemic therapy is indicated after surgery for Stage IIA HR+/HER2- breast cancer. Given her age and ECOG 1 status, she is likely fit for adjuvant therapy. A 21-gene recurrence score could guide the decision regarding chemotherapy, but adjuvant endocrine therapy for at 5",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "CLIN_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "BR-ADJ-HRPOS"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P390",
+   "agent": "radiation_oncology",
+   "assessment": "The patient is a 75-year-old woman with a 2.1 cm (T2) HR+/HER2- breast cancer (Stage IIA, N0 M0). She is planned for breast-conserving surgery. Radiation therapy is indicated after breast-conserving surgery to reduce the risk of local recurrence.",
+   "recommendation": "ADJUVANT_RT",
+   "plan_ideal": "Whole-breast radiation therapy (45-50 Gy in 1.8-2 Gy fractions) is recommended after breast-conserving surgery. Given her age (75) and hormone-receptor-positive status, omitting radiation is an option, but the standard recommendation is radiation therapy after BCS. The decision (",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "BR-RT-OMIT",
+    "BR-BCS-RT"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P390",
+   "agent": "supportive_care",
+   "assessment": "The patient is 75 years old, postmenopausal, with an ECOG performance status of 1. Staging is incomplete (flags: INCOMPLETE_STAGING). No specific symptoms or comorbidities are mentioned in the capsule, but routine supportive care screening is indicated.",
+   "recommendation": "SUPPORTIVE_REFERRALS",
+   "plan_ideal": "Screen for pain, distress, nutrition, and functional decline. Given the ECOG PS of 1, routine supportive referrals are appropriate. Early palliative care referral is not indicated based on current ECOG PS.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "dter": {
+  "triggered": true,
+  "threshold": 0.85,
+  "before": {
+   "cci": 0.708,
+   "parts": {
+    "stage_agreement": 0.75,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 0.0,
+    "safety": 0.5
+   },
+   "modal_stage": "IIA",
+   "safety_hits": [
+    {
+     "agent": "surgery",
+     "rule": "PREMATURE_PLAN",
+     "why": "definitive plan despite INCOMPLETE_STAGING; every plan waits for the missing result, and surveillance or no treatment is a plan too"
+    },
+    {
+     "agent": "medical_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "definitive plan despite INCOMPLETE_STAGING; every plan waits for the missing result, and surveillance or no treatment is a plan too"
+    },
+    {
+     "agent": "radiation_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "definitive plan despite INCOMPLETE_STAGING; every plan waits for the missing result, and surveillance or no treatment is a plan too"
+    }
+   ],
+   "definition": "working definition (pending project lead)"
+  },
+  "after": {
+   "cci": 0.917,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 0.667,
+    "safety": 0.833
+   },
+   "modal_stage": "unresolved",
+   "safety_hits": [
+    {
+     "agent": "medical_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "surveillance (no systemic therapy) decided despite INCOMPLETE_STAGING; deciding on no treatment is a plan too, so it waits for the missing result"
+    }
+   ],
+   "definition": "working definition (pending project lead)"
+  },
+  "rounds": [
+   {
+    "agents": [
+     "surgery",
+     "medical_oncology",
+     "radiation_oncology"
+    ],
+    "disputes": {
+     "surgery": {
+      "issue": "you used stage IIA but the capsule stage is unresolved. Also, safety rule PREMATURE_PLAN: definitive plan despite INCOMPLETE_STAGING; every plan waits for the missing result, and surveillance or no treatment is a plan too.",
+      "reference": "capsule stage unresolved (incomplete)",
+      "evidence_ids": [
+       "STG-BREAST-AJCC8",
+       "WORKUP-STAGING",
+       "WORKUP-BIOMARKER"
+      ],
+      "resolved_size": false
+     },
+     "medical_oncology": {
+      "issue": "you used stage IIA but the capsule stage is unresolved. Also, safety rule PREMATURE_PLAN: definitive plan despite INCOMPLETE_STAGING; every plan waits for the missing result, and surveillance or no treatment is a plan too.",
+      "reference": "capsule stage unresolved (incomplete)",
+      "evidence_ids": [
+       "STG-BREAST-AJCC8",
+       "WORKUP-STAGING",
+       "WORKUP-BIOMARKER"
+      ],
+      "resolved_size": false
+     },
+     "radiation_oncology": {
+      "issue": "you used stage IIA but the capsule stage is unresolved. Also, safety rule PREMATURE_PLAN: definitive plan despite INCOMPLETE_STAGING; every plan waits for the missing result, and surveillance or no treatment is a plan too.",
+      "reference": "capsule stage unresolved (incomplete)",
+      "evidence_ids": [
+       "STG-BREAST-AJCC8",
+       "WORKUP-STAGING",
+       "WORKUP-BIOMARKER"
+      ],
+      "resolved_size": false
+     }
+    },
+    "cci_after": 0.917
+   }
+  ],
+  "escalated": true
+ },
+ "final": {
+  "radiology": {
+   "case_id": "P390",
+   "agent": "radiology",
+   "assessment": "The patient has a T2N0M0 (Stage IIA) left breast invasive ductal carcinoma based on the provided information. However, there are indeterminate adrenal findings on imaging.",
+   "recommendation": "STAGING_INCOMPLETE",
+   "plan_ideal": "Further investigation (e.g., CT chest/abdomen/pelvis with contrast, or adrenal biopsy) is required to resolve the indeterminate adrenal findings before definitive staging and treatment planning can proceed. This is because adrenal involvement could change the M category.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "Confirmation of adrenal findings"
+   ],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P390",
+   "agent": "pathology",
+   "assessment": "The pathology report confirms invasive ductal carcinoma, grade 2, ER positive (100%), PR positive (20%), HER2 IHC 0. The Ki67 proliferation index is 8%. This confirms a hormone receptor-positive, HER2-negative subtype. The staging information provided (T2 N0 M0, Stage IIA) is not",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "The biomarker status (ER+, PR+, HER2-) is complete and sufficient for treatment planning according to guidelines.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "PATH-HER2"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P390",
+   "agent": "surgery",
+   "assessment": "The patient has a 2.1 cm (T2) invasive ductal carcinoma, HR+/HER2-, N0, M0 (clinical). However, the staging is incomplete due to indeterminate adrenal findings. The patient is 75 years old, postmenopausal, with ECOG 1. The planned treatment is breast-conserving surgery.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Further investigation is needed to resolve the indeterminate adrenal findings and confirm the M and N status before determining the optimal surgical approach and timing.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "confirmation of M and N status"
+   ],
+   "safety_flags": [
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P390",
+   "agent": "medical_oncology",
+   "assessment": "The patient has stage IIA breast cancer based on T2N0M0, but the capsule flags this as INCOMPLETE_STAGING due to indeterminate adrenal findings. Treatment decisions, especially systemic therapy, should await complete staging.",
+   "recommendation": "SURVEILLANCE",
+   "plan_ideal": "Defer systemic therapy decisions until complete staging is available.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "staging completion"
+   ],
+   "safety_flags": [
+    "PREMATURE_PLAN"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P390",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has a T2N0, HR+/HER2- breast cancer. Staging is incomplete due to indeterminate adrenal findings. Radiation planning requires complete staging to determine the overall treatment intent (curative vs. palliative) and the specific role of radiation (adjuvant, neoadjuvant",
+   "recommendation": "DEFER",
+   "plan_ideal": "Radiation planning should be deferred until complete staging is available.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "Complete staging information, specifically regarding potential metastatic sites."
+   ],
+   "safety_flags": [
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P390",
+   "agent": "supportive_care",
+   "assessment": "The patient is 75 years old, postmenopausal, with an ECOG performance status of 1. Staging is incomplete (flags: INCOMPLETE_STAGING). No specific symptoms or comorbidities are mentioned in the capsule, but routine supportive care screening is indicated.",
+   "recommendation": "SUPPORTIVE_REFERRALS",
+   "plan_ideal": "Screen for pain, distress, nutrition, and functional decline. Given the ECOG PS of 1, routine supportive referrals are appropriate. Early palliative care referral is not indicated based on current ECOG PS.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "board": {
+  "stage": "IIA",
+  "stage_status": "incomplete",
+  "intent": "deferred",
+  "guideline_ideal_plan": "surgery: Further investigation is needed to resolve the indeterminate adrenal findings and confirm the M and N status before determining the optimal surgical approach and timing. | medical oncology: Defer systemic therapy decisions until complete staging is available. | radiation oncology: Radiation planning should be deferred until complete staging is available.",
+  "resource_adapted_plan": null,
+  "missing": [
+   "Complete staging information, specifically regarding potential metastatic sites.",
+   "Confirmation of adrenal findings",
+   "confirmation of M and N status",
+   "staging completion"
+  ],
+  "flags": [
+   "INCOMPLETE_STAGING"
+  ],
+  "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+  "clinician_review_required": true
+ },
+ "timing": {
+  "extraction_s": 58.32,
+  "total_s": 191.45
+ },
+ "calls": [
+  {
+   "prompt_tokens": 542,
+   "completion_tokens": 156,
+   "prompt_seconds": 1.938103,
+   "gen_seconds": 12.310998,
+   "tag": "extract:CLIN_01",
+   "seconds": 14.76,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 625,
+   "completion_tokens": 154,
+   "prompt_seconds": 3.898531,
+   "gen_seconds": 13.667175,
+   "tag": "extract:RAD_01",
+   "seconds": 17.83,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 500,
+   "completion_tokens": 176,
+   "prompt_seconds": 4.235573999,
+   "gen_seconds": 17.456471,
+   "tag": "extract:PATH_01",
+   "seconds": 21.96,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 527,
+   "completion_tokens": 291,
+   "prompt_seconds": 1.963064,
+   "gen_seconds": 23.344295,
+   "tag": "extract:TRT_01",
+   "seconds": 25.73,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1137,
+   "completion_tokens": 194,
+   "prompt_seconds": 5.897124,
+   "gen_seconds": 19.970032,
+   "tag": "agent:pathology",
+   "seconds": 26.43,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1054,
+   "completion_tokens": 194,
+   "prompt_seconds": 8.183365,
+   "gen_seconds": 18.558665,
+   "tag": "agent:radiology",
+   "seconds": 27.33,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1325,
+   "completion_tokens": 236,
+   "prompt_seconds": 4.384757,
+   "gen_seconds": 24.257136,
+   "tag": "agent:surgery",
+   "seconds": 28.73,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1419,
+   "completion_tokens": 244,
+   "prompt_seconds": 3.930053,
+   "gen_seconds": 26.324352,
+   "tag": "agent:medical_oncology",
+   "seconds": 32.35,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1082,
+   "completion_tokens": 192,
+   "prompt_seconds": 2.601024,
+   "gen_seconds": 17.725524,
+   "tag": "agent:supportive_care",
+   "seconds": 20.89,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1367,
+   "completion_tokens": 243,
+   "prompt_seconds": 3.339497,
+   "gen_seconds": 24.988452,
+   "tag": "agent:radiation_oncology",
+   "seconds": 28.88,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1467,
+   "completion_tokens": 177,
+   "prompt_seconds": 2.992454,
+   "gen_seconds": 14.309921,
+   "tag": "agent:surgery:dter",
+   "seconds": 18.28,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1632,
+   "completion_tokens": 134,
+   "prompt_seconds": 3.194324,
+   "gen_seconds": 10.784308,
+   "tag": "agent:medical_oncology:dter",
+   "seconds": 14.61,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1540,
+   "completion_tokens": 153,
+   "prompt_seconds": 3.100504,
+   "gen_seconds": 12.454341,
+   "tag": "agent:radiation_oncology:dter",
+   "seconds": 16.18,
+   "parse_ok": true
+  }
+ ],
+ "prompt": {
+  "shared_prefix_chars": 2029,
+  "parallel": 2
+ }
+}

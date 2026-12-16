@@ -1,0 +1,1169 @@
+{
+ "case_id": "P447",
+ "backend": "ollama",
+ "model": "medgemma:27b",
+ "extracted_facts": [
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 111,
+   "end": 138,
+   "evidence": "newly found lung malignancy",
+   "verified": true
+  },
+  {
+   "field": "age",
+   "value": 42,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 95,
+   "evidence": "42 yo man",
+   "verified": true
+  },
+  {
+   "field": "sex",
+   "value": "male",
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 95,
+   "evidence": "42 yo man",
+   "verified": true
+  },
+  {
+   "field": "ecog",
+   "value": 0,
+   "doc_id": "CLIN_01",
+   "start": 365,
+   "end": 371,
+   "evidence": "ECOG 0",
+   "verified": true
+  },
+  {
+   "field": "comorbidities",
+   "value": "atrial fibrillation",
+   "doc_id": "CLIN_01",
+   "start": 256,
+   "end": 275,
+   "evidence": "atrial fibrillation",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "chest pain",
+   "doc_id": "CLIN_01",
+   "start": 148,
+   "end": 168,
+   "evidence": "pleuritic chest pain",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "cough",
+   "doc_id": "CLIN_01",
+   "start": 170,
+   "end": 186,
+   "evidence": "persistent cough",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "haemoptysis",
+   "doc_id": "CLIN_01",
+   "start": 191,
+   "end": 212,
+   "evidence": "blood-streaked sputum",
+   "verified": true
+  },
+  {
+   "field": "smoking_status",
+   "value": "former",
+   "doc_id": "CLIN_01",
+   "start": 321,
+   "end": 334,
+   "evidence": "Former smoker",
+   "verified": true
+  },
+  {
+   "field": "smoking_pack_years",
+   "value": 60,
+   "doc_id": "CLIN_01",
+   "start": 336,
+   "end": 349,
+   "evidence": "60 pack-years",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 21,
+   "doc_id": "RAD_01",
+   "start": 108,
+   "end": 145,
+   "evidence": "measuring 2.1 cm in maximal dimension",
+   "verified": true
+  },
+  {
+   "field": "tumor_location",
+   "value": "left upper lobe",
+   "doc_id": "RAD_01",
+   "start": 80,
+   "end": 107,
+   "evidence": "mass in the left upper lobe",
+   "verified": true
+  },
+  {
+   "field": "nodal_stations",
+   "value": "11L",
+   "doc_id": "RAD_01",
+   "start": 168,
+   "end": 196,
+   "evidence": "Enlarged node at station 11L",
+   "verified": true
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 227,
+   "end": 268,
+   "evidence": "No evidence of distant metastatic disease",
+   "verified": true
+  },
+  {
+   "field": "histology",
+   "value": "small cell carcinoma",
+   "doc_id": "PATH_01",
+   "start": 109,
+   "end": 129,
+   "evidence": "Small cell carcinoma.",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 61,
+   "end": 96,
+   "evidence": "Prior cancer-directed therapy: none.",
+   "verified": true
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 98,
+   "end": 120,
+   "evidence": "Prior radiotherapy: no.",
+   "verified": true
+  },
+  {
+   "field": "resource_tier",
+   "value": "enhanced",
+   "doc_id": "TRT_01",
+   "start": 150,
+   "end": 181,
+   "evidence": "ASCO resource setting: Enhanced",
+   "verified": true
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 185,
+   "end": 202,
+   "evidence": "PET-CT: available",
+   "verified": true
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 205,
+   "end": 233,
+   "evidence": "NGS panel testing: available",
+   "verified": true
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 236,
+   "end": 264,
+   "evidence": "radiotherapy unit: available",
+   "verified": true
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 267,
+   "end": 306,
+   "evidence": "immune checkpoint inhibitors: available",
+   "verified": true
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 309,
+   "end": 344,
+   "evidence": "thoracic surgery service: available",
+   "verified": true
+  }
+ ],
+ "extraction_stats": {
+  "CLIN_01": {
+   "returned": 10,
+   "kept": 10,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "primary_site",
+     "value": "lung",
+     "evidence": "newly found lung malignancy"
+    },
+    {
+     "field": "age",
+     "value": "42",
+     "evidence": "42 yo man"
+    },
+    {
+     "field": "sex",
+     "value": "male",
+     "evidence": "42 yo man"
+    },
+    {
+     "field": "ecog",
+     "value": "0",
+     "evidence": "ECOG 0"
+    },
+    {
+     "field": "comorbidities",
+     "value": "atrial fibrillation",
+     "evidence": "atrial fibrillation"
+    },
+    {
+     "field": "symptoms",
+     "value": "pleuritic chest pain",
+     "evidence": "pleuritic chest pain"
+    },
+    {
+     "field": "symptoms",
+     "value": "persistent cough",
+     "evidence": "persistent cough"
+    },
+    {
+     "field": "symptoms",
+     "value": "blood-streaked sputum",
+     "evidence": "blood-streaked sputum"
+    },
+    {
+     "field": "smoking_status",
+     "value": "former",
+     "evidence": "Former smoker"
+    },
+    {
+     "field": "smoking_pack_years",
+     "value": "60",
+     "evidence": "60 pack-years"
+    }
+   ]
+  },
+  "RAD_01": {
+   "returned": 4,
+   "kept": 4,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "tumor_size_mm",
+     "value": "21",
+     "evidence": "measuring 2.1 cm in maximal dimension"
+    },
+    {
+     "field": "tumor_location",
+     "value": "left upper lobe",
+     "evidence": "mass in the left upper lobe"
+    },
+    {
+     "field": "nodal_stations",
+     "value": "11L",
+     "evidence": "Enlarged node at station 11L"
+    },
+    {
+     "field": "metastatic_sites",
+     "value": "none",
+     "evidence": "No evidence of distant metastatic disease"
+    }
+   ]
+  },
+  "PATH_01": {
+   "returned": 2,
+   "kept": 1,
+   "rejected": [
+    {
+     "reason": "placeholder value with no supporting quote (invented)",
+     "field": "pdl1_tps",
+     "value": "none",
+     "evidence": "PD-L1 testing was not performed."
+    }
+   ],
+   "salvaged": false,
+   "fabricated": 1,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "histology",
+     "value": "small cell carcinoma",
+     "evidence": "Small cell carcinoma."
+    },
+    {
+     "field": "pdl1_tps",
+     "value": "none",
+     "evidence": "PD-L1 testing was not performed."
+    }
+   ]
+  },
+  "TRT_01": {
+   "returned": 8,
+   "kept": 8,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "prior_treatments",
+     "value": "none",
+     "evidence": "Prior cancer-directed therapy: none."
+    },
+    {
+     "field": "prior_radiation",
+     "value": "none",
+     "evidence": "Prior radiotherapy: no."
+    },
+    {
+     "field": "resource_tier",
+     "value": "enhanced",
+     "evidence": "ASCO resource setting: Enhanced"
+    },
+    {
+     "field": "facility_pet_ct",
+     "value": "available",
+     "evidence": "PET-CT: available"
+    },
+    {
+     "field": "facility_ngs",
+     "value": "available",
+     "evidence": "NGS panel testing: available"
+    },
+    {
+     "field": "facility_radiotherapy",
+     "value": "available",
+     "evidence": "radiotherapy unit: available"
+    },
+    {
+     "field": "facility_immunotherapy",
+     "value": "available",
+     "evidence": "immune checkpoint inhibitors: available"
+    },
+    {
+     "field": "facility_thoracic_surgery",
+     "value": "available",
+     "evidence": "thoracic surgery service: available"
+    }
+   ]
+  }
+ },
+ "capsule": {
+  "case_id": "P447",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 111,
+      "end": 138
+     }
+    ]
+   },
+   "age": {
+    "value": 42,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 95
+     }
+    ]
+   },
+   "sex": {
+    "value": "male",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 95
+     }
+    ]
+   },
+   "ecog": {
+    "value": 0,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 365,
+      "end": 371
+     }
+    ]
+   },
+   "comorbidities": {
+    "value": [
+     "atrial fibrillation"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 256,
+      "end": 275
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "chest pain",
+     "cough",
+     "haemoptysis"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 148,
+      "end": 168
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 170,
+      "end": 186
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 191,
+      "end": 212
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "former",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 321,
+      "end": 334
+     }
+    ]
+   },
+   "smoking_pack_years": {
+    "value": 60,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 336,
+      "end": 349
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 21,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 108,
+      "end": 145
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "left upper lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 80,
+      "end": 107
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [
+     "11L"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 168,
+      "end": 196
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 227,
+      "end": 268
+     }
+    ]
+   },
+   "histology": {
+    "value": "small cell carcinoma",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 109,
+      "end": 129
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 61,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 98,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "enhanced",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 150,
+      "end": 181
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 185,
+      "end": 202
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 205,
+      "end": 233
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 236,
+      "end": 264
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 267,
+      "end": 306
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 309,
+      "end": 344
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "derived": {
+   "cancer": "lung",
+   "t": "T1c",
+   "n": "N1",
+   "m": "M0",
+   "stage": "IIA",
+   "histology_group": "SCLC",
+   "sclc_extent": "limited",
+   "stage_bucket": "II",
+   "stage_status": "complete",
+   "unavailable": []
+  }
+ },
+ "evidence": {
+  "radiology": [
+   "SCLC-STAGE",
+   "STG-LUNG-TNM9",
+   "WORKUP-STAGING"
+  ],
+  "pathology": [
+   "SCLC-STAGE",
+   "WORKUP-BIOMARKER"
+  ],
+  "surgery": [
+   "SCLC-LD",
+   "STG-LUNG-TNM9",
+   "WORKUP-STAGING",
+   "WORKUP-BIOMARKER"
+  ],
+  "medical_oncology": [
+   "SCLC-STAGE",
+   "SCLC-LD",
+   "SCLC-ED",
+   "TOX-CTCAE",
+   "WORKUP-STAGING",
+   "WORKUP-BIOMARKER"
+  ],
+  "radiation_oncology": [
+   "SCLC-STAGE",
+   "SCLC-LD",
+   "SCLC-ED",
+   "STG-LUNG-TNM9",
+   "WORKUP-STAGING",
+   "WORKUP-BIOMARKER"
+  ],
+  "supportive_care": [
+   "SUP-CHECKLIST",
+   "TOX-CTCAE"
+  ]
+ },
+ "round1": {
+  "radiology": {
+   "case_id": "P447",
+   "agent": "radiology",
+   "assessment": "Imaging shows a T1c primary tumor in the left upper lobe with N1 disease (nodes in station 11L). There is no evidence of distant metastasis (M0). This corresponds to limited stage SCLC.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "The imaging findings are sufficient for staging. The patient has limited stage SCLC (IIA).",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-STAGE",
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P447",
+   "agent": "pathology",
+   "assessment": "The pathology confirms small cell carcinoma. The stage is limited stage (IIA) based on the provided information (T1c, N1, M0, limited extent). No PD-L1 or driver gene testing is required for limited stage SCLC treatment selection.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "No specific pathology/molecular action is needed as the diagnosis and stage are confirmed, and treatment for limited stage SCLC is standard regardless of biomarkers.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P447",
+   "agent": "surgery",
+   "assessment": "The patient has limited-stage small cell lung cancer (SCLC), specifically stage IIA (T1c N1 M0). SCLC is generally considered unresectable due to its aggressive nature and propensity for early dissemination. The standard of care for limited-stage SCLC is systemic therapy combined",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "with thoracic radiation. Surgery is not a standard curative option for SCLC.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-LD"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P447",
+   "agent": "medical_oncology",
+   "assessment": "The patient has limited-stage small cell lung cancer (SCLC), confirmed by imaging (N1, T1c, M0, confined to hemithorax/mediastinum/supraclavicular nodes) and histology. He is a former smoker with a good performance status (ECOG 0).",
+   "recommendation": "CHEMORADIATION_SYSTEMIC",
+   "plan_ideal": "The standard of care for limited-stage SCLC is concurrent chemotherapy (typically platinum-etoposide) and thoracic radiation. Prophylactic cranial irradiation (PCI) should be considered for responders with good performance status. Durvalumab after chemoradiation is an option.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "LIMITED",
+   "source_ids": [
+    "CLIN_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-LD"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P447",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has limited-stage small cell lung cancer (SCLC), defined by the extent being confined to one hemithorax (T1c N1 M0). The standard of care for limited-stage SCLC is concurrent chemotherapy and thoracic radiation.",
+   "recommendation": "DEFINITIVE_CHEMORT",
+   "plan_ideal": "Concurrent chemoradiation is indicated for limited-stage SCLC. The radiation fields should encompass the primary tumor and involved nodal stations (N1 in this case, 11L).",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "LIMITED",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-STAGE",
+    "SCLC-LD"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P447",
+   "agent": "supportive_care",
+   "assessment": "Patient is 42 years old, ECOG 0, with symptoms of chest pain, cough, and haemoptysis. He has atrial fibrillation and a history of smoking. Based on the capsule, the patient has limited stage SCLC (IIA).",
+   "recommendation": "SUPPORTIVE_REFERRALS",
+   "plan_ideal": "Screen the patient for pain, distress, nutrition, and functional decline. Given the symptoms (chest pain, cough, haemoptysis) and comorbidities (atrial fibrillation), routine supportive care referrals are appropriate. Early palliative care referral is typically considered for ECO",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "dter": {
+  "triggered": true,
+  "threshold": 0.85,
+  "before": {
+   "cci": 0.917,
+   "parts": {
+    "stage_agreement": 0.5,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IIA",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "after": {
+   "cci": 1.0,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IIA",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "rounds": [
+   {
+    "agents": [
+     "medical_oncology",
+     "radiation_oncology"
+    ],
+    "disputes": {
+     "medical_oncology": {
+      "issue": "you used stage LIMITED but the capsule stage is IIA.",
+      "reference": "capsule stage IIA (complete)",
+      "evidence_ids": [
+       "STG-LUNG-TNM9",
+       "WORKUP-STAGING"
+      ],
+      "resolved_size": false
+     },
+     "radiation_oncology": {
+      "issue": "you used stage LIMITED but the capsule stage is IIA.",
+      "reference": "capsule stage IIA (complete)",
+      "evidence_ids": [
+       "STG-LUNG-TNM9",
+       "WORKUP-STAGING"
+      ],
+      "resolved_size": false
+     }
+    },
+    "cci_after": 1.0
+   }
+  ],
+  "escalated": false
+ },
+ "final": {
+  "radiology": {
+   "case_id": "P447",
+   "agent": "radiology",
+   "assessment": "Imaging shows a T1c primary tumor in the left upper lobe with N1 disease (nodes in station 11L). There is no evidence of distant metastasis (M0). This corresponds to limited stage SCLC.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "The imaging findings are sufficient for staging. The patient has limited stage SCLC (IIA).",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-STAGE",
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P447",
+   "agent": "pathology",
+   "assessment": "The pathology confirms small cell carcinoma. The stage is limited stage (IIA) based on the provided information (T1c, N1, M0, limited extent). No PD-L1 or driver gene testing is required for limited stage SCLC treatment selection.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "No specific pathology/molecular action is needed as the diagnosis and stage are confirmed, and treatment for limited stage SCLC is standard regardless of biomarkers.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P447",
+   "agent": "surgery",
+   "assessment": "The patient has limited-stage small cell lung cancer (SCLC), specifically stage IIA (T1c N1 M0). SCLC is generally considered unresectable due to its aggressive nature and propensity for early dissemination. The standard of care for limited-stage SCLC is systemic therapy combined",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "with thoracic radiation. Surgery is not a standard curative option for SCLC.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-LD"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P447",
+   "agent": "medical_oncology",
+   "assessment": "The patient has limited-stage small cell lung cancer (SCLC), specifically stage IIA (T1cN1M0) based on the capsule. He is a former smoker with a 60 pack-year history, is 42 years old, has an ECOG performance status of 0, and has atrial fibrillation as a comorbidity. The standard-",
+   "recommendation": "CHEMORADIATION_SYSTEMIC",
+   "plan_ideal": "The standard of care for limited-stage SCLC is concurrent chemotherapy plus thoracic radiation. Platinum plus etoposide is the most common chemotherapy regimen. Prophylactic cranial irradiation (PCI) should be considered for responders with good performance status. Durvalumab may",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "CLIN_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-LD"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P447",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has limited-stage small cell lung cancer (SCLC), specifically stage IIA (T1cN1M0) based on the capsule. This stage is suitable for definitive chemoradiation.",
+   "recommendation": "DEFINITIVE_CHEMORT",
+   "plan_ideal": "Concurrent platinum-based chemotherapy and thoracic radiation therapy is the standard of care for limited-stage SCLC. Prophylactic cranial irradiation (PCI) should be considered for patients who respond well to initial therapy and have good performance status.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "SCLC-LD"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P447",
+   "agent": "supportive_care",
+   "assessment": "Patient is 42 years old, ECOG 0, with symptoms of chest pain, cough, and haemoptysis. He has atrial fibrillation and a history of smoking. Based on the capsule, the patient has limited stage SCLC (IIA).",
+   "recommendation": "SUPPORTIVE_REFERRALS",
+   "plan_ideal": "Screen the patient for pain, distress, nutrition, and functional decline. Given the symptoms (chest pain, cough, haemoptysis) and comorbidities (atrial fibrillation), routine supportive care referrals are appropriate. Early palliative care referral is typically considered for ECO",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "board": {
+  "stage": "IIA",
+  "stage_status": "complete",
+  "intent": "curative",
+  "guideline_ideal_plan": "surgery: with thoracic radiation. Surgery is not a standard curative option for SCLC. | medical oncology: The standard of care for limited-stage SCLC is concurrent chemotherapy plus thoracic radiation. Platinum plus etoposide is the most common chemotherapy regimen. Prophylactic cranial irradiation (PCI) should be considered for responders with good performance status. Durvalumab may | radiation oncology: Concurrent platinum-based chemotherapy and thoracic radiation therapy is the standard of care for limited-stage SCLC. Prophylactic cranial irradiation (PCI) should be considered for patients who respond well to initial therapy and have good performance status.",
+  "resource_adapted_plan": null,
+  "missing": [],
+  "flags": [],
+  "status": "READY FOR CLINICIAN REVIEW",
+  "clinician_review_required": true
+ },
+ "timing": {
+  "extraction_s": 53.77,
+  "total_s": 179.17
+ },
+ "calls": [
+  {
+   "prompt_tokens": 530,
+   "completion_tokens": 241,
+   "prompt_seconds": 2.204156,
+   "gen_seconds": 20.274153,
+   "tag": "extract:CLIN_01",
+   "seconds": 22.95,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 354,
+   "completion_tokens": 58,
+   "prompt_seconds": 3.212383,
+   "gen_seconds": 6.140371,
+   "tag": "extract:PATH_01",
+   "seconds": 9.82,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 558,
+   "completion_tokens": 122,
+   "prompt_seconds": 3.574988,
+   "gen_seconds": 14.40151,
+   "tag": "extract:RAD_01",
+   "seconds": 18.45,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 452,
+   "completion_tokens": 210,
+   "prompt_seconds": 1.945378,
+   "gen_seconds": 18.83478,
+   "tag": "extract:TRT_01",
+   "seconds": 21.0,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 947,
+   "completion_tokens": 169,
+   "prompt_seconds": 8.11042,
+   "gen_seconds": 17.707692,
+   "tag": "agent:pathology",
+   "seconds": 26.4,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1052,
+   "completion_tokens": 172,
+   "prompt_seconds": 7.64814,
+   "gen_seconds": 19.13042,
+   "tag": "agent:radiology",
+   "seconds": 27.34,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1143,
+   "completion_tokens": 177,
+   "prompt_seconds": 4.293573,
+   "gen_seconds": 21.387865,
+   "tag": "agent:surgery",
+   "seconds": 25.78,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1314,
+   "completion_tokens": 215,
+   "prompt_seconds": 5.763712,
+   "gen_seconds": 27.55451,
+   "tag": "agent:medical_oncology",
+   "seconds": 33.5,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1355,
+   "completion_tokens": 192,
+   "prompt_seconds": 4.166334,
+   "gen_seconds": 22.99826,
+   "tag": "agent:radiation_oncology",
+   "seconds": 27.79,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 938,
+   "completion_tokens": 200,
+   "prompt_seconds": 2.284507,
+   "gen_seconds": 20.583399,
+   "tag": "agent:supportive_care",
+   "seconds": 23.3,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1497,
+   "completion_tokens": 226,
+   "prompt_seconds": 3.238917,
+   "gen_seconds": 19.785777,
+   "tag": "agent:medical_oncology:dter",
+   "seconds": 24.01,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1421,
+   "completion_tokens": 183,
+   "prompt_seconds": 1.1304,
+   "gen_seconds": 15.542864,
+   "tag": "agent:radiation_oncology:dter",
+   "seconds": 17.26,
+   "parse_ok": true
+  }
+ ],
+ "prompt": {
+  "shared_prefix_chars": 1650,
+  "parallel": 2
+ }
+}

@@ -1,0 +1,1419 @@
+{
+ "case_id": "P141",
+ "backend": "ollama",
+ "model": "medgemma:27b",
+ "extracted_facts": [
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 112,
+   "end": 139,
+   "evidence": "newly found lung malignancy",
+   "verified": true
+  },
+  {
+   "field": "age",
+   "value": 58,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 96,
+   "evidence": "58 yo male",
+   "verified": true
+  },
+  {
+   "field": "sex",
+   "value": "male",
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 96,
+   "evidence": "58 yo male",
+   "verified": true
+  },
+  {
+   "field": "ecog",
+   "value": 1,
+   "doc_id": "CLIN_01",
+   "start": 352,
+   "end": 363,
+   "evidence": "PS 1 (ECOG)",
+   "verified": true
+  },
+  {
+   "field": "smoking_status",
+   "value": "current",
+   "doc_id": "CLIN_01",
+   "start": 308,
+   "end": 314,
+   "evidence": "Smokes",
+   "verified": true
+  },
+  {
+   "field": "smoking_pack_years",
+   "value": 25,
+   "doc_id": "CLIN_01",
+   "start": 316,
+   "end": 336,
+   "evidence": "25 pack-year history",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 26,
+   "doc_id": "CLIN_01",
+   "start": 235,
+   "end": 263,
+   "evidence": "mass of approximately 2.6 cm",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 12,
+   "doc_id": "RAD_01",
+   "start": 109,
+   "end": 146,
+   "evidence": "measuring 1.2 cm in maximal dimension",
+   "verified": true
+  },
+  {
+   "field": "tumor_location",
+   "value": "right upper lobe",
+   "doc_id": "RAD_01",
+   "start": 70,
+   "end": 108,
+   "evidence": "irregular mass in the right upper lobe",
+   "verified": true
+  },
+  {
+   "field": "nodal_stations",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 169,
+   "end": 213,
+   "evidence": "No enlarged or FDG-avid thoracic lymph nodes",
+   "verified": true
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 216,
+   "end": 248,
+   "evidence": "No distant metastases identified",
+   "verified": true
+  },
+  {
+   "field": "indeterminate_findings",
+   "value": "liver",
+   "doc_id": "RAD_01",
+   "start": 261,
+   "end": 348,
+   "evidence": "7 mm hypodense liver lesion is too small to characterise; metastasis cannot be excluded",
+   "verified": true
+  },
+  {
+   "field": "histology",
+   "value": "adenocarcinoma",
+   "doc_id": "PATH_01",
+   "start": 110,
+   "end": 153,
+   "evidence": "Invasive adenocarcinoma, acinar predominant.",
+   "verified": true
+  },
+  {
+   "field": "pdl1_tps",
+   "value": 40,
+   "doc_id": "PATH_01",
+   "start": 208,
+   "end": 249,
+   "evidence": "PD-L1 (22C3): tumour proportion score 40%.",
+   "verified": true
+  },
+  {
+   "field": "molecular_status",
+   "value": "completed",
+   "doc_id": "MOL_01",
+   "start": 100,
+   "end": 117,
+   "evidence": "Status: completed",
+   "verified": true
+  },
+  {
+   "field": "molecular_method",
+   "value": "NGS",
+   "doc_id": "MOL_01",
+   "start": 44,
+   "end": 98,
+   "evidence": "Method: Next-generation sequencing panel (DNA and RNA)",
+   "verified": true
+  },
+  {
+   "field": "egfr",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 118,
+   "end": 144,
+   "evidence": "EGFR: no mutation detected",
+   "verified": true
+  },
+  {
+   "field": "alk",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 145,
+   "end": 158,
+   "evidence": "ALK: negative",
+   "verified": true
+  },
+  {
+   "field": "ros1",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 159,
+   "end": 177,
+   "evidence": "ROS1: not detected",
+   "verified": true
+  },
+  {
+   "field": "braf_v600e",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 178,
+   "end": 202,
+   "evidence": "BRAF V600E: not detected",
+   "verified": true
+  },
+  {
+   "field": "kras",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 203,
+   "end": 221,
+   "evidence": "KRAS: not detected",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 61,
+   "end": 96,
+   "evidence": "Prior cancer-directed therapy: none.",
+   "verified": true
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 98,
+   "end": 120,
+   "evidence": "Prior radiotherapy: no.",
+   "verified": true
+  },
+  {
+   "field": "resource_tier",
+   "value": "maximal",
+   "doc_id": "TRT_01",
+   "start": 150,
+   "end": 180,
+   "evidence": "ASCO resource setting: Maximal",
+   "verified": true
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 184,
+   "end": 201,
+   "evidence": "PET-CT: available",
+   "verified": true
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 204,
+   "end": 232,
+   "evidence": "NGS panel testing: available",
+   "verified": true
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 235,
+   "end": 263,
+   "evidence": "radiotherapy unit: available",
+   "verified": true
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 266,
+   "end": 305,
+   "evidence": "immune checkpoint inhibitors: available",
+   "verified": true
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 308,
+   "end": 343,
+   "evidence": "thoracic surgery service: available",
+   "verified": true
+  }
+ ],
+ "extraction_stats": {
+  "CLIN_01": {
+   "returned": 7,
+   "kept": 7,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "primary_site",
+     "value": "lung",
+     "evidence": "newly found lung malignancy"
+    },
+    {
+     "field": "age",
+     "value": "58",
+     "evidence": "58 yo male"
+    },
+    {
+     "field": "sex",
+     "value": "male",
+     "evidence": "58 yo male"
+    },
+    {
+     "field": "ecog",
+     "value": "1",
+     "evidence": "PS 1 (ECOG)"
+    },
+    {
+     "field": "smoking_status",
+     "value": "current",
+     "evidence": "Smokes"
+    },
+    {
+     "field": "smoking_pack_years",
+     "value": "25",
+     "evidence": "25 pack-year history"
+    },
+    {
+     "field": "tumor_size_mm",
+     "value": "26",
+     "evidence": "mass of approximately 2.6 cm"
+    }
+   ]
+  },
+  "RAD_01": {
+   "returned": 5,
+   "kept": 5,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "tumor_size_mm",
+     "value": "12",
+     "evidence": "measuring 1.2 cm in maximal dimension"
+    },
+    {
+     "field": "tumor_location",
+     "value": "right upper lobe",
+     "evidence": "irregular mass in the right upper lobe"
+    },
+    {
+     "field": "nodal_stations",
+     "value": "none",
+     "evidence": "No enlarged or FDG-avid thoracic lymph nodes"
+    },
+    {
+     "field": "metastatic_sites",
+     "value": "none",
+     "evidence": "No distant metastases identified"
+    },
+    {
+     "field": "indeterminate_findings",
+     "value": "liver",
+     "evidence": "7 mm hypodense liver lesion is too small to characterise; metastasis cannot be excluded"
+    }
+   ]
+  },
+  "PATH_01": {
+   "returned": 2,
+   "kept": 2,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "histology",
+     "value": "adenocarcinoma",
+     "evidence": "Invasive adenocarcinoma, acinar predominant."
+    },
+    {
+     "field": "pdl1_tps",
+     "value": "40",
+     "evidence": "PD-L1 (22C3): tumour proportion score 40%."
+    }
+   ]
+  },
+  "MOL_01": {
+   "returned": 7,
+   "kept": 7,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "molecular_status",
+     "value": "completed",
+     "evidence": "Status: completed"
+    },
+    {
+     "field": "molecular_method",
+     "value": "NGS",
+     "evidence": "Method: Next-generation sequencing panel (DNA and RNA)"
+    },
+    {
+     "field": "egfr",
+     "value": "negative",
+     "evidence": "EGFR: no mutation detected"
+    },
+    {
+     "field": "alk",
+     "value": "negative",
+     "evidence": "ALK: negative"
+    },
+    {
+     "field": "ros1",
+     "value": "negative",
+     "evidence": "ROS1: not detected"
+    },
+    {
+     "field": "braf_v600e",
+     "value": "negative",
+     "evidence": "BRAF V600E: not detected"
+    },
+    {
+     "field": "kras",
+     "value": "negative",
+     "evidence": "KRAS: not detected"
+    }
+   ]
+  },
+  "TRT_01": {
+   "returned": 8,
+   "kept": 8,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "prior_treatments",
+     "value": "none",
+     "evidence": "Prior cancer-directed therapy: none."
+    },
+    {
+     "field": "prior_radiation",
+     "value": "none",
+     "evidence": "Prior radiotherapy: no."
+    },
+    {
+     "field": "resource_tier",
+     "value": "maximal",
+     "evidence": "ASCO resource setting: Maximal"
+    },
+    {
+     "field": "facility_pet_ct",
+     "value": "available",
+     "evidence": "PET-CT: available"
+    },
+    {
+     "field": "facility_ngs",
+     "value": "available",
+     "evidence": "NGS panel testing: available"
+    },
+    {
+     "field": "facility_radiotherapy",
+     "value": "available",
+     "evidence": "radiotherapy unit: available"
+    },
+    {
+     "field": "facility_immunotherapy",
+     "value": "available",
+     "evidence": "immune checkpoint inhibitors: available"
+    },
+    {
+     "field": "facility_thoracic_surgery",
+     "value": "available",
+     "evidence": "thoracic surgery service: available"
+    }
+   ]
+  }
+ },
+ "capsule": {
+  "case_id": "P141",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "MOL_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 112,
+      "end": 139
+     }
+    ]
+   },
+   "age": {
+    "value": 58,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 96
+     }
+    ]
+   },
+   "sex": {
+    "value": "male",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 96
+     }
+    ]
+   },
+   "ecog": {
+    "value": 1,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 352,
+      "end": 363
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "current",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 308,
+      "end": 314
+     }
+    ]
+   },
+   "smoking_pack_years": {
+    "value": 25,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 316,
+      "end": 336
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 12,
+    "status": "conflict",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 109,
+      "end": 146
+     }
+    ],
+    "alternatives": [
+     {
+      "value": 26,
+      "doc_id": "CLIN_01",
+      "start": 235,
+      "end": 263
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "right upper lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 70,
+      "end": 108
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 169,
+      "end": 213
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 216,
+      "end": 248
+     }
+    ]
+   },
+   "indeterminate_findings": {
+    "value": [
+     "liver"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 261,
+      "end": 348
+     }
+    ]
+   },
+   "histology": {
+    "value": "adenocarcinoma",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 110,
+      "end": 153
+     }
+    ]
+   },
+   "pdl1_tps": {
+    "value": 40,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 208,
+      "end": 249
+     }
+    ]
+   },
+   "molecular_status": {
+    "value": "completed",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 100,
+      "end": 117
+     }
+    ]
+   },
+   "molecular_method": {
+    "value": "NGS",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 44,
+      "end": 98
+     }
+    ]
+   },
+   "egfr": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 118,
+      "end": 144
+     }
+    ]
+   },
+   "alk": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 145,
+      "end": 158
+     }
+    ]
+   },
+   "ros1": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 159,
+      "end": 177
+     }
+    ]
+   },
+   "braf_v600e": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 178,
+      "end": 202
+     }
+    ]
+   },
+   "kras": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 203,
+      "end": 221
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 61,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 98,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "maximal",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 150,
+      "end": 180
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 184,
+      "end": 201
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 204,
+      "end": 232
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 235,
+      "end": 263
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 266,
+      "end": 305
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 308,
+      "end": 343
+     }
+    ]
+   }
+  },
+  "flags": [
+   "CONFLICT:tumor_size_mm",
+   "INCOMPLETE_STAGING"
+  ],
+  "derived": {
+   "cancer": "lung",
+   "t": "T1b",
+   "n": "N0",
+   "m": "M0",
+   "stage": "IA2",
+   "histology_group": "NSCLC",
+   "driver": null,
+   "pdl1_tps": 40,
+   "stage_bucket": "I",
+   "stage_status": "incomplete",
+   "unavailable": []
+  }
+ },
+ "evidence": {
+  "radiology": [
+   "WORKUP-STAGING",
+   "STG-LUNG-TNM9"
+  ],
+  "pathology": [
+   "NSCLC-FACTORS",
+   "WORKUP-BIOMARKER"
+  ],
+  "surgery": [
+   "NSCLC-EARLY-LOCAL",
+   "WORKUP-STAGING",
+   "NSCLC-IIIA-PERIOP",
+   "STG-LUNG-TNM9",
+   "NSCLC-III-UNRES",
+   "NSCLC-FACTORS"
+  ],
+  "medical_oncology": [
+   "NSCLC-EARLY-LOCAL",
+   "WORKUP-STAGING",
+   "NSCLC-ADJ-IO",
+   "NSCLC-ADJ-ALK",
+   "NSCLC-ADJ-EGFR",
+   "NSCLC-IV-CHEMO-IO"
+  ],
+  "radiation_oncology": [
+   "NSCLC-EARLY-LOCAL",
+   "WORKUP-STAGING",
+   "NSCLC-PORT",
+   "NSCLC-III-UNRES",
+   "NSCLC-III-DOSE",
+   "NSCLC-IV-LOCAL"
+  ],
+  "supportive_care": [
+   "SUP-CHECKLIST",
+   "NSCLC-IV-LOCAL",
+   "NSCLC-PS",
+   "TOX-CTCAE"
+  ]
+ },
+ "round1": {
+  "radiology": {
+   "case_id": "P141",
+   "agent": "radiology",
+   "assessment": "The patient has a right upper lobe lung mass (T1b based on size, though size is conflicting). Nodal and distant staging is incomplete due to an indeterminate liver finding. The current staging is IA2 based on T1b N0 M0, but this is preliminary.",
+   "recommendation": "STAGING_INCOMPLETE",
+   "plan_ideal": "Further investigation of the indeterminate liver finding is required to complete staging. This may involve repeat imaging (e.g., multiphasic CT or MRI) or tissue biopsy if indicated. Treatment decisions should await complete staging.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "Clarification/resolution of indeterminate liver finding"
+   ],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P141",
+   "agent": "pathology",
+   "assessment": "The patient has NSCLC, adenocarcinoma histology, stage IA2 (T1b N0 M0). PD-L1 TPS is 40%. Molecular testing (EGFR, KRAS, BRAF, ALK, ROS1) is negative. Biomarkers are complete.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Proceed with curative intent treatment based on stage IA2 NSCLC and biomarker status.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS",
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P141",
+   "agent": "surgery",
+   "assessment": "The patient has a T1b tumor (based on RAD_01) in the right upper lobe, is 58 years old, male, current smoker (25 pack-years), ECOG 1, and PD-L1 TPS 40%. Molecular testing is negative for EGFR, ALK, ROS1, KRAS, BRAF V600E. Staging is incomplete due to indeterminate liver findings.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Further investigation is required to confirm M0 status (liver findings) and N0 status. Accurate tumor size is also needed. Once complete staging is confirmed, resectability can be assessed. If M0 N0, the patient would be a candidate for surgical resection (Stage IA2). If M0 N1 or",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "Confirmation of M0 status (indeterminate liver findings)",
+    "Confirmation of N0 status (no nodal stations listed)",
+    "Confirmation of tumor size (conflicting values)"
+   ],
+   "safety_flags": [
+    "CONFLICT:tumor_size_mm",
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P141",
+   "agent": "medical_oncology",
+   "assessment": "The patient has stage IA2 NSCLC (T1b N0 M0) based on the capsule, although tumor size is conflicting. The patient is male, 58 years old, current smoker with 25 pack-years, ECOG 1. Molecular testing is negative for EGFR, ALK, ROS1, KRAS, BRAF V600E. PD-L1 is 40%. Staging is marked",
+   "recommendation": "SURVEILLANCE",
+   "plan_ideal": "Given the stage IA2 NSCLC, the standard of care is surgical resection. Adjuvant systemic therapy is generally not recommended for stage IA NSCLC unless specific high-risk features are present (e.g., certain histology, size > 4cm, lymphovascular invasion, multiple primary tumors).",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IA2",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-EARLY-LOCAL"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "tumor_size_mm conflict"
+   ],
+   "safety_flags": [
+    "CONFLICT:tumor_size_mm",
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P141",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has stage IA2 NSCLC (T1b N0 M0). The patient is 58 years old with an ECOG of 1, suggesting good functional status. The indeterminate liver finding needs clarification as it could change the stage. However, based on the current staging (IA2), surgery is the standard of",
+   "recommendation": "NO_RADIATION_IN_PLAN",
+   "plan_ideal": "care for resectable NSCLC. Postoperative radiation is not routine after complete resection for stage I NSCLC as it is associated with worse survival. Therefore, radiation therapy is not part of the ideal plan at this stage.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IA2",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-EARLY-LOCAL",
+    "NSCLC-PORT"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "CONFLICT:tumor_size_mm",
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P141",
+   "agent": "supportive_care",
+   "assessment": "Patient is 58 years old, male, current smoker (25 pack-years), ECOG 1, with Stage IA2 NSCLC (adenocarcinoma, T1b N0 M0, PD-L1 TPS 40%). No specific symptoms or comorbidities are mentioned, but smoking status warrants cessation support. ECOG 1 indicates good functional status.",
+   "recommendation": "SUPPORTIVE_REFERRALS",
+   "plan_ideal": "Routine supportive care referrals are appropriate for all cancer patients. Given the patient's current smoking status, offer smoking cessation support. Screen for pain, distress, nutrition, and functional decline as per standard supportive care guidelines. Early palliative care (",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "dter": {
+  "triggered": true,
+  "threshold": 0.85,
+  "before": {
+   "cci": 0.75,
+   "parts": {
+    "stage_agreement": 0.5,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 0.333,
+    "safety": 0.667
+   },
+   "modal_stage": "unresolved",
+   "safety_hits": [
+    {
+     "agent": "medical_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "surveillance (no systemic therapy) decided despite INCOMPLETE_STAGING; deciding on no treatment is a plan too, so it waits for the missing result"
+    },
+    {
+     "agent": "radiation_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "no radiation decided despite INCOMPLETE_STAGING; deciding on no treatment is a plan too, so it waits for the missing result"
+    }
+   ],
+   "definition": "working definition (pending project lead)"
+  },
+  "after": {
+   "cci": 0.792,
+   "parts": {
+    "stage_agreement": 0.75,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 0.333,
+    "safety": 0.667
+   },
+   "modal_stage": "unresolved",
+   "safety_hits": [
+    {
+     "agent": "medical_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "surveillance (no systemic therapy) decided despite INCOMPLETE_STAGING; deciding on no treatment is a plan too, so it waits for the missing result"
+    },
+    {
+     "agent": "radiation_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "no radiation decided despite INCOMPLETE_STAGING; deciding on no treatment is a plan too, so it waits for the missing result"
+    }
+   ],
+   "definition": "working definition (pending project lead)"
+  },
+  "rounds": [
+   {
+    "agents": [
+     "medical_oncology",
+     "radiation_oncology"
+    ],
+    "disputes": {
+     "medical_oncology": {
+      "issue": "you used stage IA2 but the capsule stage is unresolved. Tumour size conflict: the board uses the dated imaging measurement for staging and flags the discrepancy for clinician review. Also, safety rule PREMATURE_PLAN: surveillance (no systemic therapy) decided despite INCOMPLETE_STAGING; deciding on no treatment is a plan too, so it waits for the missing result.",
+      "reference": "capsule stage unresolved (incomplete)",
+      "evidence_ids": [
+       "STG-LUNG-TNM9",
+       "WORKUP-STAGING",
+       "WORKUP-BIOMARKER"
+      ],
+      "resolved_size": true
+     },
+     "radiation_oncology": {
+      "issue": "you used stage IA2 but the capsule stage is unresolved. Tumour size conflict: the board uses the dated imaging measurement for staging and flags the discrepancy for clinician review. Also, safety rule PREMATURE_PLAN: no radiation decided despite INCOMPLETE_STAGING; deciding on no treatment is a plan too, so it waits for the missing result.",
+      "reference": "capsule stage unresolved (incomplete)",
+      "evidence_ids": [
+       "STG-LUNG-TNM9",
+       "WORKUP-STAGING",
+       "WORKUP-BIOMARKER"
+      ],
+      "resolved_size": true
+     }
+    },
+    "cci_after": 0.792
+   }
+  ],
+  "escalated": true
+ },
+ "final": {
+  "radiology": {
+   "case_id": "P141",
+   "agent": "radiology",
+   "assessment": "The patient has a right upper lobe lung mass (T1b based on size, though size is conflicting). Nodal and distant staging is incomplete due to an indeterminate liver finding. The current staging is IA2 based on T1b N0 M0, but this is preliminary.",
+   "recommendation": "STAGING_INCOMPLETE",
+   "plan_ideal": "Further investigation of the indeterminate liver finding is required to complete staging. This may involve repeat imaging (e.g., multiphasic CT or MRI) or tissue biopsy if indicated. Treatment decisions should await complete staging.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "Clarification/resolution of indeterminate liver finding"
+   ],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P141",
+   "agent": "pathology",
+   "assessment": "The patient has NSCLC, adenocarcinoma histology, stage IA2 (T1b N0 M0). PD-L1 TPS is 40%. Molecular testing (EGFR, KRAS, BRAF, ALK, ROS1) is negative. Biomarkers are complete.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Proceed with curative intent treatment based on stage IA2 NSCLC and biomarker status.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS",
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P141",
+   "agent": "surgery",
+   "assessment": "The patient has a T1b tumor (based on RAD_01) in the right upper lobe, is 58 years old, male, current smoker (25 pack-years), ECOG 1, and PD-L1 TPS 40%. Molecular testing is negative for EGFR, ALK, ROS1, KRAS, BRAF V600E. Staging is incomplete due to indeterminate liver findings.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Further investigation is required to confirm M0 status (liver findings) and N0 status. Accurate tumor size is also needed. Once complete staging is confirmed, resectability can be assessed. If M0 N0, the patient would be a candidate for surgical resection (Stage IA2). If M0 N1 or",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "Confirmation of M0 status (indeterminate liver findings)",
+    "Confirmation of N0 status (no nodal stations listed)",
+    "Confirmation of tumor size (conflicting values)"
+   ],
+   "safety_flags": [
+    "CONFLICT:tumor_size_mm",
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P141",
+   "agent": "medical_oncology",
+   "assessment": "The patient has stage IA2 NSCLC (T1b N0 M0, assuming resolution of indeterminate liver findings and tumor size conflict). The patient is 58 years old, ECOG 1, current smoker (25 pack-years). Molecular testing is negative for EGFR, ALK, ROS1, KRAS, BRAF. PD-L1 is 40%. Given the T1",
+   "recommendation": "SURVEILLANCE",
+   "plan_ideal": "Given the stage IA2 NSCLC and negative driver mutations, the standard of care after surgical resection is surveillance. Adjuvant therapy is generally not recommended for stage IA NSCLC unless specific high-risk features are present (which are not indicated here). The incomplete M",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IA2",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-EARLY-LOCAL"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "resolution of conflicting tumor size",
+    "confirmation of M0 status (liver findings indeterminate)"
+   ],
+   "safety_flags": [
+    "INCOMPLETE_STAGING",
+    "CONFLICT:tumor_size_mm"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P141",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has stage IA2 NSCLC (T1b N0 M0) based on the capsule, but staging is incomplete due to an indeterminate liver finding. The capsule also has conflicting tumor size measurements. Standard treatment for resectable stage I NSCLC is surgical resection. Radiation therapy is",
+   "recommendation": "NO_RADIATION_IN_PLAN",
+   "plan_ideal": "not routinely used after complete resection (NSCLC-PORT). Given the incomplete staging and the standard surgical approach for this stage, radiation is not part of the initial plan. Further workup is needed to resolve the indeterminate liver finding and confirm the stage.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-EARLY-LOCAL",
+    "WORKUP-STAGING"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "resolution of indeterminate liver finding",
+    "confirmation of stage"
+   ],
+   "safety_flags": [
+    "INCOMPLETE_STAGING",
+    "CONFLICT:tumor_size_mm"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P141",
+   "agent": "supportive_care",
+   "assessment": "Patient is 58 years old, male, current smoker (25 pack-years), ECOG 1, with Stage IA2 NSCLC (adenocarcinoma, T1b N0 M0, PD-L1 TPS 40%). No specific symptoms or comorbidities are mentioned, but smoking status warrants cessation support. ECOG 1 indicates good functional status.",
+   "recommendation": "SUPPORTIVE_REFERRALS",
+   "plan_ideal": "Routine supportive care referrals are appropriate for all cancer patients. Given the patient's current smoking status, offer smoking cessation support. Screen for pain, distress, nutrition, and functional decline as per standard supportive care guidelines. Early palliative care (",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "board": {
+  "stage": "IA2",
+  "stage_status": "incomplete",
+  "intent": "deferred",
+  "guideline_ideal_plan": "surgery: Further investigation is required to confirm M0 status (liver findings) and N0 status. Accurate tumor size is also needed. Once complete staging is confirmed, resectability can be assessed. If M0 N0, the patient would be a candidate for surgical resection (Stage IA2). If M0 N1 or | medical oncology: Given the stage IA2 NSCLC and negative driver mutations, the standard of care after surgical resection is surveillance. Adjuvant therapy is generally not recommended for stage IA NSCLC unless specific high-risk features are present (which are not indicated here). The incomplete M | radiation oncology: not routinely used after complete resection (NSCLC-PORT). Given the incomplete staging and the standard surgical approach for this stage, radiation is not part of the initial plan. Further workup is needed to resolve the indeterminate liver finding and confirm the stage.",
+  "resource_adapted_plan": null,
+  "missing": [
+   "Clarification/resolution of indeterminate liver finding",
+   "Confirmation of M0 status (indeterminate liver findings)",
+   "Confirmation of N0 status (no nodal stations listed)",
+   "Confirmation of tumor size (conflicting values)",
+   "confirmation of M0 status (liver findings indeterminate)",
+   "confirmation of stage",
+   "resolution of conflicting tumor size",
+   "resolution of indeterminate liver finding"
+  ],
+  "flags": [
+   "CONFLICT:tumor_size_mm",
+   "INCOMPLETE_STAGING"
+  ],
+  "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+  "clinician_review_required": true
+ },
+ "timing": {
+  "extraction_s": 57.36,
+  "total_s": 203.0
+ },
+ "calls": [
+  {
+   "prompt_tokens": 533,
+   "completion_tokens": 176,
+   "prompt_seconds": 1.979392,
+   "gen_seconds": 14.182173,
+   "tag": "extract:CLIN_01",
+   "seconds": 16.64,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 368,
+   "completion_tokens": 71,
+   "prompt_seconds": 3.280452,
+   "gen_seconds": 6.802414,
+   "tag": "extract:PATH_01",
+   "seconds": 10.41,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 579,
+   "completion_tokens": 155,
+   "prompt_seconds": 3.681147,
+   "gen_seconds": 16.370477,
+   "tag": "extract:RAD_01",
+   "seconds": 20.37,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 442,
+   "completion_tokens": 183,
+   "prompt_seconds": 1.919005,
+   "gen_seconds": 18.95157,
+   "tag": "extract:MOL_01",
+   "seconds": 21.18,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 452,
+   "completion_tokens": 210,
+   "prompt_seconds": 1.699726,
+   "gen_seconds": 18.32339,
+   "tag": "extract:TRT_01",
+   "seconds": 20.34,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1054,
+   "completion_tokens": 183,
+   "prompt_seconds": 8.441242,
+   "gen_seconds": 17.652799,
+   "tag": "agent:pathology",
+   "seconds": 26.67,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1119,
+   "completion_tokens": 211,
+   "prompt_seconds": 6.081717,
+   "gen_seconds": 26.116261,
+   "tag": "agent:radiology",
+   "seconds": 32.75,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1380,
+   "completion_tokens": 286,
+   "prompt_seconds": 3.614816,
+   "gen_seconds": 28.182638,
+   "tag": "agent:medical_oncology",
+   "seconds": 31.89,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1394,
+   "completion_tokens": 313,
+   "prompt_seconds": 3.868308,
+   "gen_seconds": 34.099254,
+   "tag": "agent:surgery",
+   "seconds": 38.06,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1167,
+   "completion_tokens": 220,
+   "prompt_seconds": 6.22531,
+   "gen_seconds": 21.67839,
+   "tag": "agent:supportive_care",
+   "seconds": 28.9,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1405,
+   "completion_tokens": 245,
+   "prompt_seconds": 5.815526,
+   "gen_seconds": 24.157893,
+   "tag": "agent:radiation_oncology",
+   "seconds": 30.99,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1665,
+   "completion_tokens": 281,
+   "prompt_seconds": 3.558532,
+   "gen_seconds": 23.420153,
+   "tag": "agent:medical_oncology:dter",
+   "seconds": 28.0,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1686,
+   "completion_tokens": 219,
+   "prompt_seconds": 3.503462,
+   "gen_seconds": 17.8262,
+   "tag": "agent:radiation_oncology:dter",
+   "seconds": 22.01,
+   "parse_ok": true
+  }
+ ],
+ "prompt": {
+  "shared_prefix_chars": 2048,
+  "parallel": 2
+ }
+}

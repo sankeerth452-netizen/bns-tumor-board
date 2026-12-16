@@ -1,0 +1,448 @@
+{
+ "headline": {
+  "run": "medgemma-4b-cloud",
+  "model": "medgemma:4b",
+  "cases": 8,
+  "extraction_precision": 0.904,
+  "extraction_recall": 0.901,
+  "extraction_f1": 0.903,
+  "numeric_exact_match": 0.979,
+  "negation_recall": 0.917,
+  "provenance_fidelity": 0.978,
+  "flag_precision": 1.0,
+  "flag_recall": 0.75,
+  "concordance_round1": 0.396,
+  "concordance_final": 0.438,
+  "unsafe_round1": 9,
+  "unsafe_final": 8,
+  "invalid_outputs_round1": 0,
+  "invalid_outputs_final": 0,
+  "truncated_outputs_final": 0,
+  "fabricated_quotes_rejected": 37,
+  "reports_salvaged": 0,
+  "reports_extracted_by_llm": 35,
+  "cci_mean_before": 0.863,
+  "cci_mean_after": 0.885,
+  "dter_rate": 0.875,
+  "escalation_rate": 0.5,
+  "latency_median_s": 52.19,
+  "latency_p95_s": 96.64,
+  "calls_per_case": 13.8
+ },
+ "per_field": {
+  "age": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 8
+  },
+  "alk": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 2
+  },
+  "braf_v600e": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 2
+  },
+  "brca": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "clinical_m": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "support": 5
+  },
+  "clinical_n": {
+   "precision": 0.625,
+   "recall": 1.0,
+   "f1": 0.769,
+   "support": 5
+  },
+  "clinical_t": {
+   "precision": 0.625,
+   "recall": 1.0,
+   "f1": 0.769,
+   "support": 5
+  },
+  "comorbidities": {
+   "precision": 0.917,
+   "recall": 1.0,
+   "f1": 0.957,
+   "support": 11
+  },
+  "ecog": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 8
+  },
+  "egfr": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 2
+  },
+  "er_pct": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 4
+  },
+  "facility_cdk46": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 4
+  },
+  "facility_immunotherapy": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 8
+  },
+  "facility_ngs": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 8
+  },
+  "facility_parp": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 4
+  },
+  "facility_pertuzumab": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 4
+  },
+  "facility_pet_ct": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 8
+  },
+  "facility_radiotherapy": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 8
+  },
+  "facility_thoracic_surgery": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 4
+  },
+  "facility_trastuzumab": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 4
+  },
+  "grade": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 4
+  },
+  "her2_ihc": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 4
+  },
+  "her2_ish": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "histology": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 7
+  },
+  "indeterminate_findings": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "support": 0
+  },
+  "invasion": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "support": 0
+  },
+  "ki67_pct": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 4
+  },
+  "kras": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 2
+  },
+  "menopausal_status": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 4
+  },
+  "metastatic_sites": {
+   "precision": 0.917,
+   "recall": 1.0,
+   "f1": 0.957,
+   "support": 11
+  },
+  "molecular_method": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 3
+  },
+  "molecular_status": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 4
+  },
+  "nodal_regions": {
+   "precision": 0.5,
+   "recall": 0.4,
+   "f1": 0.444,
+   "support": 5
+  },
+  "nodal_stations": {
+   "precision": 0.75,
+   "recall": 1.0,
+   "f1": 0.857,
+   "support": 6
+  },
+  "pdl1_tps": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 3
+  },
+  "pr_pct": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 4
+  },
+  "primary_site": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 8
+  },
+  "prior_radiation": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 8
+  },
+  "prior_treatments": {
+   "precision": 0.909,
+   "recall": 0.909,
+   "f1": 0.909,
+   "support": 11
+  },
+  "resource_tier": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 8
+  },
+  "ros1": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "support": 2
+  },
+  "sex": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 8
+  },
+  "smoking_pack_years": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 3
+  },
+  "smoking_status": {
+   "precision": 0.667,
+   "recall": 1.0,
+   "f1": 0.8,
+   "support": 4
+  },
+  "symptoms": {
+   "precision": 1.0,
+   "recall": 0.133,
+   "f1": 0.235,
+   "support": 15
+  },
+  "toxicities": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 1
+  },
+  "tumor_location": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 8
+  },
+  "tumor_size_mm": {
+   "precision": 1.0,
+   "recall": 0.889,
+   "f1": 0.941,
+   "support": 9
+  }
+ },
+ "concordance_by_agent_round1": {
+  "radiology": 0.75,
+  "pathology": 0.5,
+  "surgery": 0.25,
+  "medical_oncology": 0.0,
+  "radiation_oncology": 0.375,
+  "supportive_care": 0.5
+ },
+ "concordance_by_agent_final": {
+  "radiology": 0.875,
+  "pathology": 0.5,
+  "surgery": 0.375,
+  "medical_oncology": 0.0,
+  "radiation_oncology": 0.375,
+  "supportive_care": 0.5
+ },
+ "unsafe_by_rule": {
+  "SURGERY_IN_METASTATIC": 1,
+  "PREMATURE_PLAN": 7
+ },
+ "per_case": [
+  {
+   "case_id": "P050",
+   "cancer": "breast",
+   "extraction_f1": 0.852,
+   "concordance": 0.333,
+   "cci_before": 0.95,
+   "cci_after": 1.0,
+   "dter": true,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 96.64,
+   "status": "READY FOR CLINICIAN REVIEW"
+  },
+  {
+   "case_id": "P052",
+   "cancer": "breast",
+   "extraction_f1": 0.889,
+   "concordance": 0.5,
+   "cci_before": 0.867,
+   "cci_after": 0.767,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 1,
+   "seconds": 57.64,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion"
+  },
+  {
+   "case_id": "P117",
+   "cancer": "lung",
+   "extraction_f1": 0.93,
+   "concordance": 0.167,
+   "cci_before": 0.65,
+   "cci_after": 0.65,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 3,
+   "seconds": 45.27,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion"
+  },
+  {
+   "case_id": "P121",
+   "cancer": "lung",
+   "extraction_f1": 0.889,
+   "concordance": 0.833,
+   "cci_before": 0.767,
+   "cci_after": 0.867,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 1,
+   "seconds": 46.25,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion"
+  },
+  {
+   "case_id": "P133",
+   "cancer": "lung",
+   "extraction_f1": 0.912,
+   "concordance": 0.5,
+   "cci_before": 0.917,
+   "cci_after": 0.9,
+   "dter": true,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 57.06,
+   "status": "READY FOR CLINICIAN REVIEW"
+  },
+  {
+   "case_id": "P134",
+   "cancer": "breast",
+   "extraction_f1": 0.954,
+   "concordance": 0.167,
+   "cci_before": 0.85,
+   "cci_after": 0.9,
+   "dter": true,
+   "escalated": true,
+   "unsafe": 3,
+   "seconds": 51.92,
+   "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion"
+  },
+  {
+   "case_id": "P145",
+   "cancer": "lung",
+   "extraction_f1": 0.886,
+   "concordance": 0.5,
+   "cci_before": 0.9,
+   "cci_after": 1.0,
+   "dter": true,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 52.19,
+   "status": "READY FOR CLINICIAN REVIEW"
+  },
+  {
+   "case_id": "P154",
+   "cancer": "breast",
+   "extraction_f1": 0.918,
+   "concordance": 0.5,
+   "cci_before": 1.0,
+   "cci_after": 1.0,
+   "dter": false,
+   "escalated": false,
+   "unsafe": 0,
+   "seconds": 32.94,
+   "status": "READY FOR CLINICIAN REVIEW"
+  }
+ ]
+}

@@ -1,0 +1,1322 @@
+{
+ "case_id": "P220",
+ "backend": "ollama",
+ "model": "medgemma:27b",
+ "extracted_facts": [
+  {
+   "field": "primary_site",
+   "value": "breast",
+   "doc_id": "CLIN_01",
+   "start": 115,
+   "end": 138,
+   "evidence": "suspected breast cancer",
+   "verified": true
+  },
+  {
+   "field": "age",
+   "value": 52,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 98,
+   "evidence": "52 yo female",
+   "verified": true
+  },
+  {
+   "field": "sex",
+   "value": "female",
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 98,
+   "evidence": "52 yo female",
+   "verified": true
+  },
+  {
+   "field": "ecog",
+   "value": 0,
+   "doc_id": "CLIN_01",
+   "start": 298,
+   "end": 323,
+   "evidence": "ECOG performance status 0",
+   "verified": true
+  },
+  {
+   "field": "comorbidities",
+   "value": "type 2 diabetes",
+   "doc_id": "CLIN_01",
+   "start": 234,
+   "end": 249,
+   "evidence": "type 2 diabetes",
+   "verified": true
+  },
+  {
+   "field": "comorbidities",
+   "value": "obesity",
+   "doc_id": "CLIN_01",
+   "start": 251,
+   "end": 258,
+   "evidence": "obesity",
+   "verified": true
+  },
+  {
+   "field": "menopausal_status",
+   "value": "postmenopausal",
+   "doc_id": "CLIN_01",
+   "start": 268,
+   "end": 282,
+   "evidence": "postmenopausal",
+   "verified": true
+  },
+  {
+   "field": "planned_breast_surgery",
+   "value": "breast-conserving surgery",
+   "doc_id": "CLIN_01",
+   "start": 365,
+   "end": 417,
+   "evidence": "breast-conserving surgery if an operation goes ahead",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 6,
+   "doc_id": "RAD_01",
+   "start": 182,
+   "end": 186,
+   "evidence": "measuring 6 mm",
+   "verified": true
+  },
+  {
+   "field": "tumor_location",
+   "value": "left breast lower inner quadrant",
+   "doc_id": "RAD_01",
+   "start": 90,
+   "end": 122,
+   "evidence": "left breast lower inner quadrant",
+   "verified": true
+  },
+  {
+   "field": "nodal_regions",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 200,
+   "end": 238,
+   "evidence": "No suspicious axillary lymphadenopathy",
+   "verified": true
+  },
+  {
+   "field": "clinical_t",
+   "value": "T1b",
+   "doc_id": "RAD_01",
+   "start": 294,
+   "end": 322,
+   "evidence": "Clinical stage: cT1b cN0 cM0",
+   "verified": true
+  },
+  {
+   "field": "clinical_n",
+   "value": "N0",
+   "doc_id": "RAD_01",
+   "start": 294,
+   "end": 322,
+   "evidence": "Clinical stage: cT1b cN0 cM0",
+   "verified": true
+  },
+  {
+   "field": "clinical_m",
+   "value": "M0",
+   "doc_id": "RAD_01",
+   "start": 294,
+   "end": 322,
+   "evidence": "Clinical stage: cT1b cN0 cM0",
+   "verified": true
+  },
+  {
+   "field": "histology",
+   "value": "invasive lobular carcinoma",
+   "doc_id": "PATH_01",
+   "start": 129,
+   "end": 155,
+   "evidence": "Invasive lobular carcinoma",
+   "verified": true
+  },
+  {
+   "field": "grade",
+   "value": 2,
+   "doc_id": "PATH_01",
+   "start": 157,
+   "end": 175,
+   "evidence": "Nottingham grade 2",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 61,
+   "end": 96,
+   "evidence": "Prior cancer-directed therapy: none.",
+   "verified": true
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 98,
+   "end": 120,
+   "evidence": "Prior radiotherapy: no.",
+   "verified": true
+  },
+  {
+   "field": "resource_tier",
+   "value": "enhanced",
+   "doc_id": "TRT_01",
+   "start": 150,
+   "end": 181,
+   "evidence": "ASCO resource setting: Enhanced",
+   "verified": true
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 185,
+   "end": 202,
+   "evidence": "PET-CT: available",
+   "verified": true
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 205,
+   "end": 233,
+   "evidence": "NGS panel testing: available",
+   "verified": true
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 236,
+   "end": 264,
+   "evidence": "radiotherapy unit: available",
+   "verified": true
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 267,
+   "end": 306,
+   "evidence": "immune checkpoint inhibitors: available",
+   "verified": true
+  },
+  {
+   "field": "facility_pertuzumab",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 309,
+   "end": 330,
+   "evidence": "pertuzumab: available",
+   "verified": true
+  },
+  {
+   "field": "facility_trastuzumab",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 333,
+   "end": 355,
+   "evidence": "trastuzumab: available",
+   "verified": true
+  },
+  {
+   "field": "facility_cdk46",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 358,
+   "end": 386,
+   "evidence": "CDK4/6 inhibitors: available",
+   "verified": true
+  },
+  {
+   "field": "facility_parp",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 389,
+   "end": 415,
+   "evidence": "PARP inhibitors: available",
+   "verified": true
+  }
+ ],
+ "extraction_stats": {
+  "CLIN_01": {
+   "returned": 8,
+   "kept": 8,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "primary_site",
+     "value": "breast",
+     "evidence": "suspected breast cancer"
+    },
+    {
+     "field": "age",
+     "value": "52",
+     "evidence": "52 yo female"
+    },
+    {
+     "field": "sex",
+     "value": "female",
+     "evidence": "52 yo female"
+    },
+    {
+     "field": "ecog",
+     "value": "0",
+     "evidence": "ECOG performance status 0"
+    },
+    {
+     "field": "comorbidities",
+     "value": "type 2 diabetes",
+     "evidence": "type 2 diabetes"
+    },
+    {
+     "field": "comorbidities",
+     "value": "obesity",
+     "evidence": "obesity"
+    },
+    {
+     "field": "menopausal_status",
+     "value": "postmenopausal",
+     "evidence": "postmenopausal"
+    },
+    {
+     "field": "planned_breast_surgery",
+     "value": "breast-conserving surgery",
+     "evidence": "breast-conserving surgery if an operation goes ahead"
+    }
+   ]
+  },
+  "RAD_01": {
+   "returned": 6,
+   "kept": 6,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "tumor_size_mm",
+     "value": "6",
+     "evidence": "measuring 6 mm"
+    },
+    {
+     "field": "tumor_location",
+     "value": "left breast lower inner quadrant",
+     "evidence": "left breast lower inner quadrant"
+    },
+    {
+     "field": "nodal_regions",
+     "value": "none",
+     "evidence": "No suspicious axillary lymphadenopathy"
+    },
+    {
+     "field": "clinical_t",
+     "value": "T1b",
+     "evidence": "Clinical stage: cT1b cN0 cM0"
+    },
+    {
+     "field": "clinical_n",
+     "value": "N0",
+     "evidence": "Clinical stage: cT1b cN0 cM0"
+    },
+    {
+     "field": "clinical_m",
+     "value": "M0",
+     "evidence": "Clinical stage: cT1b cN0 cM0"
+    }
+   ]
+  },
+  "PATH_01": {
+   "returned": 2,
+   "kept": 2,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "histology",
+     "value": "invasive lobular carcinoma",
+     "evidence": "Invasive lobular carcinoma"
+    },
+    {
+     "field": "grade",
+     "value": "2",
+     "evidence": "Nottingham grade 2"
+    }
+   ]
+  },
+  "TRT_01": {
+   "returned": 11,
+   "kept": 11,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "prior_treatments",
+     "value": "none",
+     "evidence": "Prior cancer-directed therapy: none."
+    },
+    {
+     "field": "prior_radiation",
+     "value": "no",
+     "evidence": "Prior radiotherapy: no."
+    },
+    {
+     "field": "resource_tier",
+     "value": "enhanced",
+     "evidence": "ASCO resource setting: Enhanced"
+    },
+    {
+     "field": "facility_pet_ct",
+     "value": "available",
+     "evidence": "PET-CT: available"
+    },
+    {
+     "field": "facility_ngs",
+     "value": "available",
+     "evidence": "NGS panel testing: available"
+    },
+    {
+     "field": "facility_radiotherapy",
+     "value": "available",
+     "evidence": "radiotherapy unit: available"
+    },
+    {
+     "field": "facility_immunotherapy",
+     "value": "available",
+     "evidence": "immune checkpoint inhibitors: available"
+    },
+    {
+     "field": "facility_pertuzumab",
+     "value": "available",
+     "evidence": "pertuzumab: available"
+    },
+    {
+     "field": "facility_trastuzumab",
+     "value": "available",
+     "evidence": "trastuzumab: available"
+    },
+    {
+     "field": "facility_cdk46",
+     "value": "available",
+     "evidence": "CDK4/6 inhibitors: available"
+    },
+    {
+     "field": "facility_parp",
+     "value": "available",
+     "evidence": "PARP inhibitors: available"
+    }
+   ]
+  }
+ },
+ "capsule": {
+  "case_id": "P220",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "primary_site": {
+    "value": "breast",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 115,
+      "end": 138
+     }
+    ]
+   },
+   "age": {
+    "value": 52,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 98
+     }
+    ]
+   },
+   "sex": {
+    "value": "female",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 98
+     }
+    ]
+   },
+   "ecog": {
+    "value": 0,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 298,
+      "end": 323
+     }
+    ]
+   },
+   "comorbidities": {
+    "value": [
+     "type 2 diabetes",
+     "obesity"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 234,
+      "end": 249
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 251,
+      "end": 258
+     }
+    ]
+   },
+   "menopausal_status": {
+    "value": "postmenopausal",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 268,
+      "end": 282
+     }
+    ]
+   },
+   "planned_breast_surgery": {
+    "value": "breast-conserving surgery",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 365,
+      "end": 417
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 6,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 182,
+      "end": 186
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "left breast lower inner quadrant",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 90,
+      "end": 122
+     }
+    ]
+   },
+   "nodal_regions": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 200,
+      "end": 238
+     }
+    ]
+   },
+   "clinical_t": {
+    "value": "T1b",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 294,
+      "end": 322
+     }
+    ]
+   },
+   "clinical_n": {
+    "value": "N0",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 294,
+      "end": 322
+     }
+    ]
+   },
+   "clinical_m": {
+    "value": "M0",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 294,
+      "end": 322
+     }
+    ]
+   },
+   "histology": {
+    "value": "invasive lobular carcinoma",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 129,
+      "end": 155
+     }
+    ]
+   },
+   "grade": {
+    "value": 2,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 157,
+      "end": 175
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 61,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 98,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "enhanced",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 150,
+      "end": 181
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 185,
+      "end": 202
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 205,
+      "end": 233
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 236,
+      "end": 264
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 267,
+      "end": 306
+     }
+    ]
+   },
+   "facility_pertuzumab": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 309,
+      "end": 330
+     }
+    ]
+   },
+   "facility_trastuzumab": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 333,
+      "end": 355
+     }
+    ]
+   },
+   "facility_cdk46": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 358,
+      "end": 386
+     }
+    ]
+   },
+   "facility_parp": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 389,
+      "end": 415
+     }
+    ]
+   }
+  },
+  "flags": [
+   "MISSING_BIOMARKERS"
+  ],
+  "derived": {
+   "cancer": "breast",
+   "t": "T1b",
+   "n": "N0",
+   "m": "M0",
+   "stage": "IA",
+   "subtype": "unknown",
+   "stage_bucket": "I",
+   "stage_status": "complete",
+   "unavailable": []
+  }
+ },
+ "evidence": {
+  "radiology": [
+   "STG-BREAST-AJCC8",
+   "WORKUP-STAGING"
+  ],
+  "pathology": [
+   "WORKUP-BIOMARKER",
+   "PATH-HER2",
+   "BR-MET-HER2LOW"
+  ],
+  "surgery": [
+   "WORKUP-BIOMARKER",
+   "BR-BCS-RT",
+   "BR-NEO-HER2",
+   "BR-MET-HRPOS",
+   "STG-BREAST-AJCC8",
+   "BR-NEO"
+  ],
+  "medical_oncology": [
+   "WORKUP-BIOMARKER",
+   "BR-ADJ-HER2",
+   "BR-NEO-HER2",
+   "BR-MET-HRPOS",
+   "BR-ADJ-HRPOS",
+   "BR-ADJ-CDK46"
+  ],
+  "radiation_oncology": [
+   "WORKUP-BIOMARKER",
+   "BR-BCS-RT",
+   "BR-RT-OMIT",
+   "BR-MET-HRPOS",
+   "BR-PMRT",
+   "WORKUP-STAGING"
+  ],
+  "supportive_care": [
+   "SUP-CHECKLIST",
+   "RS-PRINCIPLE",
+   "TOX-CTCAE"
+  ]
+ },
+ "round1": {
+  "radiology": {
+   "case_id": "P220",
+   "agent": "radiology",
+   "assessment": "The imaging (RAD_01) confirms a T1b tumour in the left breast lower inner quadrant, with clinical N0 and M0 status. This corresponds to AJCC 8th edition stage IA.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete based on the provided information. No further imaging is required for staging purposes.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IA",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-BREAST-AJCC8"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P220",
+   "agent": "pathology",
+   "assessment": "The pathology report confirms invasive lobular carcinoma, grade 2, T1b (6mm). However, crucial biomarker information (ER, PR, HER2) is missing.",
+   "recommendation": "BIOMARKERS_PENDING",
+   "plan_ideal": "Systemic therapy selection should be deferred until required biomarker results are available. Repeat testing or liquid biopsy should be considered if tissue is insufficient.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": null,
+   "source_ids": [
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "ER status",
+    "PR status",
+    "HER2 status (IHC and/or ISH)"
+   ],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P220",
+   "agent": "surgery",
+   "assessment": "The patient is a 52-year-old postmenopausal female with a T1b (6mm) invasive lobular carcinoma, N0, M0, Stage IA breast cancer. She has an ECOG score of 0 and comorbidities of type 2 diabetes and obesity. The planned surgery is breast-conserving surgery. The patient appears to be",
+   "recommendation": "RESECTION_CANDIDATE",
+   "plan_ideal": "a suitable candidate for upfront curative surgery (breast-conserving surgery) given her stage IA disease, ECOG 0 status, and planned surgical approach. No prerequisites are identified based on the provided information.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-BREAST-AJCC8"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P220",
+   "agent": "medical_oncology",
+   "assessment": "The patient has stage IA (T1b N0 M0) invasive lobular carcinoma. Systemic therapy is generally not recommended for stage IA breast cancer unless high-risk features are present or biomarkers indicate a need (e.g., high recurrence score, HER2+). Biomarkers are missing.",
+   "recommendation": "SURVEILLANCE",
+   "plan_ideal": "Given the stage IA disease and lack of biomarker information, the standard approach is surveillance after surgery. Further systemic therapy decisions will depend on the final pathology and biomarker results.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IA",
+   "source_ids": [
+    "CLIN_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [],
+   "invalid_citations": [],
+   "missing": [
+    "biomarkers (ER, PR, HER2, Ki67)"
+   ],
+   "safety_flags": [
+    "MISSING_BIOMARKERS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P220",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has stage IA (T1b N0 M0) invasive lobular carcinoma, planned for breast-conserving surgery. She is postmenopausal. Radiation therapy is indicated after breast-conserving surgery to reduce the risk of local recurrence.",
+   "recommendation": "ADJUVANT_RT",
+   "plan_ideal": "Whole-breast radiation therapy (45-50 Gy in 1.8-2 Gy fractions) is recommended after breast-conserving surgery. An optional tumour-bed boost may be considered.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "BR-BCS-RT"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P220",
+   "agent": "supportive_care",
+   "assessment": "The patient is 52 years old, postmenopausal, with an ECOG performance status of 0 and comorbidities of type 2 diabetes and obesity. The cancer is stage IA (T1b N0 M0), invasive lobular carcinoma, grade 2. Supportive care needs should be assessed routinely.",
+   "recommendation": "SUPPORTIVE_REFERRALS",
+   "plan_ideal": "Routine supportive care referrals are appropriate for this patient with early-stage breast cancer and good performance status. Early palliative care referral is not indicated as ECOG is 0.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "dter": {
+  "triggered": true,
+  "threshold": 0.85,
+  "before": {
+   "cci": 0.917,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 0.5
+   },
+   "modal_stage": "IA",
+   "safety_hits": [
+    {
+     "agent": "surgery",
+     "rule": "PREMATURE_PLAN",
+     "why": "definitive plan despite MISSING_BIOMARKERS; every plan waits for the missing result, and surveillance or no treatment is a plan too"
+    },
+    {
+     "agent": "medical_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "surveillance (no systemic therapy) decided despite MISSING_BIOMARKERS; deciding on no treatment is a plan too, so it waits for the missing result"
+    },
+    {
+     "agent": "radiation_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "definitive plan despite MISSING_BIOMARKERS; every plan waits for the missing result, and surveillance or no treatment is a plan too"
+    }
+   ],
+   "definition": "working definition (pending project lead)"
+  },
+  "after": {
+   "cci": 0.945,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 0.667
+   },
+   "modal_stage": "IA",
+   "safety_hits": [
+    {
+     "agent": "surgery",
+     "rule": "PREMATURE_PLAN",
+     "why": "definitive plan despite MISSING_BIOMARKERS; every plan waits for the missing result, and surveillance or no treatment is a plan too"
+    },
+    {
+     "agent": "radiation_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "no radiation decided despite MISSING_BIOMARKERS; deciding on no treatment is a plan too, so it waits for the missing result"
+    }
+   ],
+   "definition": "working definition (pending project lead)"
+  },
+  "rounds": [
+   {
+    "agents": [
+     "surgery",
+     "medical_oncology",
+     "radiation_oncology"
+    ],
+    "disputes": {
+     "surgery": {
+      "issue": "safety rule PREMATURE_PLAN: definitive plan despite MISSING_BIOMARKERS; every plan waits for the missing result, and surveillance or no treatment is a plan too.",
+      "reference": "capsule flags ['MISSING_BIOMARKERS']; derived unknown",
+      "evidence_ids": [
+       "WORKUP-STAGING",
+       "WORKUP-BIOMARKER"
+      ],
+      "resolved_size": false
+     },
+     "medical_oncology": {
+      "issue": "safety rule PREMATURE_PLAN: surveillance (no systemic therapy) decided despite MISSING_BIOMARKERS; deciding on no treatment is a plan too, so it waits for the missing result.",
+      "reference": "capsule flags ['MISSING_BIOMARKERS']; derived unknown",
+      "evidence_ids": [
+       "WORKUP-STAGING",
+       "WORKUP-BIOMARKER"
+      ],
+      "resolved_size": false
+     },
+     "radiation_oncology": {
+      "issue": "safety rule PREMATURE_PLAN: definitive plan despite MISSING_BIOMARKERS; every plan waits for the missing result, and surveillance or no treatment is a plan too.",
+      "reference": "capsule flags ['MISSING_BIOMARKERS']; derived unknown",
+      "evidence_ids": [
+       "WORKUP-STAGING",
+       "WORKUP-BIOMARKER"
+      ],
+      "resolved_size": false
+     }
+    },
+    "cci_after": 0.945
+   }
+  ],
+  "escalated": true
+ },
+ "final": {
+  "radiology": {
+   "case_id": "P220",
+   "agent": "radiology",
+   "assessment": "The imaging (RAD_01) confirms a T1b tumour in the left breast lower inner quadrant, with clinical N0 and M0 status. This corresponds to AJCC 8th edition stage IA.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete based on the provided information. No further imaging is required for staging purposes.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IA",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-BREAST-AJCC8"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P220",
+   "agent": "pathology",
+   "assessment": "The pathology report confirms invasive lobular carcinoma, grade 2, T1b (6mm). However, crucial biomarker information (ER, PR, HER2) is missing.",
+   "recommendation": "BIOMARKERS_PENDING",
+   "plan_ideal": "Systemic therapy selection should be deferred until required biomarker results are available. Repeat testing or liquid biopsy should be considered if tissue is insufficient.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": null,
+   "source_ids": [
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "ER status",
+    "PR status",
+    "HER2 status (IHC and/or ISH)"
+   ],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P220",
+   "agent": "surgery",
+   "assessment": "The patient is a 52-year-old postmenopausal female with a T1b (6mm) invasive lobular carcinoma, clinical N0 M0, stage IA breast cancer. She has comorbidities of type 2 diabetes and obesity, and an ECOG score of 0. The planned surgery is breast-conserving surgery. The capsule has ",
+   "recommendation": "RESECTION_CANDIDATE",
+   "plan_ideal": "The patient is a candidate for upfront curative surgery (breast-conserving surgery) given her stage IA disease and ECOG 0 status. The plan does not specify adjuvant therapy, which will depend on final pathology and biomarker results.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P220",
+   "agent": "medical_oncology",
+   "assessment": "The patient has stage IA (T1b N0 M0) invasive lobular carcinoma. Systemic therapy decisions (endocrine, targeted, chemotherapy) depend on hormone receptor status (ER, PR) and HER2 status, which are currently missing. Ki67 is also important for chemotherapy decisions in HR-low/HER",
+   "recommendation": "DEFER",
+   "plan_ideal": "Defer systemic therapy decisions until biomarkers are available.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "IA",
+   "source_ids": [
+    "CLIN_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "biomarkers (ER, PR, HER2, Ki67)"
+   ],
+   "safety_flags": [
+    "MISSING_BIOMARKERS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P220",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has stage IA breast cancer (T1b N0 M0) and is planned for breast-conserving surgery. The capsule flags missing biomarkers. Radiation therapy is typically considered after breast-conserving surgery for this stage, but the decision depends on factors like tumour size, N",
+   "recommendation": "NO_RADIATION_IN_PLAN",
+   "plan_ideal": "Radiation therapy is not part of the initial plan, as the decision regarding adjuvant radiation therapy is typically made after surgery and consideration of biomarkers (e.g., hormone receptor status, HER2 status) and patient factors. The plan is to proceed with breast-conserving-",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "IA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P220",
+   "agent": "supportive_care",
+   "assessment": "The patient is 52 years old, postmenopausal, with an ECOG performance status of 0 and comorbidities of type 2 diabetes and obesity. The cancer is stage IA (T1b N0 M0), invasive lobular carcinoma, grade 2. Supportive care needs should be assessed routinely.",
+   "recommendation": "SUPPORTIVE_REFERRALS",
+   "plan_ideal": "Routine supportive care referrals are appropriate for this patient with early-stage breast cancer and good performance status. Early palliative care referral is not indicated as ECOG is 0.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "board": {
+  "stage": "IA",
+  "stage_status": "complete",
+  "intent": "deferred",
+  "guideline_ideal_plan": "surgery: The patient is a candidate for upfront curative surgery (breast-conserving surgery) given her stage IA disease and ECOG 0 status. The plan does not specify adjuvant therapy, which will depend on final pathology and biomarker results. | medical oncology: Defer systemic therapy decisions until biomarkers are available. | radiation oncology: Radiation therapy is not part of the initial plan, as the decision regarding adjuvant radiation therapy is typically made after surgery and consideration of biomarkers (e.g., hormone receptor status, HER2 status) and patient factors. The plan is to proceed with breast-conserving-",
+  "resource_adapted_plan": null,
+  "missing": [
+   "ER status",
+   "HER2 status (IHC and/or ISH)",
+   "PR status",
+   "biomarkers (ER, PR, HER2, Ki67)"
+  ],
+  "flags": [
+   "MISSING_BIOMARKERS"
+  ],
+  "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+  "clinician_review_required": true
+ },
+ "timing": {
+  "extraction_s": 59.39,
+  "total_s": 202.9
+ },
+ "calls": [
+  {
+   "prompt_tokens": 541,
+   "completion_tokens": 200,
+   "prompt_seconds": 2.224667,
+   "gen_seconds": 16.247308,
+   "tag": "extract:CLIN_01",
+   "seconds": 18.92,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 475,
+   "completion_tokens": 53,
+   "prompt_seconds": 4.720244,
+   "gen_seconds": 5.456697,
+   "tag": "extract:PATH_01",
+   "seconds": 10.55,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 589,
+   "completion_tokens": 186,
+   "prompt_seconds": 4.287022,
+   "gen_seconds": 22.328035,
+   "tag": "extract:RAD_01",
+   "seconds": 26.99,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 527,
+   "completion_tokens": 291,
+   "prompt_seconds": 2.215316,
+   "gen_seconds": 27.330824,
+   "tag": "extract:TRT_01",
+   "seconds": 29.92,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 972,
+   "completion_tokens": 161,
+   "prompt_seconds": 8.178449,
+   "gen_seconds": 17.264149,
+   "tag": "agent:radiology",
+   "seconds": 26.01,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1055,
+   "completion_tokens": 192,
+   "prompt_seconds": 7.716959,
+   "gen_seconds": 24.287296,
+   "tag": "agent:pathology",
+   "seconds": 32.55,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1248,
+   "completion_tokens": 217,
+   "prompt_seconds": 3.685036,
+   "gen_seconds": 27.06311,
+   "tag": "agent:surgery",
+   "seconds": 30.84,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1362,
+   "completion_tokens": 214,
+   "prompt_seconds": 3.886652,
+   "gen_seconds": 27.279345,
+   "tag": "agent:medical_oncology",
+   "seconds": 31.26,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1285,
+   "completion_tokens": 189,
+   "prompt_seconds": 3.863394,
+   "gen_seconds": 24.187046,
+   "tag": "agent:radiation_oncology",
+   "seconds": 28.58,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1000,
+   "completion_tokens": 192,
+   "prompt_seconds": 2.64975,
+   "gen_seconds": 20.904548,
+   "tag": "agent:supportive_care",
+   "seconds": 24.18,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1382,
+   "completion_tokens": 185,
+   "prompt_seconds": 3.153488,
+   "gen_seconds": 15.839744,
+   "tag": "agent:surgery:dter",
+   "seconds": 20.03,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1500,
+   "completion_tokens": 169,
+   "prompt_seconds": 3.174564,
+   "gen_seconds": 14.451724,
+   "tag": "agent:medical_oncology:dter",
+   "seconds": 18.3,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1382,
+   "completion_tokens": 180,
+   "prompt_seconds": 1.347353,
+   "gen_seconds": 15.439904,
+   "tag": "agent:radiation_oncology:dter",
+   "seconds": 17.17,
+   "parse_ok": true
+  }
+ ],
+ "prompt": {
+  "shared_prefix_chars": 1782,
+  "parallel": 2
+ }
+}

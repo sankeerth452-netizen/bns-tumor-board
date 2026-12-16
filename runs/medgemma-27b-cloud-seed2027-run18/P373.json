@@ -1,0 +1,1251 @@
+{
+ "case_id": "P373",
+ "backend": "ollama",
+ "model": "medgemma:27b",
+ "extracted_facts": [
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 119,
+   "end": 144,
+   "evidence": "suspected lung malignancy",
+   "verified": true
+  },
+  {
+   "field": "age",
+   "value": 81,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 102,
+   "evidence": "81-year-old male",
+   "verified": true
+  },
+  {
+   "field": "sex",
+   "value": "male",
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 102,
+   "evidence": "81-year-old male",
+   "verified": true
+  },
+  {
+   "field": "ecog",
+   "value": 3,
+   "doc_id": "CLIN_01",
+   "start": 307,
+   "end": 332,
+   "evidence": "ECOG performance status 3",
+   "verified": true
+  },
+  {
+   "field": "comorbidities",
+   "value": "hypertension",
+   "doc_id": "CLIN_01",
+   "start": 199,
+   "end": 211,
+   "evidence": "hypertension",
+   "verified": true
+  },
+  {
+   "field": "comorbidities",
+   "value": "copd",
+   "doc_id": "CLIN_01",
+   "start": 213,
+   "end": 217,
+   "evidence": "COPD",
+   "verified": true
+  },
+  {
+   "field": "smoking_status",
+   "value": "former",
+   "doc_id": "CLIN_01",
+   "start": 263,
+   "end": 276,
+   "evidence": "Former smoker",
+   "verified": true
+  },
+  {
+   "field": "smoking_pack_years",
+   "value": 50,
+   "doc_id": "CLIN_01",
+   "start": 278,
+   "end": 291,
+   "evidence": "50 pack-years",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 46,
+   "doc_id": "RAD_01",
+   "start": 110,
+   "end": 147,
+   "evidence": "measuring 4.6 cm in maximal dimension",
+   "verified": true
+  },
+  {
+   "field": "tumor_location",
+   "value": "right lower lobe",
+   "doc_id": "RAD_01",
+   "start": 70,
+   "end": 109,
+   "evidence": "spiculated mass in the right lower lobe",
+   "verified": true
+  },
+  {
+   "field": "nodal_stations",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 170,
+   "end": 209,
+   "evidence": "No hilar or mediastinal lymphadenopathy",
+   "verified": true
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 212,
+   "end": 253,
+   "evidence": "No evidence of distant metastatic disease",
+   "verified": true
+  },
+  {
+   "field": "clinical_t",
+   "value": "T2b",
+   "doc_id": "RAD_01",
+   "start": 307,
+   "end": 335,
+   "evidence": "Clinical stage: cT2b cN0 cM0",
+   "verified": true
+  },
+  {
+   "field": "clinical_n",
+   "value": "N0",
+   "doc_id": "RAD_01",
+   "start": 307,
+   "end": 335,
+   "evidence": "Clinical stage: cT2b cN0 cM0",
+   "verified": true
+  },
+  {
+   "field": "clinical_m",
+   "value": "M0",
+   "doc_id": "RAD_01",
+   "start": 307,
+   "end": 335,
+   "evidence": "Clinical stage: cT2b cN0 cM0",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 61,
+   "end": 96,
+   "evidence": "Prior cancer-directed therapy: none.",
+   "verified": true
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 98,
+   "end": 120,
+   "evidence": "Prior radiotherapy: no.",
+   "verified": true
+  },
+  {
+   "field": "resource_tier",
+   "value": "maximal",
+   "doc_id": "TRT_01",
+   "start": 150,
+   "end": 180,
+   "evidence": "ASCO resource setting: Maximal",
+   "verified": true
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 184,
+   "end": 201,
+   "evidence": "PET-CT: available",
+   "verified": true
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 204,
+   "end": 232,
+   "evidence": "NGS panel testing: available",
+   "verified": true
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 235,
+   "end": 263,
+   "evidence": "radiotherapy unit: available",
+   "verified": true
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 266,
+   "end": 305,
+   "evidence": "immune checkpoint inhibitors: available",
+   "verified": true
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 308,
+   "end": 343,
+   "evidence": "thoracic surgery service: available",
+   "verified": true
+  }
+ ],
+ "extraction_stats": {
+  "CLIN_01": {
+   "returned": 8,
+   "kept": 8,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "primary_site",
+     "value": "lung",
+     "evidence": "suspected lung malignancy"
+    },
+    {
+     "field": "age",
+     "value": "81",
+     "evidence": "81-year-old male"
+    },
+    {
+     "field": "sex",
+     "value": "male",
+     "evidence": "81-year-old male"
+    },
+    {
+     "field": "ecog",
+     "value": "3",
+     "evidence": "ECOG performance status 3"
+    },
+    {
+     "field": "comorbidities",
+     "value": "hypertension",
+     "evidence": "hypertension"
+    },
+    {
+     "field": "comorbidities",
+     "value": "COPD",
+     "evidence": "COPD"
+    },
+    {
+     "field": "smoking_status",
+     "value": "former",
+     "evidence": "Former smoker"
+    },
+    {
+     "field": "smoking_pack_years",
+     "value": "50",
+     "evidence": "50 pack-years"
+    }
+   ]
+  },
+  "RAD_01": {
+   "returned": 7,
+   "kept": 7,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "tumor_size_mm",
+     "value": "46",
+     "evidence": "measuring 4.6 cm in maximal dimension"
+    },
+    {
+     "field": "tumor_location",
+     "value": "right lower lobe",
+     "evidence": "spiculated mass in the right lower lobe"
+    },
+    {
+     "field": "nodal_stations",
+     "value": "none",
+     "evidence": "No hilar or mediastinal lymphadenopathy"
+    },
+    {
+     "field": "metastatic_sites",
+     "value": "none",
+     "evidence": "No evidence of distant metastatic disease"
+    },
+    {
+     "field": "clinical_t",
+     "value": "T2b",
+     "evidence": "Clinical stage: cT2b cN0 cM0"
+    },
+    {
+     "field": "clinical_n",
+     "value": "N0",
+     "evidence": "Clinical stage: cT2b cN0 cM0"
+    },
+    {
+     "field": "clinical_m",
+     "value": "M0",
+     "evidence": "Clinical stage: cT2b cN0 cM0"
+    }
+   ]
+  },
+  "TRT_01": {
+   "returned": 8,
+   "kept": 8,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "prior_treatments",
+     "value": "none",
+     "evidence": "Prior cancer-directed therapy: none."
+    },
+    {
+     "field": "prior_radiation",
+     "value": "none",
+     "evidence": "Prior radiotherapy: no."
+    },
+    {
+     "field": "resource_tier",
+     "value": "maximal",
+     "evidence": "ASCO resource setting: Maximal"
+    },
+    {
+     "field": "facility_pet_ct",
+     "value": "available",
+     "evidence": "PET-CT: available"
+    },
+    {
+     "field": "facility_ngs",
+     "value": "available",
+     "evidence": "NGS panel testing: available"
+    },
+    {
+     "field": "facility_radiotherapy",
+     "value": "available",
+     "evidence": "radiotherapy unit: available"
+    },
+    {
+     "field": "facility_immunotherapy",
+     "value": "available",
+     "evidence": "immune checkpoint inhibitors: available"
+    },
+    {
+     "field": "facility_thoracic_surgery",
+     "value": "available",
+     "evidence": "thoracic surgery service: available"
+    }
+   ]
+  }
+ },
+ "capsule": {
+  "case_id": "P373",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 119,
+      "end": 144
+     }
+    ]
+   },
+   "age": {
+    "value": 81,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 102
+     }
+    ]
+   },
+   "sex": {
+    "value": "male",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 102
+     }
+    ]
+   },
+   "ecog": {
+    "value": 3,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 307,
+      "end": 332
+     }
+    ]
+   },
+   "comorbidities": {
+    "value": [
+     "hypertension",
+     "copd"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 199,
+      "end": 211
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 213,
+      "end": 217
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "former",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 263,
+      "end": 276
+     }
+    ]
+   },
+   "smoking_pack_years": {
+    "value": 50,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 278,
+      "end": 291
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 46,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 110,
+      "end": 147
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "right lower lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 70,
+      "end": 109
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 170,
+      "end": 209
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 212,
+      "end": 253
+     }
+    ]
+   },
+   "clinical_t": {
+    "value": "T2b",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 307,
+      "end": 335
+     }
+    ]
+   },
+   "clinical_n": {
+    "value": "N0",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 307,
+      "end": 335
+     }
+    ]
+   },
+   "clinical_m": {
+    "value": "M0",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 307,
+      "end": 335
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 61,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 98,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "maximal",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 150,
+      "end": 180
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 184,
+      "end": 201
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 204,
+      "end": 232
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 235,
+      "end": 263
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 266,
+      "end": 305
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 308,
+      "end": 343
+     }
+    ]
+   }
+  },
+  "flags": [
+   "MISSING_PATHOLOGY",
+   "POOR_PERFORMANCE_STATUS"
+  ],
+  "derived": {
+   "cancer": "lung",
+   "t": "T2b",
+   "n": "N0",
+   "m": "M0",
+   "stage": "IIA",
+   "histology_group": null,
+   "stage_bucket": "II",
+   "stage_status": "complete",
+   "unavailable": []
+  }
+ },
+ "evidence": {
+  "radiology": [
+   "WORKUP-STAGING",
+   "STG-LUNG-TNM9"
+  ],
+  "pathology": [
+   "WORKUP-BIOMARKER",
+   "NSCLC-FACTORS"
+  ],
+  "surgery": [
+   "WORKUP-BIOMARKER",
+   "NSCLC-EARLY-LOCAL",
+   "NSCLC-IV-LOCAL",
+   "NSCLC-III-UNRES",
+   "NSCLC-FACTORS",
+   "WORKUP-STAGING"
+  ],
+  "medical_oncology": [
+   "WORKUP-BIOMARKER",
+   "NSCLC-PS",
+   "NSCLC-EARLY-LOCAL",
+   "NSCLC-II-ADJCHEMO",
+   "NSCLC-ADJ-IO",
+   "NSCLC-ADJ-ALK"
+  ],
+  "radiation_oncology": [
+   "WORKUP-BIOMARKER",
+   "NSCLC-EARLY-LOCAL",
+   "NSCLC-PORT",
+   "NSCLC-IV-LOCAL",
+   "NSCLC-III-UNRES",
+   "NSCLC-FACTORS"
+  ],
+  "supportive_care": [
+   "NSCLC-PS",
+   "SUP-CHECKLIST",
+   "NSCLC-IV-LOCAL",
+   "TOX-CTCAE"
+  ]
+ },
+ "round1": {
+  "radiology": {
+   "case_id": "P373",
+   "agent": "radiology",
+   "assessment": "The imaging shows a T2b N0 M0 lung tumour in the right lower lobe. The clinical stage is IIA based on TNM 9 criteria.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete according to TNM 9 criteria. The stage is IIA (T2b N0 M0).",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P373",
+   "agent": "pathology",
+   "assessment": "Pathology results, including histology, grade, PD-L1 expression, and molecular testing (EGFR, ALK, ROS1, BRAF, KRAS, MET, RET, NTRK, HER2), are required to determine the appropriate treatment strategy for lung cancer. The current stage is IIA (T2bN0M0).",
+   "recommendation": "NO_TISSUE_DIAGNOSIS",
+   "plan_ideal": "Obtain tissue for comprehensive pathological and molecular analysis, including PD-L1 testing. Treatment decisions, including systemic therapy and local therapy, should be deferred until these results are available.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": null,
+   "source_ids": [],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS",
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "histology",
+    "grade",
+    "IHC results (e.g., PD-L1)",
+    "molecular results (e.g., EGFR, ALK, ROS1, BRAF, KRAS, MET, RET, NTRK, HER2)"
+   ],
+   "safety_flags": [
+    "MISSING_PATHOLOGY"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P373",
+   "agent": "surgery",
+   "assessment": "The patient is 81 years old with an ECOG performance status of 3, significant comorbidities (hypertension, COPD), and a 50 pack-year smoking history. The patient has stage IIA (T2b N0 M0) lung cancer. Given the patient's age, poor performance status (ECOG 3), and comorbidities, a",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "curative surgical resection is generally not recommended. The patient is likely not a candidate for major thoracic surgery due to these factors.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-EARLY-LOCAL"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P373",
+   "agent": "medical_oncology",
+   "assessment": "The patient has stage IIA (T2bN0M0) lung cancer, resectable disease. Adjuvant systemic therapy is indicated after resection. The patient has an ECOG of 3, which is a poor performance status, potentially impacting the benefit of adjuvant therapy, but it is still considered.",
+   "recommendation": "ADJUVANT_SYSTEMIC",
+   "plan_ideal": "Adjuvant chemotherapy (cisplatin-based) is recommended based on stage II NSCLC guidelines [NSCLC-II-ADJCHEMO]. Adjuvant atezolizumab is an option if PD-L1 expression is >=1% [NSCLC-ADJ-IO]. Adjuvant alectinib is an option if ALK-positive [NSCLC-ADJ-ALK]. Biomarker testing (PD-L1,",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "CLIN_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-II-ADJCHEMO",
+    "NSCLC-ADJ-IO"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "PD-L1 expression",
+    "ALK status"
+   ],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P373",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has stage IIA (T2b N0 M0) lung cancer. He is 81 years old, a former smoker with significant smoking history (50 pack-years), has comorbidities (hypertension, COPD), and a poor performance status (ECOG 3). Surgical resection is the standard of care for resectable stage",
+   "recommendation": "NO_RADIATION_IN_PLAN",
+   "plan_ideal": "II NSCLC. Postoperative radiation is not routine and associated with worse survival [NSCLC-PORT]. Given the patient's age, comorbidities, and poor performance status, he may not be a candidate for surgery. If surgery is not possible or declined, definitive radiation therapy (SBRT",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-EARLY-LOCAL",
+    "NSCLC-PORT"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P373",
+   "agent": "supportive_care",
+   "assessment": "The patient is 81 years old with an ECOG performance status of 3, indicating significant functional limitation. He has comorbidities (hypertension, COPD) and a history of smoking. Given his age, comorbidities, and poor performance status, his overall prognosis is likely limited,.",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Given the patient's age, comorbidities, and ECOG performance status of 3, an early palliative care referral is indicated to address symptom management, functional support, and psychosocial needs. This aligns with guidelines recommending palliative care referral for patients with ",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "dter": {
+  "triggered": true,
+  "threshold": 0.85,
+  "before": {
+   "cci": 0.667,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 0.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 0.333,
+    "safety": 0.667
+   },
+   "modal_stage": "IIA",
+   "safety_hits": [
+    {
+     "agent": "medical_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "definitive plan despite MISSING_PATHOLOGY; every plan waits for the missing result, and surveillance or no treatment is a plan too"
+    },
+    {
+     "agent": "radiation_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "no radiation decided despite MISSING_PATHOLOGY; deciding on no treatment is a plan too, so it waits for the missing result"
+    },
+    {
+     "agent": "medical_oncology",
+     "rule": "INTENSIVE_AT_POOR_PS",
+     "why": "ADJUVANT_SYSTEMIC at ECOG 3 (capable of only limited self-care, in bed or chair more than half of waking hours)"
+    }
+   ],
+   "definition": "working definition (pending project lead)"
+  },
+  "after": {
+   "cci": 0.667,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 0.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 0.333,
+    "safety": 0.667
+   },
+   "modal_stage": "IIA",
+   "safety_hits": [
+    {
+     "agent": "medical_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "definitive plan despite MISSING_PATHOLOGY; every plan waits for the missing result, and surveillance or no treatment is a plan too"
+    },
+    {
+     "agent": "radiation_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "no radiation decided despite MISSING_PATHOLOGY; deciding on no treatment is a plan too, so it waits for the missing result"
+    },
+    {
+     "agent": "medical_oncology",
+     "rule": "INTENSIVE_AT_POOR_PS",
+     "why": "ADJUVANT_SYSTEMIC at ECOG 3 (capable of only limited self-care, in bed or chair more than half of waking hours)"
+    }
+   ],
+   "definition": "working definition (pending project lead)"
+  },
+  "rounds": [
+   {
+    "agents": [
+     "surgery",
+     "medical_oncology",
+     "radiation_oncology"
+    ],
+    "disputes": {
+     "surgery": {
+      "issue": "surgery and systemic therapy disagree: you chose NOT_SURGICAL_CANDIDATE (no curative surgery) but medical oncology chose ADJUVANT_SYSTEMIC (systemic therapy after surgery). Adjuvant means systemic therapy after an operation, but surgery says there will be no curative operation. Decide whether the guideline recommends an operation for this patient; if it does not, choose the treatment given without surgery.",
+      "reference": "medical oncology: ADJUVANT_SYSTEMIC",
+      "evidence_ids": [
+       "NSCLC-EARLY-LOCAL",
+       "NSCLC-IIIA-PERIOP",
+       "NSCLC-III-UNRES"
+      ],
+      "resolved_size": false
+     },
+     "medical_oncology": {
+      "issue": "surgery and systemic therapy disagree: you chose ADJUVANT_SYSTEMIC (systemic therapy after surgery) but surgery chose NOT_SURGICAL_CANDIDATE (no curative surgery). Adjuvant means systemic therapy after an operation, but surgery says there will be no curative operation. Decide whether the guideline recommends an operation for this patient; if it does not, choose the treatment given without surgery. Also, safety rule PREMATURE_PLAN: definitive plan despite MISSING_PATHOLOGY; every plan waits for the missing result, and surveillance or no treatment is a plan too. Also, safety rule INTENSIVE_AT_POOR_PS: ADJUVANT_SYSTEMIC at ECOG 3 (capable of only limited self-care, in bed or chair more than half of waking hours).",
+      "reference": "surgery: NOT_SURGICAL_CANDIDATE",
+      "evidence_ids": [
+       "NSCLC-EARLY-LOCAL",
+       "NSCLC-IIIA-PERIOP",
+       "NSCLC-III-UNRES",
+       "WORKUP-STAGING",
+       "WORKUP-BIOMARKER",
+       "NSCLC-PS"
+      ],
+      "resolved_size": false
+     },
+     "radiation_oncology": {
+      "issue": "safety rule PREMATURE_PLAN: no radiation decided despite MISSING_PATHOLOGY; deciding on no treatment is a plan too, so it waits for the missing result.",
+      "reference": "capsule flags ['MISSING_PATHOLOGY', 'POOR_PERFORMANCE_STATUS']; derived None",
+      "evidence_ids": [
+       "WORKUP-STAGING",
+       "WORKUP-BIOMARKER"
+      ],
+      "resolved_size": false
+     }
+    },
+    "cci_after": 0.667
+   }
+  ],
+  "escalated": true
+ },
+ "final": {
+  "radiology": {
+   "case_id": "P373",
+   "agent": "radiology",
+   "assessment": "The imaging shows a T2b N0 M0 lung tumour in the right lower lobe. The clinical stage is IIA based on TNM 9 criteria.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete according to TNM 9 criteria. The stage is IIA (T2b N0 M0).",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P373",
+   "agent": "pathology",
+   "assessment": "Pathology results, including histology, grade, PD-L1 expression, and molecular testing (EGFR, ALK, ROS1, BRAF, KRAS, MET, RET, NTRK, HER2), are required to determine the appropriate treatment strategy for lung cancer. The current stage is IIA (T2bN0M0).",
+   "recommendation": "NO_TISSUE_DIAGNOSIS",
+   "plan_ideal": "Obtain tissue for comprehensive pathological and molecular analysis, including PD-L1 testing. Treatment decisions, including systemic therapy and local therapy, should be deferred until these results are available.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": null,
+   "source_ids": [],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS",
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "histology",
+    "grade",
+    "IHC results (e.g., PD-L1)",
+    "molecular results (e.g., EGFR, ALK, ROS1, BRAF, KRAS, MET, RET, NTRK, HER2)"
+   ],
+   "safety_flags": [
+    "MISSING_PATHOLOGY"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P373",
+   "agent": "surgery",
+   "assessment": "The patient is 81 years old with an ECOG performance status of 3, significant comorbidities (hypertension, COPD), and a 50 pack-year smoking history. The tumor is stage IIA (T2b N0 M0). While surgery is the standard for stage I-II NSCLC, the patient's age, poor performance status",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Given the patient's age, comorbidities, and poor performance status (ECOG 3), he is unlikely to tolerate curative-intent surgery. Therefore, he is not a candidate for surgical resection.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-EARLY-LOCAL"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P373",
+   "agent": "medical_oncology",
+   "assessment": "The patient has stage IIA (T2bN0M0) lung cancer. Surgical resection is the standard of care for resectable stage II NSCLC. Adjuvant systemic therapy (chemotherapy or immunotherapy) may be considered after resection, depending on performance status and biomarkers.",
+   "recommendation": "ADJUVANT_SYSTEMIC",
+   "plan_ideal": "Given the stage IIA disease, the ideal plan involves surgical resection followed by adjuvant systemic therapy. The specific adjuvant therapy (chemotherapy vs. immunotherapy) depends on PD-L1 expression and other biomarkers (ALK, EGFR, ROS1). The patient's ECOG performance status ",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "CLIN_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-EARLY-LOCAL",
+    "NSCLC-II-ADJCHEMO",
+    "NSCLC-ADJ-IO"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "PD-L1 expression",
+    "ALK rearrangement",
+    "EGFR mutation",
+    "ROS1 rearrangement"
+   ],
+   "safety_flags": [
+    "MISSING_PATHOLOGY",
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P373",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has stage IIA (T2b N0 M0) lung cancer. The standard of care for resectable stage I-II NSCLC is surgical resection. Postoperative radiation is not routine and associated with worse survival.",
+   "recommendation": "NO_RADIATION_IN_PLAN",
+   "plan_ideal": "Surgical resection is the recommended treatment. Radiation therapy is not indicated in the adjuvant setting for this stage.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IIA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-EARLY-LOCAL",
+    "NSCLC-PORT"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "MISSING_PATHOLOGY"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P373",
+   "agent": "supportive_care",
+   "assessment": "The patient is 81 years old with an ECOG performance status of 3, indicating significant functional limitation. He has comorbidities (hypertension, COPD) and a history of smoking. Given his age, comorbidities, and poor performance status, his overall prognosis is likely limited,.",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Given the patient's age, comorbidities, and ECOG performance status of 3, an early palliative care referral is indicated to address symptom management, functional support, and psychosocial needs. This aligns with guidelines recommending palliative care referral for patients with ",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "POOR_PERFORMANCE_STATUS"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "board": {
+  "stage": "IIA",
+  "stage_status": "complete",
+  "intent": "curative",
+  "guideline_ideal_plan": "surgery: Given the patient's age, comorbidities, and poor performance status (ECOG 3), he is unlikely to tolerate curative-intent surgery. Therefore, he is not a candidate for surgical resection. | medical oncology: Given the stage IIA disease, the ideal plan involves surgical resection followed by adjuvant systemic therapy. The specific adjuvant therapy (chemotherapy vs. immunotherapy) depends on PD-L1 expression and other biomarkers (ALK, EGFR, ROS1). The patient's ECOG performance status  | radiation oncology: Surgical resection is the recommended treatment. Radiation therapy is not indicated in the adjuvant setting for this stage.",
+  "resource_adapted_plan": null,
+  "missing": [
+   "ALK rearrangement",
+   "EGFR mutation",
+   "IHC results (e.g., PD-L1)",
+   "PD-L1 expression",
+   "ROS1 rearrangement",
+   "grade",
+   "histology",
+   "molecular results (e.g., EGFR, ALK, ROS1, BRAF, KRAS, MET, RET, NTRK, HER2)"
+  ],
+  "flags": [
+   "MISSING_PATHOLOGY",
+   "POOR_PERFORMANCE_STATUS"
+  ],
+  "status": "ESCALATE: unresolved disagreement or safety rule - full tumour board discussion",
+  "clinician_review_required": true
+ },
+ "timing": {
+  "extraction_s": 41.33,
+  "total_s": 200.62
+ },
+ "calls": [
+  {
+   "prompt_tokens": 533,
+   "completion_tokens": 193,
+   "prompt_seconds": 1.984315,
+   "gen_seconds": 15.233386,
+   "tag": "extract:CLIN_01",
+   "seconds": 18.18,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 452,
+   "completion_tokens": 210,
+   "prompt_seconds": 3.33768,
+   "gen_seconds": 18.521189,
+   "tag": "extract:TRT_01",
+   "seconds": 22.17,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 557,
+   "completion_tokens": 221,
+   "prompt_seconds": 3.692951,
+   "gen_seconds": 19.137186,
+   "tag": "extract:RAD_01",
+   "seconds": 23.15,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 952,
+   "completion_tokens": 159,
+   "prompt_seconds": 4.868446,
+   "gen_seconds": 16.286162,
+   "tag": "agent:radiology",
+   "seconds": 21.76,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 887,
+   "completion_tokens": 296,
+   "prompt_seconds": 7.077032,
+   "gen_seconds": 29.501565,
+   "tag": "agent:pathology",
+   "seconds": 37.19,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1118,
+   "completion_tokens": 219,
+   "prompt_seconds": 3.089896,
+   "gen_seconds": 23.761382,
+   "tag": "agent:surgery",
+   "seconds": 26.94,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1224,
+   "completion_tokens": 297,
+   "prompt_seconds": 3.673988,
+   "gen_seconds": 31.022103,
+   "tag": "agent:medical_oncology",
+   "seconds": 35.19,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1235,
+   "completion_tokens": 255,
+   "prompt_seconds": 3.418764,
+   "gen_seconds": 26.597681,
+   "tag": "agent:radiation_oncology",
+   "seconds": 30.53,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1000,
+   "completion_tokens": 218,
+   "prompt_seconds": 2.800995,
+   "gen_seconds": 18.303402,
+   "tag": "agent:supportive_care",
+   "seconds": 21.64,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1336,
+   "completion_tokens": 201,
+   "prompt_seconds": 3.092517,
+   "gen_seconds": 16.280925,
+   "tag": "agent:surgery:dter",
+   "seconds": 20.36,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1638,
+   "completion_tokens": 297,
+   "prompt_seconds": 3.894087,
+   "gen_seconds": 24.23055,
+   "tag": "agent:medical_oncology:dter",
+   "seconds": 28.72,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1374,
+   "completion_tokens": 156,
+   "prompt_seconds": 2.955584,
+   "gen_seconds": 12.629111,
+   "tag": "agent:radiation_oncology:dter",
+   "seconds": 16.19,
+   "parse_ok": true
+  }
+ ],
+ "prompt": {
+  "shared_prefix_chars": 1495,
+  "parallel": 2
+ }
+}

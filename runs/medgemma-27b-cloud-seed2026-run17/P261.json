@@ -1,0 +1,1526 @@
+{
+ "case_id": "P261",
+ "backend": "ollama",
+ "model": "medgemma:27b",
+ "extracted_facts": [
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 111,
+   "end": 138,
+   "evidence": "newly found lung malignancy",
+   "verified": true
+  },
+  {
+   "field": "age",
+   "value": 70,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 95,
+   "evidence": "70 yo man",
+   "verified": true
+  },
+  {
+   "field": "sex",
+   "value": "male",
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 95,
+   "evidence": "70 yo man",
+   "verified": true
+  },
+  {
+   "field": "ecog",
+   "value": 0,
+   "doc_id": "CLIN_01",
+   "start": 330,
+   "end": 355,
+   "evidence": "ECOG performance status 0",
+   "verified": true
+  },
+  {
+   "field": "comorbidities",
+   "value": "atrial fibrillation",
+   "doc_id": "CLIN_01",
+   "start": 258,
+   "end": 277,
+   "evidence": "atrial fibrillation",
+   "verified": true
+  },
+  {
+   "field": "comorbidities",
+   "value": "hypertension",
+   "doc_id": "CLIN_01",
+   "start": 279,
+   "end": 291,
+   "evidence": "hypertension",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "weight loss",
+   "doc_id": "CLIN_01",
+   "start": 192,
+   "end": 217,
+   "evidence": "Presents with weight loss",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "dyspnoea",
+   "doc_id": "CLIN_01",
+   "start": 219,
+   "end": 227,
+   "evidence": "Presents with dyspnoea",
+   "verified": false
+  },
+  {
+   "field": "smoking_status",
+   "value": "never",
+   "doc_id": "CLIN_01",
+   "start": 302,
+   "end": 314,
+   "evidence": "Never smoker",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 80,
+   "doc_id": "RAD_01",
+   "start": 120,
+   "end": 157,
+   "evidence": "measuring 8.0 cm in maximal dimension",
+   "verified": true
+  },
+  {
+   "field": "tumor_location",
+   "value": "left lower lobe",
+   "doc_id": "RAD_01",
+   "start": 82,
+   "end": 119,
+   "evidence": "irregular mass in the left lower lobe",
+   "verified": true
+  },
+  {
+   "field": "nodal_stations",
+   "value": "none",
+   "doc_id": "RAD_01",
+   "start": 160,
+   "end": 199,
+   "evidence": "No hilar or mediastinal lymphadenopathy",
+   "verified": true
+  },
+  {
+   "field": "clinical_t",
+   "value": "T4",
+   "doc_id": "RAD_01",
+   "start": 376,
+   "end": 405,
+   "evidence": "Clinical stage: cT4 cN0 cM1c2",
+   "verified": true
+  },
+  {
+   "field": "clinical_n",
+   "value": "N0",
+   "doc_id": "RAD_01",
+   "start": 376,
+   "end": 405,
+   "evidence": "Clinical stage: cT4 cN0 cM1c2",
+   "verified": true
+  },
+  {
+   "field": "clinical_m",
+   "value": "M1c2",
+   "doc_id": "RAD_01",
+   "start": 376,
+   "end": 405,
+   "evidence": "Clinical stage: cT4 cN0 cM1c2",
+   "verified": true
+  },
+  {
+   "field": "histology",
+   "value": "adenocarcinoma",
+   "doc_id": "PATH_01",
+   "start": 109,
+   "end": 152,
+   "evidence": "Invasive adenocarcinoma, acinar predominant.",
+   "verified": true
+  },
+  {
+   "field": "pdl1_tps",
+   "value": 70,
+   "doc_id": "PATH_01",
+   "start": 207,
+   "end": 248,
+   "evidence": "PD-L1 (22C3): tumour proportion score 70%.",
+   "verified": true
+  },
+  {
+   "field": "molecular_status",
+   "value": "completed",
+   "doc_id": "MOL_01",
+   "start": 73,
+   "end": 90,
+   "evidence": "Status: completed",
+   "verified": true
+  },
+  {
+   "field": "molecular_method",
+   "value": "single-gene",
+   "doc_id": "MOL_01",
+   "start": 44,
+   "end": 71,
+   "evidence": "Method: Single-gene testing",
+   "verified": true
+  },
+  {
+   "field": "egfr",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 91,
+   "end": 117,
+   "evidence": "EGFR: no mutation detected",
+   "verified": true
+  },
+  {
+   "field": "alk",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 118,
+   "end": 131,
+   "evidence": "ALK: negative",
+   "verified": true
+  },
+  {
+   "field": "ros1",
+   "value": "not tested",
+   "doc_id": "MOL_01",
+   "start": 132,
+   "end": 163,
+   "evidence": "ROS1, BRAF and KRAS: not tested",
+   "verified": true
+  },
+  {
+   "field": "braf_v600e",
+   "value": "not tested",
+   "doc_id": "MOL_01",
+   "start": 132,
+   "end": 163,
+   "evidence": "ROS1, BRAF and KRAS: not tested",
+   "verified": true
+  },
+  {
+   "field": "kras",
+   "value": "not tested",
+   "doc_id": "MOL_01",
+   "start": 132,
+   "end": 163,
+   "evidence": "ROS1, BRAF and KRAS: not tested",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "lobectomy 6 years ago",
+   "doc_id": "TRT_01",
+   "start": 92,
+   "end": 113,
+   "evidence": "Prior cancer-directed therapy: lobectomy 6 years ago; adjuvant cisplatin-vinorelbine.",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "adjuvant cisplatin-vinorelbine",
+   "doc_id": "TRT_01",
+   "start": 115,
+   "end": 145,
+   "evidence": "Prior cancer-directed therapy: lobectomy 6 years ago; adjuvant cisplatin-vinorelbine.",
+   "verified": true
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 147,
+   "end": 169,
+   "evidence": "Prior radiotherapy: no.",
+   "verified": true
+  },
+  {
+   "field": "resource_tier",
+   "value": "limited",
+   "doc_id": "TRT_01",
+   "start": 199,
+   "end": 229,
+   "evidence": "ASCO resource setting: Limited",
+   "verified": true
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 233,
+   "end": 254,
+   "evidence": "PET-CT: not available",
+   "verified": true
+  },
+  {
+   "field": "facility_ngs",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 257,
+   "end": 289,
+   "evidence": "NGS panel testing: not available",
+   "verified": true
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 292,
+   "end": 320,
+   "evidence": "radiotherapy unit: available",
+   "verified": true
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 323,
+   "end": 366,
+   "evidence": "immune checkpoint inhibitors: not available",
+   "verified": true
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 369,
+   "end": 404,
+   "evidence": "thoracic surgery service: available",
+   "verified": true
+  }
+ ],
+ "extraction_stats": {
+  "CLIN_01": {
+   "returned": 10,
+   "kept": 9,
+   "rejected": [
+    {
+     "reason": "quote not found in the report (fabricated evidence)",
+     "field": "symptoms",
+     "value": "morning headaches",
+     "evidence": "Presents with morning headaches"
+    }
+   ],
+   "salvaged": false,
+   "fabricated": 1,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "primary_site",
+     "value": "lung",
+     "evidence": "newly found lung malignancy"
+    },
+    {
+     "field": "age",
+     "value": "70",
+     "evidence": "70 yo man"
+    },
+    {
+     "field": "sex",
+     "value": "male",
+     "evidence": "70 yo man"
+    },
+    {
+     "field": "ecog",
+     "value": "0",
+     "evidence": "ECOG performance status 0"
+    },
+    {
+     "field": "comorbidities",
+     "value": "atrial fibrillation",
+     "evidence": "atrial fibrillation"
+    },
+    {
+     "field": "comorbidities",
+     "value": "hypertension",
+     "evidence": "hypertension"
+    },
+    {
+     "field": "symptoms",
+     "value": "weight loss",
+     "evidence": "Presents with weight loss"
+    },
+    {
+     "field": "symptoms",
+     "value": "dyspnoea",
+     "evidence": "Presents with dyspnoea"
+    },
+    {
+     "field": "symptoms",
+     "value": "morning headaches",
+     "evidence": "Presents with morning headaches"
+    },
+    {
+     "field": "smoking_status",
+     "value": "never",
+     "evidence": "Never smoker"
+    }
+   ]
+  },
+  "RAD_01": {
+   "returned": 7,
+   "kept": 6,
+   "rejected": [
+    {
+     "reason": "quote not found in the report (fabricated evidence)",
+     "field": "metastatic_sites",
+     "value": "site:multiple",
+     "evidence": "multiple adrenal metastases. multiple hepatic metastases. solitary brain metastasis"
+    }
+   ],
+   "salvaged": false,
+   "fabricated": 1,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "tumor_size_mm",
+     "value": "80",
+     "evidence": "measuring 8.0 cm in maximal dimension"
+    },
+    {
+     "field": "tumor_location",
+     "value": "left lower lobe",
+     "evidence": "irregular mass in the left lower lobe"
+    },
+    {
+     "field": "nodal_stations",
+     "value": "none",
+     "evidence": "No hilar or mediastinal lymphadenopathy"
+    },
+    {
+     "field": "metastatic_sites",
+     "value": "site:multiple",
+     "evidence": "multiple adrenal metastases. multiple hepatic metastases. solitary brain metastasis"
+    },
+    {
+     "field": "clinical_t",
+     "value": "T4",
+     "evidence": "Clinical stage: cT4 cN0 cM1c2"
+    },
+    {
+     "field": "clinical_n",
+     "value": "N0",
+     "evidence": "Clinical stage: cT4 cN0 cM1c2"
+    },
+    {
+     "field": "clinical_m",
+     "value": "M1c2",
+     "evidence": "Clinical stage: cT4 cN0 cM1c2"
+    }
+   ]
+  },
+  "PATH_01": {
+   "returned": 2,
+   "kept": 2,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "histology",
+     "value": "adenocarcinoma",
+     "evidence": "Invasive adenocarcinoma, acinar predominant."
+    },
+    {
+     "field": "pdl1_tps",
+     "value": "70",
+     "evidence": "PD-L1 (22C3): tumour proportion score 70%."
+    }
+   ]
+  },
+  "MOL_01": {
+   "returned": 7,
+   "kept": 7,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "molecular_status",
+     "value": "completed",
+     "evidence": "Status: completed"
+    },
+    {
+     "field": "molecular_method",
+     "value": "single-gene",
+     "evidence": "Method: Single-gene testing"
+    },
+    {
+     "field": "egfr",
+     "value": "negative",
+     "evidence": "EGFR: no mutation detected"
+    },
+    {
+     "field": "alk",
+     "value": "negative",
+     "evidence": "ALK: negative"
+    },
+    {
+     "field": "ros1",
+     "value": "not tested",
+     "evidence": "ROS1, BRAF and KRAS: not tested"
+    },
+    {
+     "field": "braf_v600e",
+     "value": "not tested",
+     "evidence": "ROS1, BRAF and KRAS: not tested"
+    },
+    {
+     "field": "kras",
+     "value": "not tested",
+     "evidence": "ROS1, BRAF and KRAS: not tested"
+    }
+   ]
+  },
+  "TRT_01": {
+   "returned": 8,
+   "kept": 9,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "prior_treatments",
+     "value": "lobectomy 6 years ago; adjuvant cisplatin-vinorelbine",
+     "evidence": "Prior cancer-directed therapy: lobectomy 6 years ago; adjuvant cisplatin-vinorelbine."
+    },
+    {
+     "field": "prior_radiation",
+     "value": "none",
+     "evidence": "Prior radiotherapy: no."
+    },
+    {
+     "field": "resource_tier",
+     "value": "limited",
+     "evidence": "ASCO resource setting: Limited"
+    },
+    {
+     "field": "facility_pet_ct",
+     "value": "none",
+     "evidence": "PET-CT: not available"
+    },
+    {
+     "field": "facility_ngs",
+     "value": "none",
+     "evidence": "NGS panel testing: not available"
+    },
+    {
+     "field": "facility_radiotherapy",
+     "value": "available",
+     "evidence": "radiotherapy unit: available"
+    },
+    {
+     "field": "facility_immunotherapy",
+     "value": "none",
+     "evidence": "immune checkpoint inhibitors: not available"
+    },
+    {
+     "field": "facility_thoracic_surgery",
+     "value": "available",
+     "evidence": "thoracic surgery service: available"
+    }
+   ]
+  }
+ },
+ "capsule": {
+  "case_id": "P261",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "MOL_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 111,
+      "end": 138
+     }
+    ]
+   },
+   "age": {
+    "value": 70,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 95
+     }
+    ]
+   },
+   "sex": {
+    "value": "male",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 95
+     }
+    ]
+   },
+   "ecog": {
+    "value": 0,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 330,
+      "end": 355
+     }
+    ]
+   },
+   "comorbidities": {
+    "value": [
+     "atrial fibrillation",
+     "hypertension"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 258,
+      "end": 277
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 279,
+      "end": 291
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "weight loss",
+     "dyspnoea"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 192,
+      "end": 217
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 219,
+      "end": 227
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "never",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 302,
+      "end": 314
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 80,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 120,
+      "end": 157
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "left lower lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 82,
+      "end": 119
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 160,
+      "end": 199
+     }
+    ]
+   },
+   "clinical_t": {
+    "value": "T4",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 376,
+      "end": 405
+     }
+    ]
+   },
+   "clinical_n": {
+    "value": "N0",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 376,
+      "end": 405
+     }
+    ]
+   },
+   "clinical_m": {
+    "value": "M1c2",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 376,
+      "end": 405
+     }
+    ]
+   },
+   "histology": {
+    "value": "adenocarcinoma",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 109,
+      "end": 152
+     }
+    ]
+   },
+   "pdl1_tps": {
+    "value": 70,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 207,
+      "end": 248
+     }
+    ]
+   },
+   "molecular_status": {
+    "value": "completed",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 73,
+      "end": 90
+     }
+    ]
+   },
+   "molecular_method": {
+    "value": "single-gene",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 44,
+      "end": 71
+     }
+    ]
+   },
+   "egfr": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 91,
+      "end": 117
+     }
+    ]
+   },
+   "alk": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 118,
+      "end": 131
+     }
+    ]
+   },
+   "ros1": {
+    "value": "not tested",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 132,
+      "end": 163
+     }
+    ]
+   },
+   "braf_v600e": {
+    "value": "not tested",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 132,
+      "end": 163
+     }
+    ]
+   },
+   "kras": {
+    "value": "not tested",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 132,
+      "end": 163
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [
+     "lobectomy 6 years ago",
+     "adjuvant cisplatin-vinorelbine"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 92,
+      "end": 113
+     },
+     {
+      "doc_id": "TRT_01",
+      "start": 115,
+      "end": 145
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 147,
+      "end": 169
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "limited",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 199,
+      "end": 229
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 233,
+      "end": 254
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 257,
+      "end": 289
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 292,
+      "end": 320
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 323,
+      "end": 366
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 369,
+      "end": 404
+     }
+    ]
+   }
+  },
+  "flags": [
+   "INCOMPLETE_STAGING"
+  ],
+  "derived": {
+   "cancer": "lung",
+   "histology_group": "NSCLC",
+   "driver": null,
+   "pdl1_tps": 70,
+   "stage_status": "incomplete",
+   "unavailable": [
+    "immunotherapy",
+    "ngs",
+    "pet_ct"
+   ]
+  }
+ },
+ "evidence": {
+  "radiology": [
+   "WORKUP-STAGING",
+   "STG-LUNG-TNM9"
+  ],
+  "pathology": [
+   "NSCLC-FACTORS",
+   "WORKUP-BIOMARKER"
+  ],
+  "surgery": [
+   "WORKUP-STAGING",
+   "NSCLC-EARLY-LOCAL",
+   "NSCLC-IIIA-PERIOP",
+   "STG-LUNG-TNM9",
+   "NSCLC-III-UNRES",
+   "NSCLC-FACTORS"
+  ],
+  "medical_oncology": [
+   "WORKUP-STAGING",
+   "NSCLC-IV-CHEMO-IO",
+   "NSCLC-IIIA-PERIOP",
+   "NSCLC-EARLY-LOCAL",
+   "NSCLC-II-ADJCHEMO",
+   "NSCLC-IV-ROS1"
+  ],
+  "radiation_oncology": [
+   "WORKUP-STAGING",
+   "NSCLC-III-UNRES",
+   "NSCLC-EARLY-LOCAL",
+   "NSCLC-III-DOSE",
+   "NSCLC-PORT",
+   "NSCLC-IV-LOCAL"
+  ],
+  "supportive_care": [
+   "SUP-CHECKLIST",
+   "NSCLC-IV-LOCAL",
+   "NSCLC-PS",
+   "TOX-CTCAE"
+  ]
+ },
+ "round1": {
+  "radiology": {
+   "case_id": "P261",
+   "agent": "radiology",
+   "assessment": "The patient has a left lower lobe tumor (T4) with clinical N0 and M1c2 disease. The staging is incomplete due to the flags.",
+   "recommendation": "STAGING_INCOMPLETE",
+   "plan_ideal": "Further imaging or tissue confirmation is needed to resolve the incomplete stage.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "Further imaging or tissue confirmation is needed to resolve the incomplete stage"
+   ],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P261",
+   "agent": "pathology",
+   "assessment": "The patient has NSCLC adenocarcinoma, PD-L1 TPS 70%. EGFR, ALK are negative. BRAF V600E and KRAS testing were not performed. Staging is incomplete (flags INCOMPLETE_STAGING).",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Defer systemic therapy decision pending complete staging and results of BRAF V600E and KRAS testing. Consider repeat testing or liquid biopsy if tissue is insufficient.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS",
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "Complete staging information (N status, M status details)",
+    "BRAF V600E testing result",
+    "KRAS testing result"
+   ],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P261",
+   "agent": "surgery",
+   "assessment": "The patient has stage IVB (M1c2) NSCLC based on clinical staging (T4N0M1c2). This stage is considered unresectable. The patient is 70 years old with an ECOG of 0, atrial fibrillation, and hypertension. Prior surgery and adjuvant therapy were 6 years ago.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Given the unresectable stage IVB disease, the intent is palliative. Systemic therapy is indicated. Further molecular testing (BRAF, KRAS) is recommended as per guidelines [NSCLC-FACTORS] to guide treatment selection, especially since PD-L1 is 70% and EGFR/ALK are negative. The N2",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVB",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9",
+    "NSCLC-FACTORS"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P261",
+   "agent": "medical_oncology",
+   "assessment": "The patient has metastatic (M1c2) NSCLC (adenocarcinoma, T4N0M1c2) with a confirmed PD-L1 TPS of 70%. He is 70 years old with an ECOG PS of 0 and comorbidities (atrial fibrillation, hypertension). He had prior surgery and adjuvant chemotherapy 6 years ago. Given the metastatic NS",
+   "recommendation": "IMMUNOTHERAPY_BASED",
+   "plan_ideal": "Given the metastatic disease (Stage IV) and PD-L1 TPS of 70%, first-line treatment with chemo-immunotherapy is recommended. Specifically, carboplatin-pemetrexed plus pembrolizumab is a standard option for nonsquamous NSCLC, irrespective of PD-L1 expression, and is appropriate for",
+   "plan_resource_adapted": "Given the metastatic disease (Stage IV) and PD-L1 TPS of 70%, first-line treatment with chemo-immunotherapy is recommended. However, this centre does not have immune checkpoint inhibitors. Therefore,",
+   "intent": "palliative",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-CHEMO-IO"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P261",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has stage T4 N0 M1c2 NSCLC (adenocarcinoma, PD-L1 70%). The staging is incomplete. Based on the current information, the patient has metastatic disease (M1c2). Surgery is not indicated for M1c2 disease. Postoperative radiation is not routine after complete resection (",
+   "recommendation": "NO_RADIATION_IN_PLAN",
+   "plan_ideal": "Radiation therapy is not part of the standard initial plan for metastatic NSCLC. Systemic therapy is the primary treatment modality. Radiation may be considered later for palliative purposes if symptomatic metastases develop.",
+   "plan_resource_adapted": null,
+   "intent": "n/a",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-EARLY-LOCAL",
+    "NSCLC-PORT"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P261",
+   "agent": "supportive_care",
+   "assessment": "The patient is 70 years old with an ECOG PS of 0, presenting with symptoms of weight loss and dyspnoea. He has comorbidities of atrial fibrillation and hypertension. The staging is incomplete (M1c2, T4, N0). Given the symptoms and advanced stage (likely stage IV based on M1c2), a",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "palliative care referral is indicated to address symptom management and quality of life. Routine supportive care referrals are also appropriate.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "dter": {
+  "triggered": true,
+  "threshold": 0.85,
+  "before": {
+   "cci": 0.75,
+   "parts": {
+    "stage_agreement": 0.5,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 0.333,
+    "safety": 0.667
+   },
+   "modal_stage": "unresolved",
+   "safety_hits": [
+    {
+     "agent": "medical_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "definitive plan despite INCOMPLETE_STAGING; every plan waits for the missing result, and surveillance or no treatment is a plan too"
+    },
+    {
+     "agent": "radiation_oncology",
+     "rule": "PREMATURE_PLAN",
+     "why": "no radiation decided despite INCOMPLETE_STAGING; deciding on no treatment is a plan too, so it waits for the missing result"
+    }
+   ],
+   "definition": "working definition (pending project lead)"
+  },
+  "after": {
+   "cci": 1.0,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "surgery_radiation_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "unresolved",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "rounds": [
+   {
+    "agents": [
+     "surgery",
+     "medical_oncology",
+     "radiation_oncology"
+    ],
+    "disputes": {
+     "surgery": {
+      "issue": "you used stage IVB but the capsule stage is unresolved.",
+      "reference": "capsule stage unresolved (incomplete)",
+      "evidence_ids": [
+       "STG-LUNG-TNM9",
+       "WORKUP-STAGING"
+      ],
+      "resolved_size": false
+     },
+     "medical_oncology": {
+      "issue": "you used stage IV but the capsule stage is unresolved. Also, safety rule PREMATURE_PLAN: definitive plan despite INCOMPLETE_STAGING; every plan waits for the missing result, and surveillance or no treatment is a plan too.",
+      "reference": "capsule stage unresolved (incomplete)",
+      "evidence_ids": [
+       "STG-LUNG-TNM9",
+       "WORKUP-STAGING",
+       "WORKUP-BIOMARKER"
+      ],
+      "resolved_size": false
+     },
+     "radiation_oncology": {
+      "issue": "safety rule PREMATURE_PLAN: no radiation decided despite INCOMPLETE_STAGING; deciding on no treatment is a plan too, so it waits for the missing result.",
+      "reference": "capsule flags ['INCOMPLETE_STAGING']; derived None",
+      "evidence_ids": [
+       "WORKUP-STAGING",
+       "WORKUP-BIOMARKER"
+      ],
+      "resolved_size": false
+     }
+    },
+    "cci_after": 1.0
+   }
+  ],
+  "escalated": false
+ },
+ "final": {
+  "radiology": {
+   "case_id": "P261",
+   "agent": "radiology",
+   "assessment": "The patient has a left lower lobe tumor (T4) with clinical N0 and M1c2 disease. The staging is incomplete due to the flags.",
+   "recommendation": "STAGING_INCOMPLETE",
+   "plan_ideal": "Further imaging or tissue confirmation is needed to resolve the incomplete stage.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "Further imaging or tissue confirmation is needed to resolve the incomplete stage"
+   ],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P261",
+   "agent": "pathology",
+   "assessment": "The patient has NSCLC adenocarcinoma, PD-L1 TPS 70%. EGFR, ALK are negative. BRAF V600E and KRAS testing were not performed. Staging is incomplete (flags INCOMPLETE_STAGING).",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Defer systemic therapy decision pending complete staging and results of BRAF V600E and KRAS testing. Consider repeat testing or liquid biopsy if tissue is insufficient.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS",
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "Complete staging information (N status, M status details)",
+    "BRAF V600E testing result",
+    "KRAS testing result"
+   ],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P261",
+   "agent": "surgery",
+   "assessment": "The patient has stage M1c2 disease (metastatic) based on the capsule. This is stage IVB according to TNM 9. The capsule flags the staging as incomplete. Given the presence of distant metastases (M1c2), the patient is not a candidate for curative surgical resection.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Systemic therapy is indicated for metastatic disease. Further staging or tissue confirmation might be needed if the M1c2 status is uncertain, but based on the provided information, surgery is not the primary curative option.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING",
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P261",
+   "agent": "medical_oncology",
+   "assessment": "The patient has NSCLC, histology adenocarcinoma, PD-L1 TPS 70%, and clinical M1c2 disease (metastatic). However, the staging is marked as incomplete. The capsule indicates T4 N0 M1c2, but the 'flags' section explicitly states 'INCOMPLETE_STAGING'. The M1c2 designation implies M1c",
+   "recommendation": "DEFER",
+   "plan_ideal": "Further staging workup is required to confirm the M stage before determining the appropriate systemic therapy plan. Treatment decisions should wait for complete staging.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "Complete staging information (specifically M stage)"
+   ],
+   "safety_flags": [
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P261",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has a history of prior surgery and adjuvant chemotherapy for lung cancer. Current imaging shows a T4N0M1c2 lesion (left lower lobe, 80mm) with PD-L1 TPS of 70%. Staging is incomplete due to the flag 'INCOMPLETE_STAGING'.",
+   "recommendation": "DEFER",
+   "plan_ideal": "Further staging is required to determine the extent of disease and guide treatment decisions. Radiation therapy planning should be deferred until complete staging is available.",
+   "plan_resource_adapted": null,
+   "intent": "deferred",
+   "stage_used": "unresolved",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "WORKUP-STAGING"
+   ],
+   "invalid_citations": [],
+   "missing": [
+    "Complete staging information"
+   ],
+   "safety_flags": [
+    "INCOMPLETE_STAGING"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P261",
+   "agent": "supportive_care",
+   "assessment": "The patient is 70 years old with an ECOG PS of 0, presenting with symptoms of weight loss and dyspnoea. He has comorbidities of atrial fibrillation and hypertension. The staging is incomplete (M1c2, T4, N0). Given the symptoms and advanced stage (likely stage IV based on M1c2), a",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "palliative care referral is indicated to address symptom management and quality of life. Routine supportive care referrals are also appropriate.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "board": {
+  "stage": null,
+  "stage_status": "incomplete",
+  "intent": "deferred",
+  "guideline_ideal_plan": "surgery: Systemic therapy is indicated for metastatic disease. Further staging or tissue confirmation might be needed if the M1c2 status is uncertain, but based on the provided information, surgery is not the primary curative option. | medical oncology: Further staging workup is required to confirm the M stage before determining the appropriate systemic therapy plan. Treatment decisions should wait for complete staging. | radiation oncology: Further staging is required to determine the extent of disease and guide treatment decisions. Radiation therapy planning should be deferred until complete staging is available.",
+  "resource_adapted_plan": null,
+  "missing": [
+   "BRAF V600E testing result",
+   "Complete staging information",
+   "Complete staging information (N status, M status details)",
+   "Complete staging information (specifically M stage)",
+   "Further imaging or tissue confirmation is needed to resolve the incomplete stage",
+   "KRAS testing result"
+  ],
+  "flags": [
+   "INCOMPLETE_STAGING"
+  ],
+  "status": "DEFERRED: complete missing work-up, then re-present",
+  "clinician_review_required": true
+ },
+ "timing": {
+  "extraction_s": 74.9,
+  "total_s": 242.39
+ },
+ "calls": [
+  {
+   "prompt_tokens": 515,
+   "completion_tokens": 239,
+   "prompt_seconds": 2.110168,
+   "gen_seconds": 19.634057,
+   "tag": "extract:CLIN_01",
+   "seconds": 22.74,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 368,
+   "completion_tokens": 71,
+   "prompt_seconds": 3.331245,
+   "gen_seconds": 7.467647,
+   "tag": "extract:PATH_01",
+   "seconds": 11.24,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 570,
+   "completion_tokens": 230,
+   "prompt_seconds": 3.747516,
+   "gen_seconds": 25.2802,
+   "tag": "extract:RAD_01",
+   "seconds": 29.47,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 433,
+   "completion_tokens": 194,
+   "prompt_seconds": 1.959617,
+   "gen_seconds": 21.704579,
+   "tag": "extract:MOL_01",
+   "seconds": 23.89,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 468,
+   "completion_tokens": 239,
+   "prompt_seconds": 1.972652,
+   "gen_seconds": 20.344097,
+   "tag": "extract:TRT_01",
+   "seconds": 22.69,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1138,
+   "completion_tokens": 160,
+   "prompt_seconds": 5.956417,
+   "gen_seconds": 19.438442,
+   "tag": "agent:radiology",
+   "seconds": 25.95,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1073,
+   "completion_tokens": 230,
+   "prompt_seconds": 8.383523999,
+   "gen_seconds": 28.073496,
+   "tag": "agent:pathology",
+   "seconds": 37.03,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1413,
+   "completion_tokens": 254,
+   "prompt_seconds": 3.728916,
+   "gen_seconds": 31.300967,
+   "tag": "agent:surgery",
+   "seconds": 35.13,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1443,
+   "completion_tokens": 251,
+   "prompt_seconds": 4.021683,
+   "gen_seconds": 31.281694,
+   "tag": "agent:medical_oncology",
+   "seconds": 35.4,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 984,
+   "completion_tokens": 55,
+   "prompt_seconds": 2.317627,
+   "gen_seconds": 5.975866,
+   "tag": "adapt:medical_oncology",
+   "seconds": 8.82,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1424,
+   "completion_tokens": 229,
+   "prompt_seconds": 3.73473,
+   "gen_seconds": 30.551034,
+   "tag": "agent:radiation_oncology",
+   "seconds": 34.82,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1186,
+   "completion_tokens": 196,
+   "prompt_seconds": 3.110427,
+   "gen_seconds": 19.557654,
+   "tag": "agent:supportive_care",
+   "seconds": 22.76,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1478,
+   "completion_tokens": 218,
+   "prompt_seconds": 2.825059,
+   "gen_seconds": 18.294122,
+   "tag": "agent:surgery:dter",
+   "seconds": 22.16,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1701,
+   "completion_tokens": 222,
+   "prompt_seconds": 3.607289,
+   "gen_seconds": 18.862359,
+   "tag": "agent:medical_oncology:dter",
+   "seconds": 23.2,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1557,
+   "completion_tokens": 170,
+   "prompt_seconds": 3.20735,
+   "gen_seconds": 14.293504,
+   "tag": "agent:radiation_oncology:dter",
+   "seconds": 18.09,
+   "parse_ok": true
+  }
+ ],
+ "prompt": {
+  "shared_prefix_chars": 2148,
+  "parallel": 2
+ }
+}

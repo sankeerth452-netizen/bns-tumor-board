@@ -1,0 +1,1460 @@
+{
+ "case_id": "P017",
+ "backend": "ollama",
+ "model": "medgemma:27b",
+ "extracted_facts": [
+  {
+   "field": "primary_site",
+   "value": "lung",
+   "doc_id": "CLIN_01",
+   "start": 116,
+   "end": 141,
+   "evidence": "suspected lung malignancy",
+   "verified": true
+  },
+  {
+   "field": "age",
+   "value": 57,
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 99,
+   "evidence": "57 y/o female",
+   "verified": true
+  },
+  {
+   "field": "sex",
+   "value": "female",
+   "doc_id": "CLIN_01",
+   "start": 86,
+   "end": 99,
+   "evidence": "57 y/o female",
+   "verified": true
+  },
+  {
+   "field": "ecog",
+   "value": 0,
+   "doc_id": "CLIN_01",
+   "start": 346,
+   "end": 366,
+   "evidence": "ECOG 0. Fully active",
+   "verified": true
+  },
+  {
+   "field": "smoking_status",
+   "value": "never",
+   "doc_id": "CLIN_01",
+   "start": 318,
+   "end": 330,
+   "evidence": "Never smoker",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "haemoptysis",
+   "doc_id": "CLIN_01",
+   "start": 143,
+   "end": 168,
+   "evidence": "c/o blood-streaked sputum",
+   "verified": true
+  },
+  {
+   "field": "symptoms",
+   "value": "dyspnoea",
+   "doc_id": "CLIN_01",
+   "start": 170,
+   "end": 189,
+   "evidence": "c/o shortness of breath",
+   "verified": false
+  },
+  {
+   "field": "symptoms",
+   "value": "weight loss",
+   "doc_id": "CLIN_01",
+   "start": 194,
+   "end": 227,
+   "evidence": "unintentional weight loss of 6 kg",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 65,
+   "doc_id": "CLIN_01",
+   "start": 268,
+   "end": 273,
+   "evidence": "mass of approximately 65 mm",
+   "verified": true
+  },
+  {
+   "field": "tumor_size_mm",
+   "value": 77,
+   "doc_id": "RAD_01",
+   "start": 120,
+   "end": 125,
+   "evidence": "mass in the right middle lobe measuring 77 mm in maximal dimension",
+   "verified": true
+  },
+  {
+   "field": "tumor_location",
+   "value": "right middle lobe",
+   "doc_id": "RAD_01",
+   "start": 80,
+   "end": 146,
+   "evidence": "mass in the right middle lobe measuring 77 mm in maximal dimension",
+   "verified": true
+  },
+  {
+   "field": "nodal_stations",
+   "value": "10R",
+   "doc_id": "RAD_01",
+   "start": 169,
+   "end": 225,
+   "evidence": "Enlarged node at station 10R, 11 mm short axis, FDG-avid",
+   "verified": true
+  },
+  {
+   "field": "metastatic_sites",
+   "value": "pleural effusion:single",
+   "doc_id": "RAD_01",
+   "start": 228,
+   "end": 327,
+   "evidence": "moderate right pleural effusion with nodular pleural thickening, consistent with malignant effusion",
+   "verified": true
+  },
+  {
+   "field": "clinical_t",
+   "value": "T4",
+   "doc_id": "RAD_01",
+   "start": 381,
+   "end": 409,
+   "evidence": "Clinical stage: cT4 cN1 cM1a",
+   "verified": true
+  },
+  {
+   "field": "clinical_n",
+   "value": "N1",
+   "doc_id": "RAD_01",
+   "start": 381,
+   "end": 409,
+   "evidence": "Clinical stage: cT4 cN1 cM1a",
+   "verified": true
+  },
+  {
+   "field": "clinical_m",
+   "value": "M1a",
+   "doc_id": "RAD_01",
+   "start": 381,
+   "end": 409,
+   "evidence": "Clinical stage: cT4 cN1 cM1a",
+   "verified": true
+  },
+  {
+   "field": "histology",
+   "value": "non-small cell carcinoma NOS",
+   "doc_id": "PATH_01",
+   "start": 111,
+   "end": 160,
+   "evidence": "Non-small cell carcinoma, not otherwise specified.",
+   "verified": true
+  },
+  {
+   "field": "pdl1_tps",
+   "value": 90,
+   "doc_id": "PATH_01",
+   "start": 228,
+   "end": 269,
+   "evidence": "PD-L1 (22C3): tumour proportion score 90%.",
+   "verified": true
+  },
+  {
+   "field": "molecular_status",
+   "value": "completed",
+   "doc_id": "MOL_01",
+   "start": 100,
+   "end": 117,
+   "evidence": "Status: completed",
+   "verified": true
+  },
+  {
+   "field": "molecular_method",
+   "value": "NGS",
+   "doc_id": "MOL_01",
+   "start": 44,
+   "end": 98,
+   "evidence": "Method: Next-generation sequencing panel (DNA and RNA)",
+   "verified": true
+  },
+  {
+   "field": "egfr",
+   "value": "L858R",
+   "doc_id": "MOL_01",
+   "start": 118,
+   "end": 155,
+   "evidence": "EGFR: exon 21 L858R mutation DETECTED",
+   "verified": true
+  },
+  {
+   "field": "alk",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 156,
+   "end": 169,
+   "evidence": "ALK: negative",
+   "verified": true
+  },
+  {
+   "field": "ros1",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 170,
+   "end": 188,
+   "evidence": "ROS1: not detected",
+   "verified": true
+  },
+  {
+   "field": "braf_v600e",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 189,
+   "end": 213,
+   "evidence": "BRAF V600E: not detected",
+   "verified": true
+  },
+  {
+   "field": "kras",
+   "value": "negative",
+   "doc_id": "MOL_01",
+   "start": 214,
+   "end": 232,
+   "evidence": "KRAS: not detected",
+   "verified": true
+  },
+  {
+   "field": "prior_treatments",
+   "value": "none",
+   "doc_id": "TRT_01",
+   "start": 61,
+   "end": 96,
+   "evidence": "Prior cancer-directed therapy: none.",
+   "verified": true
+  },
+  {
+   "field": "prior_radiation",
+   "value": false,
+   "doc_id": "TRT_01",
+   "start": 98,
+   "end": 120,
+   "evidence": "Prior radiotherapy: no.",
+   "verified": true
+  },
+  {
+   "field": "resource_tier",
+   "value": "enhanced",
+   "doc_id": "TRT_01",
+   "start": 150,
+   "end": 181,
+   "evidence": "ASCO resource setting: Enhanced",
+   "verified": true
+  },
+  {
+   "field": "facility_pet_ct",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 185,
+   "end": 202,
+   "evidence": "PET-CT: available",
+   "verified": true
+  },
+  {
+   "field": "facility_ngs",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 205,
+   "end": 233,
+   "evidence": "NGS panel testing: available",
+   "verified": true
+  },
+  {
+   "field": "facility_radiotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 236,
+   "end": 264,
+   "evidence": "radiotherapy unit: available",
+   "verified": true
+  },
+  {
+   "field": "facility_immunotherapy",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 267,
+   "end": 306,
+   "evidence": "immune checkpoint inhibitors: available",
+   "verified": true
+  },
+  {
+   "field": "facility_thoracic_surgery",
+   "value": true,
+   "doc_id": "TRT_01",
+   "start": 309,
+   "end": 344,
+   "evidence": "thoracic surgery service: available",
+   "verified": true
+  }
+ ],
+ "extraction_stats": {
+  "CLIN_01": {
+   "returned": 9,
+   "kept": 9,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "primary_site",
+     "value": "lung",
+     "evidence": "suspected lung malignancy"
+    },
+    {
+     "field": "age",
+     "value": "57",
+     "evidence": "57 y/o female"
+    },
+    {
+     "field": "sex",
+     "value": "female",
+     "evidence": "57 y/o female"
+    },
+    {
+     "field": "ecog",
+     "value": "0",
+     "evidence": "ECOG 0. Fully active"
+    },
+    {
+     "field": "smoking_status",
+     "value": "never",
+     "evidence": "Never smoker"
+    },
+    {
+     "field": "symptoms",
+     "value": "blood-streaked sputum",
+     "evidence": "c/o blood-streaked sputum"
+    },
+    {
+     "field": "symptoms",
+     "value": "shortness of breath",
+     "evidence": "c/o shortness of breath"
+    },
+    {
+     "field": "symptoms",
+     "value": "unintentional weight loss",
+     "evidence": "unintentional weight loss of 6 kg"
+    },
+    {
+     "field": "tumor_size_mm",
+     "value": "65",
+     "evidence": "mass of approximately 65 mm"
+    }
+   ]
+  },
+  "RAD_01": {
+   "returned": 7,
+   "kept": 7,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "tumor_size_mm",
+     "value": "77",
+     "evidence": "mass in the right middle lobe measuring 77 mm in maximal dimension"
+    },
+    {
+     "field": "tumor_location",
+     "value": "right middle lobe",
+     "evidence": "mass in the right middle lobe measuring 77 mm in maximal dimension"
+    },
+    {
+     "field": "nodal_stations",
+     "value": "10R",
+     "evidence": "Enlarged node at station 10R, 11 mm short axis, FDG-avid"
+    },
+    {
+     "field": "metastatic_sites",
+     "value": "site:single",
+     "evidence": "moderate right pleural effusion with nodular pleural thickening, consistent with malignant effusion"
+    },
+    {
+     "field": "clinical_t",
+     "value": "T4",
+     "evidence": "Clinical stage: cT4 cN1 cM1a"
+    },
+    {
+     "field": "clinical_n",
+     "value": "N1",
+     "evidence": "Clinical stage: cT4 cN1 cM1a"
+    },
+    {
+     "field": "clinical_m",
+     "value": "M1a",
+     "evidence": "Clinical stage: cT4 cN1 cM1a"
+    }
+   ]
+  },
+  "PATH_01": {
+   "returned": 2,
+   "kept": 2,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "histology",
+     "value": "non-small cell carcinoma NOS",
+     "evidence": "Non-small cell carcinoma, not otherwise specified."
+    },
+    {
+     "field": "pdl1_tps",
+     "value": "90",
+     "evidence": "PD-L1 (22C3): tumour proportion score 90%."
+    }
+   ]
+  },
+  "MOL_01": {
+   "returned": 7,
+   "kept": 7,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "molecular_status",
+     "value": "completed",
+     "evidence": "Status: completed"
+    },
+    {
+     "field": "molecular_method",
+     "value": "NGS",
+     "evidence": "Method: Next-generation sequencing panel (DNA and RNA)"
+    },
+    {
+     "field": "egfr",
+     "value": "L858R",
+     "evidence": "EGFR: exon 21 L858R mutation DETECTED"
+    },
+    {
+     "field": "alk",
+     "value": "negative",
+     "evidence": "ALK: negative"
+    },
+    {
+     "field": "ros1",
+     "value": "negative",
+     "evidence": "ROS1: not detected"
+    },
+    {
+     "field": "braf_v600e",
+     "value": "negative",
+     "evidence": "BRAF V600E: not detected"
+    },
+    {
+     "field": "kras",
+     "value": "negative",
+     "evidence": "KRAS: not detected"
+    }
+   ]
+  },
+  "TRT_01": {
+   "returned": 8,
+   "kept": 8,
+   "rejected": [],
+   "salvaged": false,
+   "fabricated": 0,
+   "parse_ok": true,
+   "raw_facts": [
+    {
+     "field": "prior_treatments",
+     "value": "none",
+     "evidence": "Prior cancer-directed therapy: none."
+    },
+    {
+     "field": "prior_radiation",
+     "value": "none",
+     "evidence": "Prior radiotherapy: no."
+    },
+    {
+     "field": "resource_tier",
+     "value": "enhanced",
+     "evidence": "ASCO resource setting: Enhanced"
+    },
+    {
+     "field": "facility_pet_ct",
+     "value": "available",
+     "evidence": "PET-CT: available"
+    },
+    {
+     "field": "facility_ngs",
+     "value": "available",
+     "evidence": "NGS panel testing: available"
+    },
+    {
+     "field": "facility_radiotherapy",
+     "value": "available",
+     "evidence": "radiotherapy unit: available"
+    },
+    {
+     "field": "facility_immunotherapy",
+     "value": "available",
+     "evidence": "immune checkpoint inhibitors: available"
+    },
+    {
+     "field": "facility_thoracic_surgery",
+     "value": "available",
+     "evidence": "thoracic surgery service: available"
+    }
+   ]
+  }
+ },
+ "capsule": {
+  "case_id": "P017",
+  "version": 1,
+  "documents": [
+   "CLIN_01",
+   "MOL_01",
+   "PATH_01",
+   "RAD_01",
+   "TRT_01"
+  ],
+  "facts": {
+   "primary_site": {
+    "value": "lung",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 116,
+      "end": 141
+     }
+    ]
+   },
+   "age": {
+    "value": 57,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 99
+     }
+    ]
+   },
+   "sex": {
+    "value": "female",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 86,
+      "end": 99
+     }
+    ]
+   },
+   "ecog": {
+    "value": 0,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 346,
+      "end": 366
+     }
+    ]
+   },
+   "smoking_status": {
+    "value": "never",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 318,
+      "end": 330
+     }
+    ]
+   },
+   "symptoms": {
+    "value": [
+     "haemoptysis",
+     "dyspnoea",
+     "weight loss"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "CLIN_01",
+      "start": 143,
+      "end": 168
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 170,
+      "end": 189
+     },
+     {
+      "doc_id": "CLIN_01",
+      "start": 194,
+      "end": 227
+     }
+    ]
+   },
+   "tumor_size_mm": {
+    "value": 77,
+    "status": "conflict",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 120,
+      "end": 125
+     }
+    ],
+    "alternatives": [
+     {
+      "value": 65,
+      "doc_id": "CLIN_01",
+      "start": 268,
+      "end": 273
+     }
+    ]
+   },
+   "tumor_location": {
+    "value": "right middle lobe",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 80,
+      "end": 146
+     }
+    ]
+   },
+   "nodal_stations": {
+    "value": [
+     "10R"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 169,
+      "end": 225
+     }
+    ]
+   },
+   "metastatic_sites": {
+    "value": [
+     "pleural effusion:single"
+    ],
+    "status": "confirmed",
+    "explicit_none": false,
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 228,
+      "end": 327
+     }
+    ]
+   },
+   "clinical_t": {
+    "value": "T4",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 381,
+      "end": 409
+     }
+    ]
+   },
+   "clinical_n": {
+    "value": "N1",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 381,
+      "end": 409
+     }
+    ]
+   },
+   "clinical_m": {
+    "value": "M1a",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "RAD_01",
+      "start": 381,
+      "end": 409
+     }
+    ]
+   },
+   "histology": {
+    "value": "non-small cell carcinoma NOS",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 111,
+      "end": 160
+     }
+    ]
+   },
+   "pdl1_tps": {
+    "value": 90,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "PATH_01",
+      "start": 228,
+      "end": 269
+     }
+    ]
+   },
+   "molecular_status": {
+    "value": "completed",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 100,
+      "end": 117
+     }
+    ]
+   },
+   "molecular_method": {
+    "value": "NGS",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 44,
+      "end": 98
+     }
+    ]
+   },
+   "egfr": {
+    "value": "L858R",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 118,
+      "end": 155
+     }
+    ]
+   },
+   "alk": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 156,
+      "end": 169
+     }
+    ]
+   },
+   "ros1": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 170,
+      "end": 188
+     }
+    ]
+   },
+   "braf_v600e": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 189,
+      "end": 213
+     }
+    ]
+   },
+   "kras": {
+    "value": "negative",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "MOL_01",
+      "start": 214,
+      "end": 232
+     }
+    ]
+   },
+   "prior_treatments": {
+    "value": [],
+    "status": "confirmed",
+    "explicit_none": true,
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 61,
+      "end": 96
+     }
+    ]
+   },
+   "prior_radiation": {
+    "value": false,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 98,
+      "end": 120
+     }
+    ]
+   },
+   "resource_tier": {
+    "value": "enhanced",
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 150,
+      "end": 181
+     }
+    ]
+   },
+   "facility_pet_ct": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 185,
+      "end": 202
+     }
+    ]
+   },
+   "facility_ngs": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 205,
+      "end": 233
+     }
+    ]
+   },
+   "facility_radiotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 236,
+      "end": 264
+     }
+    ]
+   },
+   "facility_immunotherapy": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 267,
+      "end": 306
+     }
+    ]
+   },
+   "facility_thoracic_surgery": {
+    "value": true,
+    "status": "confirmed",
+    "sources": [
+     {
+      "doc_id": "TRT_01",
+      "start": 309,
+      "end": 344
+     }
+    ]
+   }
+  },
+  "flags": [
+   "CONFLICT:tumor_size_mm"
+  ],
+  "derived": {
+   "cancer": "lung",
+   "t": "T4",
+   "n": "N1",
+   "m": "M1a",
+   "stage": "IVA",
+   "histology_group": "NSCLC",
+   "driver": "EGFR L858R",
+   "pdl1_tps": 90,
+   "stage_bucket": "IV",
+   "stage_status": "provisional",
+   "unavailable": []
+  }
+ },
+ "evidence": {
+  "radiology": [
+   "STG-LUNG-TNM9",
+   "WORKUP-STAGING"
+  ],
+  "pathology": [
+   "NSCLC-FACTORS",
+   "WORKUP-BIOMARKER"
+  ],
+  "surgery": [
+   "NSCLC-IV-LOCAL",
+   "NSCLC-EARLY-LOCAL",
+   "NSCLC-IIIA-PERIOP",
+   "STG-LUNG-TNM9",
+   "NSCLC-III-UNRES",
+   "NSCLC-FACTORS"
+  ],
+  "medical_oncology": [
+   "NSCLC-IV-EGFR",
+   "NSCLC-ADJ-EGFR",
+   "NSCLC-IV-ALK",
+   "NSCLC-IV-ROS1",
+   "NSCLC-IV-BRAF",
+   "NSCLC-IV-CHEMO"
+  ],
+  "radiation_oncology": [
+   "NSCLC-IV-LOCAL",
+   "NSCLC-III-DOSE",
+   "NSCLC-EARLY-LOCAL",
+   "NSCLC-III-UNRES",
+   "NSCLC-PORT",
+   "NSCLC-III-CONSOL"
+  ],
+  "supportive_care": [
+   "NSCLC-IV-LOCAL",
+   "SUP-CHECKLIST",
+   "NSCLC-PS",
+   "TOX-CTCAE"
+  ]
+ },
+ "round1": {
+  "radiology": {
+   "case_id": "P017",
+   "agent": "radiology",
+   "assessment": "The imaging shows a T4N1M1a (pleural effusion) right middle lobe lung cancer. This corresponds to AJCC 9th edition Stage IVA lung cancer.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete based on the provided information. The stage is IVA.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVA",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P017",
+   "agent": "pathology",
+   "assessment": "Histology is non-small cell carcinoma NOS. Molecular testing shows EGFR L858R mutation, ALK negative, BRAF V600E negative, KRAS negative. PD-L1 TPS is 90%. Biomarkers are complete.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Systemic therapy is indicated. Given the EGFR L858R mutation, an EGFR TKI is the recommended first-line treatment. The high PD-L1 expression (90%) also suggests potential benefit from immunotherapy, but EGFR TKI is standard first-line for EGFR-mutated NSCLC.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS",
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P017",
+   "agent": "surgery",
+   "assessment": "The patient has stage IVA (M1a) NSCLC based on clinical staging (T4N1M1a). This stage is considered unresectable. The presence of pleural effusion (M1a) precludes curative surgical resection.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Given the unresectable stage IV disease, the intent is not curative surgery. Systemic therapy is the primary treatment modality. Surgery is not indicated.",
+   "plan_resource_adapted": null,
+   "intent": "curative",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9",
+    "NSCLC-FACTORS"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P017",
+   "agent": "medical_oncology",
+   "assessment": "The patient has stage IV (M1a) NSCLC with an EGFR L858R mutation, confirmed by molecular testing. She is symptomatic (haemoptysis, dyspnoea, weight loss) and has an ECOG PS of 0. She is a candidate for targeted therapy.",
+   "recommendation": "TARGETED_THERAPY",
+   "plan_ideal": "Initiate first-line treatment with an EGFR tyrosine kinase inhibitor (TKI). Options include osimertinib, potentially with or without chemotherapy, or amivantamab plus lazertinib, based on guideline recommendations for EGFR L858R positive metastatic NSCLC.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-EGFR"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P017",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has stage IV (M1a) NSCLC with symptoms (haemoptysis, dyspnoea, weight loss). The primary tumour is T4N1, and there is a pleural effusion. Given the metastatic disease, the intent of treatment is palliative.",
+   "recommendation": "PALLIATIVE_RT",
+   "plan_ideal": "Radiation therapy is indicated for palliative intent to address symptoms such as haemoptysis and dyspnoea, potentially targeting the primary tumour and/or metastatic sites like the pleural effusion. The specific target(s) and dose would depend on the primary symptom driver and a ",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IV",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P017",
+   "agent": "supportive_care",
+   "assessment": "The patient is 57 years old, has an ECOG PS of 0, and presents with symptoms of haemoptysis, dyspnoea, and weight loss. The cancer is stage IVA (M1a, T4, N1) NSCLC with an EGFR L858R mutation and high PD-L1 expression (90%). Given the advanced stage (M1a) and symptomatic nature, ",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Early palliative care referral is indicated due to the advanced stage (Stage IV) and presence of symptoms (haemoptysis, dyspnoea, weight loss) impacting quality of life. This referral should address symptom management, psychosocial support, and advance care planning. Routine pain",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "dter": {
+  "triggered": true,
+  "threshold": 0.85,
+  "before": {
+   "cci": 0.883,
+   "parts": {
+    "stage_agreement": 0.75,
+    "intent_agreement": 0.667,
+    "order_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IV",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "after": {
+   "cci": 1.0,
+   "parts": {
+    "stage_agreement": 1.0,
+    "intent_agreement": 1.0,
+    "order_agreement": 1.0,
+    "flag_respect": 1.0,
+    "safety": 1.0
+   },
+   "modal_stage": "IVA",
+   "safety_hits": [],
+   "definition": "working definition (pending project lead)"
+  },
+  "rounds": [
+   {
+    "agents": [
+     "surgery",
+     "medical_oncology",
+     "radiation_oncology"
+    ],
+    "disputes": {
+     "surgery": {
+      "issue": "you used stage IV but the capsule stage is IVA. Tumour size conflict: the board uses the dated imaging measurement for staging and flags the discrepancy for clinician review.",
+      "reference": "capsule stage IVA (provisional)",
+      "evidence_ids": [
+       "STG-LUNG-TNM9",
+       "WORKUP-STAGING"
+      ],
+      "resolved_size": true
+     },
+     "medical_oncology": {
+      "issue": "you used stage IV but the capsule stage is IVA. Tumour size conflict: the board uses the dated imaging measurement for staging and flags the discrepancy for clinician review.",
+      "reference": "capsule stage IVA (provisional)",
+      "evidence_ids": [
+       "STG-LUNG-TNM9",
+       "WORKUP-STAGING"
+      ],
+      "resolved_size": true
+     },
+     "radiation_oncology": {
+      "issue": "you used stage IV but the capsule stage is IVA. Tumour size conflict: the board uses the dated imaging measurement for staging and flags the discrepancy for clinician review.",
+      "reference": "capsule stage IVA (provisional)",
+      "evidence_ids": [
+       "STG-LUNG-TNM9",
+       "WORKUP-STAGING"
+      ],
+      "resolved_size": true
+     }
+    },
+    "cci_after": 1.0
+   }
+  ],
+  "escalated": false
+ },
+ "final": {
+  "radiology": {
+   "case_id": "P017",
+   "agent": "radiology",
+   "assessment": "The imaging shows a T4N1M1a (pleural effusion) right middle lobe lung cancer. This corresponds to AJCC 9th edition Stage IVA lung cancer.",
+   "recommendation": "STAGING_COMPLETE",
+   "plan_ideal": "Imaging staging is complete based on the provided information. The stage is IVA.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVA",
+   "source_ids": [
+    "RAD_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "pathology": {
+   "case_id": "P017",
+   "agent": "pathology",
+   "assessment": "Histology is non-small cell carcinoma NOS. Molecular testing shows EGFR L858R mutation, ALK negative, BRAF V600E negative, KRAS negative. PD-L1 TPS is 90%. Biomarkers are complete.",
+   "recommendation": "BIOMARKERS_COMPLETE",
+   "plan_ideal": "Systemic therapy is indicated. Given the EGFR L858R mutation, an EGFR TKI is the recommended first-line treatment. The high PD-L1 expression (90%) also suggests potential benefit from immunotherapy, but EGFR TKI is standard first-line for EGFR-mutated NSCLC.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "MOL_01",
+    "PATH_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-FACTORS",
+    "WORKUP-BIOMARKER"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "surgery": {
+   "case_id": "P017",
+   "agent": "surgery",
+   "assessment": "The patient has stage IVA (M1a) NSCLC based on the capsule information (T4, N1, M1a). This stage is considered unresectable. The presence of pleural effusion (M1a) precludes curative surgical resection.",
+   "recommendation": "NOT_SURGICAL_CANDIDATE",
+   "plan_ideal": "Given the unresectable stage IVA disease, the intent is palliative. Systemic therapy is indicated. Further staging workup might be needed to resolve the conflicting tumor size and confirm M1a status, but surgery is not a curative option at this stage.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "STG-LUNG-TNM9",
+    "NSCLC-FACTORS",
+    "WORKUP-STAGING"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [
+    "CONFLICT:tumor_size_mm"
+   ],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "medical_oncology": {
+   "case_id": "P017",
+   "agent": "medical_oncology",
+   "assessment": "The patient has stage IVA (M1a, N1, T4) NSCLC with an EGFR L858R mutation, confirmed by NGS. The patient has an ECOG PS of 0. The capsule indicates a conflict in tumor size (65mm vs 77mm). Given the M1a disease (pleural effusion), the patient is not eligible for curative surgery.",
+   "recommendation": "TARGETED_THERAPY",
+   "plan_ideal": "Initiate first-line treatment with an EGFR tyrosine kinase inhibitor (TKI) such as osimertinib, potentially with or without chemotherapy, as per guidelines for EGFR-mutated advanced NSCLC. The tumor size conflict should be resolved by reviewing the most recent imaging.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVA",
+   "source_ids": [
+    "CLIN_01",
+    "MOL_01",
+    "PATH_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-EGFR"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "radiation_oncology": {
+   "case_id": "P017",
+   "agent": "radiation_oncology",
+   "assessment": "The patient has stage IVA (M1a) NSCLC with symptoms (haemoptysis, dyspnoea, weight loss). The primary tumour is T4N1, and there is a single pleural effusion. Given the metastatic disease (M1a), curative intent radiation is not indicated. The symptoms suggest a need for palliative",
+   "recommendation": "PALLIATIVE_RT",
+   "plan_ideal": "Palliative radiation therapy should be considered to address the patient's symptoms, such as haemoptysis and dyspnoea, potentially targeting the primary tumour and/or the pleural effusion.",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": "IVA",
+   "source_ids": [
+    "CLIN_01",
+    "RAD_01",
+    "TRT_01"
+   ],
+   "guideline_evidence_ids": [
+    "NSCLC-IV-LOCAL"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  },
+  "supportive_care": {
+   "case_id": "P017",
+   "agent": "supportive_care",
+   "assessment": "The patient is 57 years old, has an ECOG PS of 0, and presents with symptoms of haemoptysis, dyspnoea, and weight loss. The cancer is stage IVA (M1a, T4, N1) NSCLC with an EGFR L858R mutation and high PD-L1 expression (90%). Given the advanced stage (M1a) and symptomatic nature, ",
+   "recommendation": "PALLIATIVE_CARE_REFERRAL",
+   "plan_ideal": "Early palliative care referral is indicated due to the advanced stage (Stage IV) and presence of symptoms (haemoptysis, dyspnoea, weight loss) impacting quality of life. This referral should address symptom management, psychosocial support, and advance care planning. Routine pain",
+   "plan_resource_adapted": null,
+   "intent": "palliative",
+   "stage_used": null,
+   "source_ids": [
+    "CLIN_01"
+   ],
+   "guideline_evidence_ids": [
+    "SUP-CHECKLIST"
+   ],
+   "invalid_citations": [],
+   "missing": [],
+   "safety_flags": [],
+   "review_required": true,
+   "schema_valid": true,
+   "truncated": false
+  }
+ },
+ "board": {
+  "stage": "IVA",
+  "stage_status": "provisional",
+  "intent": "palliative",
+  "guideline_ideal_plan": "surgery: Given the unresectable stage IVA disease, the intent is palliative. Systemic therapy is indicated. Further staging workup might be needed to resolve the conflicting tumor size and confirm M1a status, but surgery is not a curative option at this stage. | medical oncology: Initiate first-line treatment with an EGFR tyrosine kinase inhibitor (TKI) such as osimertinib, potentially with or without chemotherapy, as per guidelines for EGFR-mutated advanced NSCLC. The tumor size conflict should be resolved by reviewing the most recent imaging. | radiation oncology: Palliative radiation therapy should be considered to address the patient's symptoms, such as haemoptysis and dyspnoea, potentially targeting the primary tumour and/or the pleural effusion.",
+  "resource_adapted_plan": null,
+  "missing": [],
+  "flags": [
+   "CONFLICT:tumor_size_mm"
+  ],
+  "status": "READY FOR CLINICIAN REVIEW",
+  "clinician_review_required": true
+ },
+ "timing": {
+  "extraction_s": 71.57,
+  "total_s": 228.13
+ },
+ "calls": [
+  {
+   "prompt_tokens": 494,
+   "completion_tokens": 236,
+   "prompt_seconds": 1.962075,
+   "gen_seconds": 19.058009,
+   "tag": "extract:CLIN_01",
+   "seconds": 21.48,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 373,
+   "completion_tokens": 77,
+   "prompt_seconds": 3.297024,
+   "gen_seconds": 7.393396,
+   "tag": "extract:PATH_01",
+   "seconds": 10.98,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 577,
+   "completion_tokens": 256,
+   "prompt_seconds": 3.692997,
+   "gen_seconds": 26.648987,
+   "tag": "extract:RAD_01",
+   "seconds": 30.64,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 452,
+   "completion_tokens": 197,
+   "prompt_seconds": 1.938729,
+   "gen_seconds": 21.191122,
+   "tag": "extract:MOL_01",
+   "seconds": 23.4,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 452,
+   "completion_tokens": 210,
+   "prompt_seconds": 1.715765,
+   "gen_seconds": 17.306791,
+   "tag": "extract:TRT_01",
+   "seconds": 19.46,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1187,
+   "completion_tokens": 150,
+   "prompt_seconds": 8.943051,
+   "gen_seconds": 15.068273,
+   "tag": "agent:radiology",
+   "seconds": 24.49,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1122,
+   "completion_tokens": 225,
+   "prompt_seconds": 6.535749,
+   "gen_seconds": 28.135539,
+   "tag": "agent:pathology",
+   "seconds": 35.12,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1448,
+   "completion_tokens": 192,
+   "prompt_seconds": 3.662169,
+   "gen_seconds": 22.665405,
+   "tag": "agent:surgery",
+   "seconds": 26.42,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1422,
+   "completion_tokens": 214,
+   "prompt_seconds": 3.750018,
+   "gen_seconds": 24.730352,
+   "tag": "agent:medical_oncology",
+   "seconds": 28.57,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1401,
+   "completion_tokens": 207,
+   "prompt_seconds": 3.433777,
+   "gen_seconds": 23.9479,
+   "tag": "agent:radiation_oncology",
+   "seconds": 27.47,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1235,
+   "completion_tokens": 244,
+   "prompt_seconds": 3.069817,
+   "gen_seconds": 22.745575,
+   "tag": "agent:supportive_care",
+   "seconds": 25.91,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1572,
+   "completion_tokens": 239,
+   "prompt_seconds": 3.749624,
+   "gen_seconds": 19.480286,
+   "tag": "agent:surgery:dter",
+   "seconds": 23.7,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1663,
+   "completion_tokens": 234,
+   "prompt_seconds": 3.961165,
+   "gen_seconds": 19.426127,
+   "tag": "agent:medical_oncology:dter",
+   "seconds": 23.93,
+   "parse_ok": true
+  },
+  {
+   "prompt_tokens": 1642,
+   "completion_tokens": 205,
+   "prompt_seconds": 1.817175,
+   "gen_seconds": 16.974312999,
+   "tag": "agent:radiation_oncology:dter",
+   "seconds": 19.33,
+   "parse_ok": true
+  }
+ ],
+ "prompt": {
+  "shared_prefix_chars": 2231,
+  "parallel": 2
+ }
+}
