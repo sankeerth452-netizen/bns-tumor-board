@@ -12,6 +12,8 @@ no clinical performance is claimed.
 
 ## Results so far (16 December 2026)
 
+Full write-up: [docs/BNS_Tumour_Board_Detailed_Report.pdf](docs/BNS_Tumour_Board_Detailed_Report.pdf) (10 pages).
+
 MedGemma 27B (Ollama `medgemma:27b`, 4-bit, on Kaggle 2 x T4) playing all six specialists:
 
 | Run | Cases | New to the fixes? | Matches the answer key | Sent to the human board |
